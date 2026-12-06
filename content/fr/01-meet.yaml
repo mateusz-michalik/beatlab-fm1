@@ -19,15 +19,15 @@ pages:
       callouts:   # [control, label, label x, label y, text anchor]
       - [MASTER, Volume, 30, 262, end]
       - [SELECT, Tempo, 30, 310, end]
-      - [PRESETS, Sounds & kits, 30, 380, end]
-      - [ALGORITHM, Pick a track, 30, 440, end]
+      - [PRESETS, Sons & kits, 30, 380, end]
+      - [ALGORITHM, Choix de piste, 30, 440, end]
       - [OCT-, Octave, 30, 500, end]
-      - [SCREEN, Screen, 395, 225, middle]
-      - [K4, 4 knobs, 975, 290, start]
-      - [GLO, Buttons, 975, 400, start]
+      - [SCREEN, Écran, 395, 225, middle]
+      - [K4, 4 molettes, 975, 290, start]
+      - [GLO, Boutons, 975, 400, start]
       - [REC, REC + PLAY, 975, 473, start]
-      - [B11, Black keys, 975, 585, start]
-      - [W16, White keys, 975, 668, start]
+      - [B11, Touches noires, 975, 585, start]
+      - [W16, Touches blanches, 975, 668, start]
   - cols:
       left:
       - h3: Les molettes (les rondes)

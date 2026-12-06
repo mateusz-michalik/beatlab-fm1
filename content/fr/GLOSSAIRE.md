@@ -12,7 +12,7 @@ pour que tout le livre reste cohérent. Si un terme manque, l'ajouter ici avant 
 
 ## Ce qui ne se traduit JAMAIS
 
-- Tout bloc `panel:` et ses enfants (`marks`, `callouts`, `lit`…) : copié de l'anglais sans rien changer, **sauf `caption`** (sous-titre de l'image), qui se traduit.
+- Tout bloc `panel:` et ses enfants (`marks`, `lit`, coordonnées de `callouts`…) : copié de l'anglais sans rien changer, **sauf `caption`** (sous-titre de l'image) et les **libellés texte de `callouts`**, qui se traduisent.
 - Tout ce qui est dans `[scr:…]`, `[btn:…]`, `[knob:…]`, `[w:…]`, `[b:…]`, `[act:…]` (c'est ce qu'affiche le FM-1, en anglais).
 - Noms de sons, de kits et de presets : `KICK`, `SNARE`, `HAT`, `OPEN HAT`, `JUNGLE`, `ACID 303`, `WOBBLE`, `RAVE STAB`…
 - Noms de pages/paramètres de SLOOP cités dans le texte : TRACKS, FX, SLICER, INSERT, LFO DEST, DLY, REV, DST, CHO, CUT, RES, GATE, VLEAD, DIV, ATTACK, RELEASE, TUNE, DECAY, MODE, RATE, HOLD, SYNC, CHORD, SCALE, KEYS, NEW, TOOLS, PATTERN, SAVE, SONG…
