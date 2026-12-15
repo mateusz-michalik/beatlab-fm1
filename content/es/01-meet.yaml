@@ -1,0 +1,192 @@
+part: 1
+pages:
+
+- layout: opener
+  title: Conoce tu<br>FM-1
+  sub: Un estudio de música diminuto que cabe en tu mochila.
+  learn:
+  - Enciéndela y encuentra todos los botones
+  - Conoce las cuatro pistas de colores
+  - "Descubre el gran secreto: TOCA o MANTÉN"
+  - Toca la batería y los sintetizadores (o «sintes») por primera vez
+
+- title: Conoce la FM-1
+  lead: Aquí están todos los controles. No intentes memorizarlo todo. Los irás aprendiendo de uno en uno.
+  blocks:
+  - panel:
+      view: labels
+      screen: tracks-26
+      callouts:   # [control, label, label x, label y, text anchor]
+      - [MASTER, Volumen, 30, 262, end]
+      - [SELECT, Tempo, 30, 310, end]
+      - [PRESETS, Sonidos y kits, 30, 380, end]
+      - [ALGORITHM, Elige pista, 30, 440, end]
+      - [OCT-, Octava, 30, 500, end]
+      - [SCREEN, Pantalla, 395, 225, middle]
+      - [K4, 4 mandos, 975, 290, start]
+      - [GLO, Botones, 975, 400, start]
+      - [REC, REC + PLAY, 975, 473, start]
+      - [B11, Teclas negras, 975, 585, start]
+      - [W16, Teclas blancas, 975, 668, start]
+  - cols:
+      left:
+      - h3: Mandos giratorios
+      - text: |
+          [knob:MASTER] es el **volumen**. [knob:ALGORITHM] elige la **pista** que estás tocando.
+          [knob:PRESETS] elige el **sonido**. [knob:SELECT] ajusta el **tempo** (la velocidad).
+
+          Los mandos del [knob:KNOB 1] al [knob:KNOB 4] ajustan lo que ves en los cuatro indicadores
+          de la parte inferior de la pantalla. ¡En cada pantalla hacen algo distinto!
+      right:
+      - h3: Botones
+      - p: >-
+          [btn:PLAY] inicia y detiene la música. [btn:REC] graba. [btn:HOME] siempre te lleva de vuelta a la
+          pantalla principal. Los demás botones abren herramientas que irás conociendo en este libro.
+      - h3: Teclas
+      - p: Con las teclas puedes tocar notas y percusión. Pero también hacen MUCHAS otras cosas. Ya lo verás.
+
+- title: Conoce tus teclas
+  lead: >-
+    En este libro identificamos cada tecla por su **número**. Las teclas blancas van del 1 al 16, de
+    izquierda a derecha. Las teclas negras van de la B1 a la B11.
+  blocks:
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers}
+  - cols:
+      left:
+      - tip:
+          title: ENCUENTRA TECLAS SIN MIRAR
+          body: >-
+            En la pista de batería (o mientras mantienes un botón de capa), las teclas **1, 5, 9 y 13
+            se iluminan un poco**. Así se dividen las 16 teclas blancas en **4 grupos de 4**: 1–4, 5–8, 9–12,
+            13–16. Los músicos cuentan de cuatro en cuatro, así que viene genial.
+      right:
+      - oops:
+          title: IGNORA LAS PALABRAS IMPRESAS
+          body: >-
+            Debajo de las teclas negras pone cosas como **OP1**, **PIT** y **POLY**. Eso es para el
+            software viejo de la FM-1. Tu FM-1 lleva **SLOOP**, que usa las teclas de otra forma.
+            Usa solo los números de este libro.
+  - h3: "¿Y si numeras las teclas con pegatinas?"
+  - p: >-
+      Si quieres, pega etiquetas pequeñas con los números encima de las teclas blancas (del 1 al 16).
+      Muchos profesionales etiquetan sus equipos.
+
+- title: Enciéndela
+  blocks:
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - press: Desliza el **interruptor de encendido** de la parte de atrás de la FM-1 (al lado del conector USB-C).
+        - look: Aparece el logotipo del velero de SLOOP y luego la pantalla principal. Se llama pantalla [scr:TRACKS].
+        - turn: Gira [knob:MASTER] hasta más o menos la mitad. Ese es el volumen.
+        - press: Pulsa algunas teclas blancas. ¡Ya estás haciendo música!
+      - oops:
+          title: "¿NO PASA NADA?"
+          body: |
+            Puede que se haya quedado sin carga. Conecta el cable USB-C a un cargador o a un ordenador y prueba otra vez.
+
+            ¿No hay sonido? Sube MASTER. ¿Tienes auriculares conectados? El sonido va por ahí en vez de por el altavoz.
+      right:
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - tip:
+          title: SE ACUERDA
+          body: >-
+            Cuando dejas de tocar, la FM-1 guarda tu música ella sola a los pocos segundos.
+            Apágala y enciéndela: todo sigue ahí.
+
+- title: Las cuatro pistas
+  lead: La FM-1 es como un grupo con **4 músicos**. Cada uno se llama **pista** y tiene su propio color.
+  blocks:
+  - tracks:
+    - {name: AZUL, kind: un sinte, hint: genial para el bajo}
+    - {name: VERDE, kind: un sinte, hint: genial para los acordes}
+    - {name: AMARILLO, kind: un sinte, hint: genial para la melodía}
+    - {name: NARANJA, kind: "¡la batería!", hint: 16 sonidos de batería}
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: tracks-26
+          width: 66mm
+          caption: "La pantalla TRACKS: cuatro pistas, una por fila. La resaltada es la que estás tocando."
+      right:
+      - steps:
+        - turn: Gira [knob:ALGORITHM] para elegir una pista. La pantalla toma el color de la pista.
+        - press: Toca las teclas. Oyes el sonido de **esa** pista.
+        - turn: Gira [knob:PRESETS] para cambiar el sonido de la pista. ¡Hay más de 150!
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
+  - note: >-
+      Las imágenes de las pantallas vienen del equipo de SLOOP. Puede que tu versión sea más
+      reciente y la pantalla se vea algo distinta. Funciona igual.
+
+- title: "El gran secreto: TOCA o MANTÉN"
+  lead: Cada botón hace **dos cosas distintas**. Depende de cómo lo pulses.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          colour: tap
+          title: TOCA
+          body: |
+            Pulsa y suelta enseguida.
+
+            Abre **páginas** de ajustes en la pantalla. Toca otra vez para ir a la siguiente página.
+
+            Con [btn:HOME] vuelves a la pantalla principal.
+      right:
+      - bigcard:
+          colour: hold
+          title: MANTÉN
+          body: |
+            Deja el dedo encima.
+
+            Las teclas y los mandos tienen **nuevas funciones** mientras lo mantienes. Eso se llama
+            **capa**. Suelta y todo vuelve a la normalidad.
+  - h3: "Pruébalo: la capa del mezclador"
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      right:
+      - steps:
+        - hold: "[btn:GLO]. La pantalla muestra 16 casillas. Una casilla por tecla blanca."
+        - press: "Sin soltar, pulsa [w:4]. La casilla naranja **MUTE 4** se apaga: ¡la batería está silenciada!"
+        - press: "Pulsa [w:4] otra vez. Vuelve a encenderse en naranja: la batería ha vuelto."
+        - say: "Suelta [btn:GLO]. ¡Todo normal otra vez!"
+      - tip:
+          title: FIJA UNA CAPA
+          body: >-
+            ¿Necesitas las dos manos? Mantén un botón de capa y **toca** [btn:HOME]. La capa se queda
+            abierta (la pantalla dice [scr:LOCK]). Toca [btn:HOME] otra vez para desbloquear.
+
+- title: Primera sesión
+  lead: Antes de crear nada, toca sin más. Todos los sonidos de la FM-1 están esperando a que los encuentres.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: La pista de batería
+      - steps:
+        - turn: "[knob:ALGORITHM] a la pista **4** (naranja)."
+        - press: Cada tecla blanca toca un sonido distinto. [w:1] es un bombo (KICK), [w:3] es una caja (SNARE), [w:5] es un charles (HAT).
+        - turn: "[knob:PRESETS] elige otro **kit de batería**. Prueba [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
+      - h3: Los sintes
+      - steps:
+          start: 4
+          items:
+          - turn: "[knob:ALGORITHM] a la pista **1**, **2** o **3**."
+          - turn: "[knob:PRESETS]: bajos, pianos, pads, leads, campanas, ruidos raros…"
+          - tap: "[btn:OCT-] / [btn:OCT+] bajan o suben una octava. Toca ambos a la vez para volver a la octava inicial."
+      right:
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
+      - tip:
+          title: GOLPES SUAVES Y FUERTES
+          body: >-
+            En la pista de batería, mantén [btn:OCT-] al pulsar una tecla para dar un golpe **suave**. Mantén [btn:OCT+] para un golpe **FUERTE**.
+  - mission:
+      title: Explorador de sonidos
+      items:
+      - "Encuentra 3 kits de batería que te gusten. Apúntalos aquí: ______________________"
+      - Encuentra un sonido de bajo que haga temblar el altavoz.
+      - "Encuentra el sonido más raro de la FM-1. (Pista: busca SCRATCH, ROBOT o RISER.)"
