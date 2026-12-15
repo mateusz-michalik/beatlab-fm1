@@ -1,0 +1,205 @@
+part: 5
+pages:
+
+- layout: opener
+  title: Canciones
+  sub: Un bucle mola. Una CANCIÓN lleva a la gente de viaje.
+  learn:
+  - "Distingue las partes: intro, subida, drop y final"
+  - Guarda bucles en las memorias A, B, C y D
+  - Cambia y arregla un bucle guardado
+  - Toca tu canción en directo o graba el orden
+  - Empieza de cero
+
+- title: Cómo funcionan las canciones
+  lead: >-
+    Para crear una canción, combina varios bucles en un orden concreto. La FM-1 tiene 4 memorias para bucles, llamadas
+    **secciones**: **A**, **B**, **C** y **D**.
+  blocks:
+  - sections:
+    - {letter: A, name: INTRO, hint: solo batería y acordes}
+    - {letter: B, name: SUBIDA, hint: "añade bajo, sube el filtro"}
+    - {letter: C, name: DROP, hint: "¡todo!"}
+    - {letter: D, name: DESCANSO, hint: "sin batería, tranqui"}
+  - h3: "Así podría quedar tu canción:"
+  - songline: [[A, 4 compases], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - h3: "El truco: construye primero el DROP"
+  - p: >-
+      Empieza con el bucle más completo: ritmo, bajo, acordes, melodía. Luego haz las demás
+      secciones **quitando cosas**. Mucho más fácil que empezar de cero cada vez.
+  - cols:
+      left:
+      - tip:
+          title: TU BUCLE DE TRABAJO
+          body: >-
+            Lo que estás tocando y editando ahora es tu **bucle de trabajo**. Las secciones A–D son
+            como las partidas guardadas de un videojuego. Puedes guardar una copia del bucle
+            en una sección y volver a cargarla cuando quieras.
+      right:
+      - oops:
+          title: UNA CANCIÓN A LA VEZ
+          body: >-
+            La FM-1 guarda una canción (cuatro secciones). ¿Quieres conservar una canción terminada y
+            empezar otra? Pide a un adulto que guarde una copia de seguridad en el ordenador (mira el
+            final de este libro).
+
+- title: Guarda tus bucles
+  lead: Mantén [btn:SAVE]. Las dos primeras filas de la pantalla te indican qué teclas controlan las secciones.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: save-layer, width: 60mm, caption: "Mantén SAVE. La fila 1 reproduce A–D y la fila 2 guarda en A–D."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]", "**Guarda** tu bucle en A, B, C, D"]
+          - ["[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]", "**Reproduce** la sección A, B, C, D"]
+          - ["[btn:SAVE] + [w:13]", "Modo **bucle** ↔ modo **canción**"]
+          - ["[btn:SAVE] + [w:14]", "**Graba** el orden de la canción"]
+          - ["[btn:SAVE] + [w:16]", "La pantalla **SONG**"]
+  - h3: Haz secciones a partir de tu drop
+  - steps:
+    - hold: "[btn:SAVE] + [w:7]: tu bucle completo se guarda como **C** (el drop). La pantalla dice [scr:SAVED C]."
+    - hold: >-
+        Haz la **intro**: detén la música, elige la pista 4 y borra el bombo ([btn:EDIT] + [w:1]).
+        Borra también el bajo (pista 1, mantén [btn:REC]). Luego [btn:SAVE] + [w:5] para guardarlo como **A**.
+    - hold: >-
+        [btn:SAVE] + [w:3] (con la música parada) carga el drop otra vez. Conviértelo en una
+        **subida**. Guárdalo con [btn:SAVE] + [w:6] como **B**.
+    - hold: "Carga C otra vez y borra la batería (pista 4, mantén [btn:REC]). Guárdalo con [btn:SAVE] + [w:8] como **D**."
+  - oops:
+      title: SUSTITUIR UNA SECCIÓN
+      body: >-
+        Si una memoria ya tiene algo, la FM-1 te pide confirmación: pulsa la misma tecla **otra vez antes
+        de que pasen 3 segundos** para sustituir lo que había.
+
+- title: Cambia un bucle guardado
+  lead: "¿Ya has guardado la sección B pero quieres arreglarla? Cárgala, cámbiala y vuelve a guardarla."
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: save-layer
+          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 press", "4 SAVE hold @640,522", "4 W6 press"]
+          lit: {W2: green, W6: green}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] para **parar**."
+        - hold: "[btn:SAVE] + [w:2]. La sección B es ahora tu bucle de trabajo."
+        - press: "Cambia lo que quieras: batería, bajo, sonidos, efectos, tempo."
+        - hold: "[btn:SAVE] + [w:6] y luego pulsa [w:6] de nuevo antes de que pasen 3 segundos. ¡B actualizada!"
+  - h3: Cambiar de bucle en directo
+  - p: >-
+      Mientras suena la música, [btn:SAVE] + [w:1]–[w:4] salta a otra sección. Espera al final del
+      compás, así que siempre va a tiempo. Así es como se **toca** una canción en directo.
+  - tip:
+      title: CADENA RÁPIDA
+      body: >-
+        Mantén [btn:SAVE] y toca varias teclas de sección, como [w:1] [w:1] [w:2] [w:3]. Suelta.
+        La FM-1 las toca en ese orden, una y otra vez: A A B C A A B C…
+  - oops:
+      title: "¿NO PUEDES CAMBIARLO?"
+      body: >-
+        Si la pantalla dice [scr:STOP THE SONG FIRST], pulsa [btn:PLAY] para parar. Algunos cambios
+        solo funcionan con la música parada.
+
+- title: Ordena tu canción
+  lead: Dos formas de poner en orden tu canción. Usa la que prefieras.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          title: "FORMA 1: TÓCALA"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] para que suene la música."
+              - hold: "[btn:SAVE] + [w:14]. Desde el siguiente compás, la FM-1 apunta todo lo que tocas."
+              - hold: "Cambia de sección con [btn:SAVE] + [w:1]–[w:4], cuando quieras."
+              - tap: "[btn:PLAY] para parar. Tu canción está guardada."
+      right:
+      - bigcard:
+          title: "FORMA 2: ESCRÍBELA"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] para parar. Ve a [scr:TRACKS] ([btn:HOME]) y luego toca [btn:SAVE]. Se abre la pantalla SONG."
+              - turn: "[knob:KNOB 4] ajusta cuántas partes tiene tu canción (hasta 16)."
+              - turn: >-
+                  [knob:KNOB 1] elige una parte. [knob:KNOB 2] elige su sección (A–D).
+                  [knob:KNOB 3] indica cuántos compases dura.
+              - tap: "[btn:SAVE] para guardar la canción."
+  - h3: Toca tu canción
+  - panel:
+      width: 78%
+      tags: true
+      marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
+      lit: {W13: yellow}
+  - p: >-
+      Mantén [btn:SAVE] y pulsa [w:13]: la pantalla cambia al modo **canción**. Pulsa [btn:PLAY]:
+      ¡suena tu canción entera de principio a fin! Haz [btn:SAVE] + [w:13] otra vez para volver al
+      modo **bucle**.
+
+- title: Empieza de cero
+  lead: "¿Quieres un bucle nuevo y vacío? Así se hace. Tus secciones guardadas A–D quedan **a salvo**."
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 PLAY tap", "2 GLO tap", "3 SAVE tap", "4 SELECT turn", "5 K4 turn"]}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] para parar la música."
+        - tap: "[btn:GLO] (vale cualquier página; solo tenemos que salir de la pantalla TRACKS)."
+        - tap: "[btn:SAVE]. Se abren las páginas SAVE."
+        - turn: "[knob:SELECT] hasta que veas en la parte superior de la pantalla [scr:TOOLS]."
+        - turn: >-
+            [knob:KNOB 4] (NEW) un clic. La pantalla dice [scr:AGAIN: NEW]. Gíralo **un clic más**
+            enseguida.
+      - p: "¡Listo! Cuatro pistas vacías con los sonidos iniciales, a 90 BPM."
+  - cards:
+    - title: "¿Solo una pista?"
+      body: Mantén [btn:REC] 2 segundos. Solo se borra la pista que hayas elegido.
+    - title: "¿Solo un sonido de batería?"
+      body: "Con la música parada, mantén [btn:EDIT] y pulsa la tecla del sonido. Desaparece de todo el ritmo."
+    - title: "¡Ups, el equivocado!"
+      body: "[btn:EDIT] + [btn:OCT-] lo deshace. Hazlo enseguida."
+  - oops:
+      title: CUIDADO
+      body: >-
+        Antes de empezar de cero, guarda en una sección todo lo que te guste. NEW solo conserva lo
+        que hay en A, B, C y D.
+
+- kicker: MISIÓN FINAL
+  title: Haz una canción entera
+  lead: >-
+    Ya sabes todo lo que necesitas. Planifica tu canción aquí y luego hazla. ¡Rellena esta página a
+    lápiz!
+  blocks:
+  - plan:
+    - "Nombre de la canción:"
+    - ["Estilo:", "Tempo:"]
+    - "Kit de batería:"
+    - "Sonido de bajo (1):"
+    - "Sonido de acordes (2):"
+    - "Sonido de melodía (3):"
+  - h3: Orden de la canción (escribe una sección y sus compases en cada casilla)
+  - slots: {count: 8, label: compases}
+  - mission:
+      title: El gran reto
+      items:
+      - Construye el bucle DROP y guárdalo como C.
+      - Haz A, B y D quitando cosas.
+      - Pon la canción en orden y guárdala.
+      - Tócala en modo canción de principio a fin.
+      - Tócala para tu familia. Haz una reverencia.
+  - cert:
+      title: ★ DIPLOMA DE PRODUCCIÓN MUSICAL ★
+      line: "Firmado: ______________________ &nbsp;&nbsp; Fecha: ____________"
