@@ -1,0 +1,193 @@
+part: 1
+pages:
+
+- layout: opener
+  title: Lern deinen<br>FM-1 kennen
+  sub: Ein winziges Musikstudio, das in deinen Rucksack passt.
+  learn:
+  - Einschalten und jeden Button finden
+  - Die vier farbigen Tracks kennenlernen
+  - "Das große Geheimnis entdecken: TIPPEN vs. HALTEN"
+  - Zum ersten Mal Drums und Synths spielen
+
+- title: Das ist der FM-1
+  lead: Hier ist jedes Bedienelement. Du musst dir nicht alles merken. Du lernst sie Stück für Stück kennen.
+  blocks:
+  - panel:
+      view: labels
+      screen: tracks-26
+      callouts:   # [control, label, label x, label y, text anchor]
+      - [MASTER, Lautstärke, 30, 262, end]
+      - [SELECT, Tempo, 30, 310, end]
+      - [PRESETS, Sounds & Kits, 30, 380, end]
+      - [ALGORITHM, Track wählen, 30, 440, end]
+      - [OCT-, Oktave, 30, 500, end]
+      - [SCREEN, Screen, 395, 225, middle]
+      - [K4, 4 Regler, 975, 290, start]
+      - [GLO, Buttons, 975, 400, start]
+      - [REC, REC + PLAY, 975, 473, start]
+      - [B11, Schwarze Tasten, 975, 585, start]
+      - [W16, Weiße Tasten, 975, 668, start]
+  - cols:
+      left:
+      - h3: Regler (die runden Dinger)
+      - text: |
+          [knob:MASTER] ist die **Lautstärke**. [knob:ALGORITHM] wählt, welchen **Track** du spielst.
+          [knob:PRESETS] wählt den **Sound**. [knob:SELECT] stellt das **Tempo** ein (wie schnell).
+
+          [knob:KNOB 1] bis [knob:KNOB 4] ändern das, was die vier kleinen Anzeigen unten auf dem
+          Screen zeigen. Ihre Aufgabe ändert sich auf jedem Screen!
+      right:
+      - h3: Buttons
+      - p: >-
+          [btn:PLAY] startet und stoppt. [btn:REC] nimmt auf. [btn:HOME] bringt dich immer zurück zum
+          Haupt-Screen. Die anderen Buttons öffnen Tools, die du in diesem Buch kennenlernst.
+      - h3: Tasten
+      - p: Die Tasten spielen Noten und Drums. Aber sie können noch VIEL mehr. Du wirst sehen.
+
+- title: Kenn deine Tasten
+  lead: >-
+    Dieses Buch spricht von Tasten mit **Nummern**. Weiße Tasten sind 1 bis 16, von links nach rechts.
+    Schwarze Tasten sind B1 bis B11.
+  blocks:
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers}
+  - cols:
+      left:
+      - tip:
+          title: TASTEN BLIND FINDEN
+          body: >-
+            Auf dem Drum-Track (oder während du einen Layer-Button hältst) **leuchten die Tasten 1, 5, 9 und 13 schwach**.
+            Das teilt die 16 weißen Tasten in **4 Vierergruppen**: 1–4, 5–8, 9–12, 13–16. Musiker
+            zählen in Vierern, das ist also super praktisch.
+      right:
+      - oops:
+          title: IGNORIER DIE AUFGEDRUCKTEN WÖRTER
+          body: >-
+            Unter den schwarzen Tasten stehen Dinge wie **OP1**, **PIT** und **POLY**. Die sind für
+            die alte Software des FM-1. Dein FM-1 läuft mit **SLOOP**, das die Tasten anders benutzt.
+            Nimm einfach die Nummern aus diesem Buch.
+  - h3: Nummern auf Sticker schreiben?
+  - p: >-
+      Wenn du willst, kleb winzige Nummern-Sticker über die weißen Tasten (1 bis 16). Viele echte
+      Producer beschriften ihr Equipment.
+
+- title: Einschalten
+  blocks:
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - press: Schieb den **Power-Schalter** auf der Rückseite des FM-1 (neben der USB-C-Buchse) um.
+        - look: Das SLOOP-Segelboot-Logo erscheint, dann der Haupt-Screen. Er heißt [scr:TRACKS]-Screen.
+        - turn: Dreh [knob:MASTER] ungefähr bis zur Hälfte auf. Das ist die Lautstärke.
+        - press: Drück ein paar weiße Tasten. Du machst Musik!
+      - oops:
+          title: NICHTS PASSIERT?
+          body: |
+            Vielleicht ist der Akku leer. Steck das USB-C-Kabel in ein Ladegerät oder einen Computer und probier's nochmal.
+
+            Kein Ton? Dreh MASTER hoch. Kopfhörer eingesteckt? Dann geht der Sound darüber statt über den Lautsprecher.
+      right:
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - tip:
+          title: ER MERKT SICH ALLES
+          body: >-
+            Wenn du aufhörst zu spielen, speichert der FM-1 deine Musik nach ein paar Sekunden von selbst.
+            Ausschalten, einschalten: alles ist noch da.
+
+- title: Die vier Tracks
+  lead: Der FM-1 ist wie eine Band mit **4 Spielern**. Jeder heißt **Track** und hat seine eigene Farbe.
+  blocks:
+  - tracks:
+    - {name: BLAU, kind: ein Synth, hint: super für Bass}
+    - {name: GRÜN, kind: ein Synth, hint: super für Chords}
+    - {name: GELB, kind: ein Synth, hint: super für Melodie}
+    - {name: ORANGE, kind: die Drums!, hint: 16 Drum-Sounds}
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: tracks-26
+          width: 66mm
+          caption: "Der TRACKS-Screen: vier Tracks, einer pro Reihe. Der markierte ist der, den du gerade spielst."
+      right:
+      - steps:
+        - turn: Dreh [knob:ALGORITHM], um einen Track zu wählen. Der Screen wechselt passend die Farbe.
+        - press: Spiel die Tasten. Du hörst den Sound von **diesem** Track.
+        - turn: Dreh [knob:PRESETS], um den Sound des Tracks zu ändern. Es gibt über 150!
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
+  - note: >-
+      Die Screens in diesem Buch stammen von den Leuten, die SLOOP gemacht haben. Deiner zeigt vielleicht eine
+      neuere Versionsnummer oder sieht minimal anders aus. Es ist dasselbe Prinzip.
+
+- title: "Das große Geheimnis: TIPPEN oder HALTEN"
+  lead: Jeder Button hat **zwei verschiedene Jobs**. Es hängt davon ab, wie du ihn drückst.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          colour: tap
+          title: TIPPEN
+          body: |
+            Kurz drücken und loslassen.
+
+            Öffnet **Seiten** mit Einstellungen auf dem Screen. Nochmal tippen für die nächste Seite.
+
+            [btn:HOME] bringt dich zurück.
+      right:
+      - bigcard:
+          colour: hold
+          title: HALTEN
+          body: |
+            Finger drauflassen.
+
+            Die Tasten und Regler bekommen **neue Jobs**, solange du hältst. Das nennt man einen **Layer**.
+            Lässt du los, ist wieder alles normal.
+  - h3: "Probier's aus: der Mixer-Layer"
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      right:
+      - steps:
+        - hold: "[btn:GLO]. Der Screen zeigt 16 Kacheln. Eine Kachel für jede weiße Taste."
+        - press: "Während du hältst, drück [w:4]. Die orange Kachel **MUTE 4** wird dunkel — die Drums sind stumm!"
+        - press: "Drück [w:4] nochmal. Sie leuchtet wieder orange — die Drums sind zurück."
+        - say: Lass [btn:GLO] los. Alles wieder normal!
+      - tip:
+          title: EINEN LAYER EINRASTEN
+          body: >-
+            Brauchst du beide Hände? Halt einen Layer-Button und **tipp** auf [btn:HOME]. Der Layer bleibt offen
+            (auf dem Screen steht [scr:LOCK]). Tipp nochmal auf [btn:HOME] zum Entsperren.
+
+- title: Erster Jam
+  lead: Bevor du irgendwas baust, spiel einfach drauf los. Jeder Sound im FM-1 wartet darauf, entdeckt zu werden.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: Der Drum-Track
+      - steps:
+        - turn: "[knob:ALGORITHM] auf Track **4** (orange)."
+        - press: Jede weiße Taste ist eine andere Drum. [w:1] ist eine Kick, [w:3] eine Snare, [w:5] eine Hi-Hat.
+        - turn: "[knob:PRESETS] wählt ein anderes **Drum-Kit**. Probier [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
+      - h3: Die Synths
+      - steps:
+          start: 4
+          items:
+          - turn: "[knob:ALGORITHM] auf Track **1**, **2** oder **3**."
+          - turn: "[knob:PRESETS]: Bässe, Pianos, Pads, Leads, Bells, schräge Geräusche…"
+          - tap: "[btn:OCT-] / [btn:OCT+] schieben die Tasten tiefer oder höher. Beide zusammen tippen bringt dich zurück in die Mitte."
+      right:
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
+      - tip:
+          title: DER TASTE-HALTEN-TRICK
+          body: >-
+            Auf dem Drum-Track: halt [btn:OCT-], während du eine Drum anschlägst, für einen **leisen (soft)** Schlag.
+            Halt [btn:OCT+] für einen **HARTEN** Schlag.
+  - mission:
+      title: Sound-Entdecker
+      items:
+      - "Finde 3 Drum-Kits, die dir gefallen. Schreib sie hier auf: ______________________"
+      - Finde einen Bass-Sound, der den Lautsprecher wackeln lässt.
+      - "Finde den schrägsten Sound im FM-1. (Tipp: such nach SCRATCH, ROBOT oder RISER.)"

@@ -1,0 +1,49 @@
+part: 0
+pages:
+
+- layout: cover
+  title: BEAT LAB
+  tagline: Mach Beats, Drops und ganze Songs auf deinem **FM-1**
+  screen: tracks-26
+  owner: "Dieses Beat Lab gehört:"
+  footer: Für den M-VAVE FM-1 mit SLOOP 2.8.5 Firmware
+
+- title: Wie dieses Buch funktioniert
+  lead: >-
+    Dieses Buch ist wie eine LEGO-Anleitung für Musik. Jedes Bild vom FM-1 hat **nummerierte Punkte**.
+    Mach die Punkte der Reihe nach und es passiert etwas Cooles.
+  blocks:
+  - cols:
+      left:
+      - h3: Die Punktfarben
+      - legend:
+          tap: Kurz drücken und sofort wieder loslassen. Zack!
+          press: Eine Taste drücken (eine weiße oder schwarze Taste).
+          hold: Finger DRAUF LASSEN, während du das Nächste machst.
+          turn: Einen Regler drehen. Klick für Klick oder einfach drehen.
+          look: Auf den Screen schauen.
+      right:
+      - h3: Wie alles geschrieben ist
+      - notation:
+        - ["[btn:PLAY]", "ein Button (Knopf)"]
+        - ["[knob:KNOB 2]", "ein Regler (Drehknopf)"]
+        - ["[w:5]", "weiße Taste Nummer 5"]
+        - ["[b:1]", "schwarze Taste Nummer 1"]
+        - ["[scr:KEY C]", "Wörter auf dem Screen"]
+        - ["[btn:SEQ] + [w:3]", "SEQ **halten**, und während du hältst, Taste 3 drücken"]
+  - h3: Die Boxen
+  - cols:
+      left:
+      - tip: Extra-Tricks, die echte Producer benutzen.
+      right:
+      - oops: Wie du es rettest, wenn etwas schiefgeht. (Das wird passieren. Alles gut.)
+  - mission:
+      title: Missionen
+      items:
+      - Am Ende jedes Kapitels gibt es eine Mission. Hak das Kästchen ab, wenn du sie geschafft hast.
+      - Es gibt keine falschen Antworten. Wenn es cool klingt, IST es cool.
+  - road:
+      title: Deine Reise
+      items: [1 · Kennenlernen, 2 · Beats, 3 · Sound & FX, 4 · Melodie, 5 · Songs]
+      body: >-
+        Kommst du nicht weiter? Schau auf die **HILFE!**-Seiten ganz hinten. Auf den allerletzten Seiten gibt es auch ein Cheat-Sheet.

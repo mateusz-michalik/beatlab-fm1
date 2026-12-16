@@ -1,0 +1,379 @@
+part: 2
+pages:
+
+- layout: opener
+  title: Beats
+  sub: Drums sind der Herzschlag jedes Tracks. Lass uns ein paar bauen.
+  learn:
+  - Die 16 Drum-Sounds kennenlernen
+  - Einen Beat durch Einspielen aufnehmen
+  - Beats auf dem **Beat-Grid** bauen, Schritt für Schritt
+  - Techno, Dubstep, Drum & Bass und einen Amen Break machen
+  - Fehler beheben und neu starten
+
+- title: Die 16 Drum-Sounds
+  lead: >-
+    Auf Track 4 ist jede weiße Taste eine Drum. Merk dir, wo die wichtigsten sind: **Kick**, **Snare** und **Hat**.
+  blocks:
+  - panel: {view: keys, lit: drums, key_numbers: true}
+  - drumtable: true
+  - cols:
+      left:
+      - h3: Die großen Drei
+      - text: |
+          **KICK** ([w:1]) ist das WUMM. **SNARE** ([w:3]) und **CLAP** ([w:4]) sind das KNACK.
+          **HAT** ([w:5]) ist das tss-tss-tss, das den Takt hält.
+
+          Fast jeder Beat, der je gemacht wurde, besteht nur aus diesen dreien an verschiedenen Stellen.
+      right:
+      - h3: Kits für deinen Style
+      - table:
+          rows:
+          - [Techno, "[scr:TECHNO] [scr:909] [scr:MINIMAL]"]
+          - [Dubstep, "[scr:DUBSTEP] [scr:TRAP]"]
+          - [Drum & Bass, "[scr:JUNGLE] [scr:BOOMBAP]"]
+          - [House, "[scr:HOUSE] [scr:D.HOUSE]"]
+          - [Schräg, "[scr:GLITCH] [scr:CHIP] [scr:INDUSTR]"]
+
+- title: Einen Beat aufnehmen (mit Click)
+  lead: >-
+    Du spielst, der FM-1 nimmt auf, dann läuft es im Loop endlos weiter. Stellen wir ihn so ein, dass du
+    zuerst einen **Einzähler (Count-in)** bekommst.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: tracks-26
+          marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] auf Track **4** (Drums)."
+        - turn: "[knob:SELECT] stellt das Tempo ein. Probier **100** zum Start. Langsam ist es einfacher."
+        - tap: "[btn:REC]. Auf dem Screen steht [scr:REC READY] und die REC-Lampe blinkt."
+        - turn: "[knob:KNOB 1] auf [scr:TEMPO]. <small>(Zeigt sich nur bei einem brandneuen, leeren Loop.)</small>"
+        - turn: "[knob:KNOB 2] auf **1** Takt (bar)."
+        - turn: "[knob:KNOB 3] auf [scr:COUNT]."
+        - tap: "[btn:PLAY]. Du hörst 4 Clicks: **4, 3, 2, 1**… dann LOS! Spiel deinen Beat."
+        - tap: "[btn:REC], wenn du fertig bist. Dein Beat loopt weiter. [btn:PLAY] stoppt ihn."
+  - cols:
+      left:
+      - h3: 'Dein erster Beat: "Boots and Cats"'
+      - text: |
+          Sag es laut: **BOOTS** and **CATS** and **BOOTS** and **CATS**.
+
+          BOOTS = Kick [w:1]. CATS = Snare [w:3]. Dann füg Hats [w:5] auf jedes „and“ hinzu.
+      right:
+      - tip:
+          title: DEN CLICK ANLASSEN
+          body: |
+            Willst du den Click **während** der Aufnahme hören? Tipp auf [btn:GLO], um die GLOBAL-Seite zu öffnen, und
+            dreh [knob:KNOB 3] (CLICK) auf [scr:REC].
+
+            Der FM-1 rückt deine Schläge für dich auf den Takt, sie müssen also nicht perfekt sein.
+
+- title: Mehr obendrauf aufnehmen
+  lead: >-
+    Drück [btn:REC], während dein Beat läuft, und alles, was du spielst, wird **hinzugefügt**.
+    Producer nennen das **Overdubbing**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: "[btn:PLAY], um deinen Beat zu starten."
+        - tap: "[btn:REC]. Du nimmst sofort auf (die REC-Lampe bleibt an)."
+        - press: Spiel ein paar extra Drums. Eine Clap auf Zählzeit 2 und 4? Ein Crash am Anfang?
+        - tap: "[btn:REC] nochmal, um die Aufnahme zu stoppen. Der Beat läuft weiter."
+      - h3: Drum-Rolls!
+      - steps:
+          start: 5
+          items:
+          - hold: "[btn:ARP] und halt die Hat [w:5]. Sofort ein **brrrrrrt** Hi-Hat-Roll, perfekt im Takt."
+          - turn: Hältst du noch [btn:ARP]? Dreh [knob:KNOB 1], um den Roll schneller oder langsamer zu machen.
+      - note: Mach Schritt 5 und 6 während der Aufnahme, dann wird der Roll mit aufgenommen.
+      right:
+      - panel:
+          screen: tracks-rec
+          marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
+      - tip:
+          title: LEISE UND HARTE SCHLÄGE
+          body: >-
+            Halt [btn:OCT-], während du anschlägst, für Ghost Notes (leise Schläge). Halt [btn:OCT+] für HARTE
+            Schläge. Echte Drummer mischen leise und harte Schläge. Genau das gibt einem Beat **Groove**.
+  - mission:
+      title: Nimm es auf
+      items:
+      - Nimm „Boots and Cats“ bei 100 BPM auf.
+      - Mach ein Overdub mit einer Clap oder Open Hat obendrauf.
+      - Nimm einen Hat-Roll mit ARP auf.
+
+- title: Upps! Fehler beheben
+  lead: Jeder vermasselt mal eine Aufnahme. Profi-Producer machen das den ganzen Tag. So rettest du es.
+  blocks:
+  - fixes:
+    - title: DAS LETZTE RÜCKGÄNGIG MACHEN (UNDO)
+      panel: {marks: ["1 EDIT hold", "2 OCT- press"], view: top, tags: true}
+      body: |
+        Halt [btn:EDIT], drück [btn:OCT-]. Das Letzte, was du gemacht hast, ist weg.<br>Doch anders überlegt?
+        Halt [btn:EDIT], drück [btn:OCT+] für **Redo**.
+
+        *Undo geht nur **einen** Schritt zurück, also mach es sofort.*
+    - title: EINEN DRUM-SOUND LÖSCHEN
+      panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
+      body: |
+        Halt [btn:EDIT], drück die Drum, die weg soll (hier die Hat [w:5]).
+
+        **Gestoppt:** diese Drum wird aus dem ganzen Beat gelöscht.<br>**Läuft:** es löscht nur, solange
+        du die Taste gedrückt hältst. Wie ein Radiergummi!
+  - cols:
+      left:
+      - oops:
+          title: DIESEN TRACK NEU STARTEN
+          body: |
+            Halt [btn:REC] für etwa 2 Sekunden. Auf dem Screen füllt sich ein Ring. Wenn er voll ist, wird der
+            gewählte Track **gelöscht**. Lässt du zu früh los, passiert nichts.
+
+            Doch anders überlegt? Undo holt ihn zurück.
+      right:
+      - oops:
+          title: ALLES NEU STARTEN
+          body: >-
+            Willst du einen komplett frischen, leeren Loop? Das steht auf der Seite **Neu anfangen** in Teil 5.
+            Deine gespeicherten Songs bleiben dabei erhalten.
+
+- title: Das Beat-Grid
+  lead: >-
+    Aufnehmen macht Spaß. Aber mit dem **Beat-Grid** baust du PERFEKTE Beats. Ein Takt Musik ist in
+    **16 Steps** geteilt, und die 16 weißen Tasten SIND diese Steps.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: drums-grid, width: 62mm, caption: "Das DRUMS-Grid. Jede Reihe ist ein Drum-Sound, jede Spalte ein Step."}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] auf Track **4**."
+        - tap: "[btn:SEQ]. Das Beat-Grid öffnet sich. (Siehst du Pads statt einem Grid? Tipp auf [btn:SEQ], bis du das Grid siehst.)"
+        - press: >-
+            Eine **schwarze Taste** wählt, an welcher Drum du arbeitest. [b:1] = Kick.
+            Die [scr:SOUND]-Anzeige zeigt ihren Namen.
+        - press: >-
+            Jetzt ist jede **weiße Taste** ein Step. Drück [w:1], um eine Kick auf Step 1 zu setzen. Drück sie nochmal,
+            um sie zu entfernen. Leuchtende Tasten = Steps, die spielen.
+        - tap: "[btn:PLAY], um es zu hören. Du kannst einfach weiter Steps hinzufügen, während es läuft."
+  - panel:
+      screen: drums-grid
+      width: 86%
+      marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
+      lit: {W1: orange, W5: orange, W9: orange, W13: orange}
+      caption: Vier Kicks auf den Steps 1, 5, 9 und 13. Das ist der Anfang von fast jedem Dance-Track!
+
+- title: Drums mit den schwarzen Tasten wählen
+  lead: >-
+    Auf dem Beat-Grid wählen die schwarzen Tasten die Drum, **ohne einen Ton zu machen**. Hier siehst du, welche Taste was ist.
+  blocks:
+  - panel: {view: keys, key_text: black-numbers, black_labels: grid, lit: grid}
+  - cols:
+      left:
+      - h3: Paare
+      - p: "Manche schwarzen Tasten haben **zwei** Sounds. Einmal drücken für den ersten, nochmal für den zweiten:"
+      - p: >-
+          [b:1] KICK ↔ KICK 2 · [b:2] SNARE ↔ SNARE 2<br>[b:5] HAT ↔ PEDAL HAT ·
+          [b:7] LOW TOM ↔ HI TOM<br>[b:10] SHAKER ↔ CONGA
+      right:
+      - oops:
+          title: IMMER AUF DEN SCREEN SCHAUEN
+          body: >-
+            Schau auf die [scr:SOUND]-Anzeige, bevor du weiße Tasten drückst. Wenn dort [scr:KICK 2] steht, du aber
+            [scr:KICK] wolltest, drück die schwarze Taste nochmal.
+  - h3: Die Rezeptkarten lesen
+  - p: >-
+      Auf den nächsten Seiten gibt es Beat-Rezepte. Jede Reihe ist eine Drum. Farbige Kästchen sind Steps zum
+      Einschalten. Die Zahl im Kästchen ist die weiße Taste, die du drückst.
+  - grid: [[KICK, [1, 5, 9, 13]]]
+  - p: >-
+      Diese Reihe bedeutet also: drück [b:1], um KICK zu wählen, dann drück [w:1] [w:5] [w:9] [w:13].
+      Ein **blasses** Kästchen bedeutet ein **leiser (soft)** Schlag. Wie das geht, steht auf der Amen-Seite.
+
+- layout: recipe
+  title: TECHNO
+  sub: Four-on-the-floor. Die Kick hört nie auf.
+  bpm: 130
+  kit: TECHNO
+  rows:
+  - [KICK, [1, 5, 9, 13]]
+  - [CLAP, [5, 13]]
+  - [OPEN HAT, [3, 7, 11, 15]]
+  - [RIM, [4, 11, 14]]
+  vibe: >-
+    Bei Techno trifft die Kick auf jeden einzelnen Schlag: **WUMM WUMM WUMM WUMM**. Die Open Hat
+    auf den Off-Beats macht daraus **wumm-TSS wumm-TSS**.
+  level_up: >-
+    Füg einen **SHAKER** ([b:10]) auf jeden Step hinzu, 1 bis 16. Später, wenn du Bass oder Chords hinzufügst (Teil 4),
+    halt [btn:FX] und dreh [knob:KNOB 3] (DUCK), damit die Synths mit der Kick pumpen, wie in einem echten Club-Track.
+  mission:
+    title: Techno
+    items:
+    - Tipp das Rezept ein und drück PLAY.
+    - Probier die Kits 909 und MINIMAL. Welches knallt am härtesten?
+    - Verschieb den RIM auf andere Steps, bis es richtig bouncy klingt.
+
+- layout: recipe
+  title: DUBSTEP
+  sub: Half-time. Langsam und SCHWER.
+  bpm: 140
+  kit: DUBSTEP
+  rows:
+  - [KICK, [1, 11]]
+  - [SNARE, [9]]
+  - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - [OPEN HAT, [16]]
+  vibe: >-
+    Dubstep ist schnell (140), aber **fühlt** sich langsam an, weil die Snare nur einmal pro Takt schlägt, genau in
+    der Mitte auf Step 9. In all dem Platz ist Raum für den riesigen Wobble-Bass (Teil 4).
+  level_up: >-
+    Setz eine zweite Kick auf Step **8** oder **12**, damit es hüpft. Füg auch eine CLAP ([b:4]) auf Step 9 hinzu,
+    damit Snare und Clap zusammen schlagen. Das gibt ein viel fetteres KNACK.
+  mission:
+    title: Dubstep
+    items:
+    - Tipp das Rezept ein.
+    - Probier das TRAP-Kit mit demselben Pattern.
+    - Nimm einen ARP Hat-Roll auf den Steps 13 bis 16 auf.
+
+- layout: recipe
+  title: DRUM & BASS
+  sub: Der Two-Step. Schnell und treibend.
+  bpm: 174
+  kit: JUNGLE
+  rows:
+  - [KICK, [1, 11]]
+  - [SNARE, [5, 13]]
+  - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - [SHAKER, [2, 4, 6, 8, 10, 12, 14, 16]]
+  vibe: >-
+    Drum & Bass rast mit etwa **174** dahin. Kick und Snare tanzen umeinander herum:
+    **WUMM - KNACK - - WUMM - KNACK**. Dieses Pattern heißt **Two-Step**.
+  level_up: >-
+    Dreh Swing ein wenig hoch: auf dem [scr:TRACKS]-Screen dreh [knob:KNOB 1] (Swing) auf etwa
+    **20%**. Das lässt die Hats shuffeln. Probier dann ein RIDE ([b:9]) statt der HAT.
+  mission:
+    title: DnB
+    items:
+    - Tipp den Two-Step bei 174 ein.
+    - Mach ihn langsamer auf 140, dann schneller auf 180. Wo klingt er am besten?
+    - Füg eine Ghost-Kick auf Step 14 hinzu.
+
+- class: rec
+  blocks:
+  - recipe_head:
+      kicker: BEAT-REZEPT · LEGENDÄR
+      title: THE AMEN BREAK
+      sub: Der berühmteste Drum-Beat der Geschichte (unsere Version).
+      bpm: 170
+      kit: JUNGLE
+  - lead: >-
+      1969 spielte ein Drummer namens Gregory Coleman ein 6-sekündiges Drum-Solo. Jahrzehnte später zerschnitten Producer
+      es und erfanden damit **Jungle** und **Drum & Bass**. Hier ist eine Version zum Eintippen.
+  - grid: &amen
+    - [KICK, [1, 3, 11, 12]]
+    - [SNARE, [5, 8, 10, 13, 16], [8, 10, 16]]   # third list = soft (ghost) hits
+    - [RIDE, [1, 3, 5, 7, 9, 11, 13, 15]]
+    - [CRASH, [1]]
+  - keylist: *amen
+  - cols:
+      ratio: w55
+      left:
+      - h3: Die leisen Snares machen
+      - p: "Die blassen Snares (8, 10, 16) sind **Ghost Notes**: ganz leise Tipper. Auf dem Grid:"
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:KNOB 1] auf [scr:SNARE]."
+          - turn: "[knob:KNOB 2] auf Step **8**."
+          - turn: "[knob:KNOB 4] (LEVEL) auf [scr:SOFT] oder [scr:GHOST]."
+          - say: Mach dasselbe für die Steps 10 und 16.
+      right:
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - tip:
+          title: MACH ZWEI TAKTE DRAUS
+          body: >-
+            Halt [btn:EDIT] und dreh [knob:KNOB 2] einen Klick nach rechts: der Beat verdoppelt sich auf 32 Steps
+            (eine Kopie von sich selbst). Auf dem Grid tipp auf [btn:OCT+], um die Steps 17–32 zu sehen. Wähl auf
+            dieser Seite KICK ([b:1]) und drück [w:12], um sie wegzunehmen. Dann wähl SNARE ([b:2]): drück [w:13]
+            (aus) und [w:15] (an). Jetzt wiederholt es sich nicht so oft.
+
+- class: rec
+  kicker: MEHR REZEPTE
+  title: Bonus-Beats
+  lead: Gleiche Idee, andere Styles. Kit wählen, Tempo einstellen, eintippen.
+  blocks:
+  - minirec:
+      title: HOUSE
+      bpm: 124
+      kit: HOUSE
+      rows:
+      - [KICK, [1, 5, 9, 13]]
+      - [CLAP, [5, 13]]
+      - [OPEN HAT, [3, 7, 11, 15]]
+      - [SHAKER, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]]
+  - minirec:
+      title: TRAP
+      bpm: 140
+      kit: TRAP
+      rows:
+      - [KICK, [1, 7, 11]]
+      - [CLAP, [9]]
+      - [HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
+      note: "Bei Trap-Hats geht es um Rolls: nimm einen ARP-Roll ([btn:ARP] + [w:5]) über die Steps 13–16 auf."
+  - minirec:
+      title: BREAKBEAT
+      bpm: 132
+      kit: BOOMBAP
+      rows:
+      - [KICK, [1, 8, 11]]
+      - [SNARE, [5, 13]]
+      - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      - [OPEN HAT, [16]]
+
+- title: Groove-Tools
+  lead: Dein Beat läuft. Jetzt sorg dafür, dass er sich richtig **gut anfühlt**.
+  blocks:
+  - cards:
+    - title: Tempo
+      body: >-
+        Auf dem [scr:TRACKS]-Screen dreh [knob:SELECT]. Oder halt [btn:GLO] und tipp [w:16] 4 Mal im Takt.
+        Das ist **Tap Tempo**.
+    - title: Swing
+      body: >-
+        Auf [scr:TRACKS] ist [knob:KNOB 1] Swing. 0 ist robotergerade. Dreh ihn hoch und der Beat
+        shuffelt. Hip-Hop liebt das. Techno meistens nicht.
+    - title: Beat verschieben
+      body: >-
+        Halt [btn:EDIT] und dreh [knob:KNOB 1]. Jeder Schlag rutscht einen Step nach hinten oder vorn.
+        Klingt wie ein komplett neuer Beat!
+    - title: Fills
+      body: >-
+        Halt [btn:GLO] + halt [w:9]: die Drums spielen einen **Fill**, solange du hältst.
+        [btn:GLO] + [w:10]: der ganze nächste Takt ist ein Fill.
+    - title: Verdoppeln
+      body: >-
+        Halt [btn:EDIT] und dreh [knob:KNOB 2] nach rechts: der Beat wird doppelt so lang (kopiert).
+        Nach links: halb so lang.
+    - title: Sound-Feinschliff
+      body: >-
+        Auf dem Grid tipp auf [btn:SEQ] bis zur [scr:SOUND]-Seite. Drück eine Taste, um eine Drum zu wählen, dann
+        macht [knob:KNOB 2] TUNE sie höher oder tiefer, [knob:KNOB 3] DECAY macht sie kürzer oder länger.
+  - tip:
+      title: EIN FILL, DER NUR MANCHMAL SPIELT
+      body: >-
+        Willst du einen Snare-Roll, der nur spielt, wenn du ihn abrufst? Halt [btn:SEQ], halt den Step und
+        tipp auf [btn:OCT+], bis ein kleines [scr:F] erscheint. Dieser Step ist jetzt **FILL ONLY**. Er spielt
+        nur, wenn du [btn:GLO] + [w:9] hältst. Profi-Move!
+  - mission:
+      title: Groove
+      items:
+      - Bau einen Beat bei 90 BPM mit richtig viel Swing.
+      - Nutz EDIT + KNOB 1, um einen Beat zu verschieben, und entscheide, ob er besser klingt.
+      - Stimm die Kick runter, bis sie RIESIG klingt.

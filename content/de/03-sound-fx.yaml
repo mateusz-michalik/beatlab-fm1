@@ -1,0 +1,125 @@
+part: 3
+pages:
+
+- layout: opener
+  title: Sound<br>& FX
+  sub: Verdrehen, crushen, Echo, rückwärts. Mach, dass es klingt wie bei niemand anderem.
+  learn:
+  - 27 Sofort-Effekte nutzen, während der Beat läuft
+  - Den Filter sweepen wie ein DJ
+  - Echo und Reverb hinzufügen
+  - Muten, solo schalten und einen Drop machen
+
+- title: Punch-in-Effekte
+  lead: >-
+    Halt [btn:FX] und jede Taste wird zu einem **Effekt**. Er bleibt nur, solange du die Taste hältst.
+    Lässt du los, ist wieder alles normal. Es wird nichts aufgenommen, du kannst also nichts kaputtmachen!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: punch-26, width: 60mm, caption: "FX halten: weiße Tasten sind die breiten Kacheln, schwarze Tasten sitzen darüber."}
+      right:
+      - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:PLAY] deinen Beat."
+          - hold: "[btn:FX]."
+          - press: "Halt [w:7]: **Tape Stop**! Der ganze Track wird langsamer und stirbt ab."
+  - fxkeys: true
+  - tip:
+      title: SCHWARZE TASTEN AUCH
+      body: >-
+        Mit gehaltenem [btn:FX] haben die schwarzen Tasten 11 weitere. Die besten: [b:1] **Kill Low** (der Bass
+        verschwindet und knallt dann wieder rein!), [b:4] **Rewind**, [b:8] **Freeze**, [b:11] **Fade Out**.
+
+- title: DJ-Regler
+  lead: Während du [btn:FX] hältst, werden die vier Regler zu DJ-Kontrollen für den ganzen Track.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: punch-26
+          marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
+      right:
+      - steps:
+        - hold: "[btn:FX] (oder einrasten: [btn:FX] halten und [btn:HOME] antippen)."
+        - turn: >-
+            [knob:KNOB 1] **FILTER**. Links = dumpf und unter Wasser. Rechts = dünn und blechern.
+            Mitte = aus. Dreh ihn langsam hoch für ein Build-up!
+        - turn: "[knob:KNOB 2] **DUST**. Lässt es klingen wie eine alte, staubige Schallplatte."
+        - turn: "[knob:KNOB 3] **DUCK**. Deine Synth-Tracks pumpen mit der Kick. Sehr Techno."
+        - turn: "[knob:KNOB 4] **TRACK FILTER**. Wie KNOB 1, aber nur für den Track, den du gewählt hast."
+  - cols:
+      left:
+      - tip:
+          title: THROWS
+          body: >-
+            Halt [btn:FX] + [btn:OCT-]: alles versinkt in **Reverb**, solange du hältst.
+            [btn:FX] + [btn:OCT+]: ein riesiges **Echo**. Mach das auf dem letzten Schlag vor dem Drop.
+      right:
+      - mission:
+          title: DJ
+          items:
+          - Sweepe den Filter über 4 Takte von links zur Mitte.
+          - Mach einen Tape Stop am Ende eines Takts.
+          - Kill die Bässe (Kill Low) und bring sie auf der 1 zurück.
+
+- title: Echo und Reverb
+  lead: "Reverb lässt einen Sound klingen, als wäre er in einem riesigen Raum. Echo (Delay) wiederholt ihn: hey… hey… hey…"
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM]: wähl einen Synth-Track (1, 2 oder 3)."
+        - tap: "[btn:FX]. Die FX-Seite öffnet sich."
+        - turn: "[knob:KNOB 3] **DLY**: mehr Echo."
+        - turn: "[knob:KNOB 4] **REV**: mehr Reverb."
+      - p: "[knob:KNOB 1] DST fügt **Distortion** hinzu (knackig-verzerrt!). [knob:KNOB 2] CHO fügt Chorus hinzu (breit und schimmernd)."
+  - tip:
+      title: MEHR FX-SEITEN
+      body: >-
+        Tipp immer wieder auf [btn:FX], um durch mehr Seiten zu blättern: **FILTER**, **SLICER** (zerhackt den
+        Sound in Rhythmen), **INSERT** (Fuzz, Crush, Phaser…) sowie die Echo- und Reverb-Einstellungen.
+        Dreh [knob:SELECT], um eine Seite zurückzugehen.
+  - oops:
+      title: DRUMS SIND ANDERS
+      body: >-
+        Drum-Reverb wohnt auf dem Drum-Grid: tipp auf Track 4 auf [btn:SEQ], bis du auf der **Kit**-Seite
+        bist. [knob:KNOB 3] ist Reverb für die Drums.
+
+- title: Der Mixer & der DROP
+  lead: >-
+    Halt [btn:GLO] für den **Mixer**. Tracks stummzuschalten (Mute) und wieder reinzuholen ist das Geheimnis, mit dem DJs und Producer
+    Spannung aufbauen.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: mix-layer, width: 60mm, caption: "Der MIX-Layer: obere Reihe mutet, zweite Reihe schaltet solo."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:GLO] + [w:1]–[w:4]", "Track 1–4 **muten**"]
+          - ["[btn:GLO] + [w:5]–[w:8]", "Track 1–4 **solo** (nur dieser spielt)"]
+          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Lautstärke** von Track 1–4"]
+          - ["[btn:GLO] + [w:9]", "Drum-**Fill**"]
+          - ["[btn:GLO] + [w:16]", "**Tap** Tempo"]
+  - h3: So machst du einen DROP
+  - steps:
+    - hold: "[btn:GLO] und mute die Drums ([w:4]) und den Bass ([w:1]). Nur die Chords oder die Melodie spielen weiter."
+    - hold: "[btn:FX] und dreh [knob:KNOB 1] ein paar Takte lang langsam nach rechts. Spannung…"
+    - hold: "Auf dem letzten Schlag: [btn:FX] + [btn:OCT-] für einen Reverb-Throw."
+    - press: "Genau auf der **1**: dreh den Filter zurück in die Mitte und entmute Drums und Bass. **DROP!**"
+  - mission:
+      title: Drop it
+      items:
+      - Mach einen Drop mit deinem Techno- oder Dubstep-Beat.
+      - Zeig es jemandem. Schau dir das Gesicht an.

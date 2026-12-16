@@ -1,0 +1,202 @@
+part: 5
+pages:
+
+- layout: opener
+  title: Songs
+  sub: Ein Loop ist cool. Ein SONG nimmt die Leute mit auf eine Reise.
+  learn:
+  - "Sections verstehen: Intro, Build, Drop, Outro"
+  - Loops in die Slots A, B, C und D speichern
+  - Einen gespeicherten Loop ändern und reparieren
+  - Deinen Song live spielen oder die Reihenfolge aufnehmen
+  - Neu anfangen
+
+- title: Wie Songs funktionieren
+  lead: >-
+    Ein Song sind ein paar Loops, die der Reihe nach gespielt werden. Der FM-1 hat 4 Slots für Loops, genannt **Sections**:
+    **A**, **B**, **C** und **D**.
+  blocks:
+  - sections:
+    - {letter: A, name: INTRO, hint: nur Drums & Chords}
+    - {letter: B, name: BUILD, hint: "Bass dazu, Filter hoch"}
+    - {letter: C, name: DROP, hint: alles!}
+    - {letter: D, name: BREAK, hint: "keine Drums, chill"}
+  - h3: "Dann könnte ein Song so laufen:"
+  - songline: [[A, 4 Takte], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - h3: "Der Trick: Bau den DROP zuerst"
+  - p: >-
+      Mach zuerst deinen größten, besten Loop: Beat, Bass, Chords, Melodie. Dann mach die anderen Sections,
+      indem du **Dinge wegnimmst**. Viel einfacher, als jedes Mal bei Null anzufangen.
+  - cols:
+      left:
+      - tip:
+          title: DEIN ARBEITS-LOOP
+          body: >-
+            Das, was du gerade spielst und bearbeitest, ist dein **Arbeits-Loop (Working Loop)**. Sections A–D sind
+            wie Speicherstände in einem Spiel. Du kopierst deinen Loop in einen Slot und kannst einen Slot zurück
+            in deinen Loop laden.
+      right:
+      - oops:
+          title: EIN SONG NACH DEM ANDEREN
+          body: >-
+            Der FM-1 speichert einen Song (vier Sections). Willst du einen fertigen Song behalten und einen neuen
+            starten? Bitte einen Erwachsenen, ein Backup auf dem Computer zu speichern (siehe ganz hinten in diesem Buch).
+
+- title: Deine Loops speichern
+  lead: Halt [btn:SAVE] und die oberen zwei Tastenreihen werden zu deinen Section-Buttons.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: save-layer, width: 60mm, caption: "SAVE halten: Reihe 1 spielt A–D, Reihe 2 speichert A–D."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]", "Deinen Loop in A, B, C, D **speichern**"]
+          - ["[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]", "Section A, B, C, D **abspielen**"]
+          - ["[btn:SAVE] + [w:13]", "Zwischen **Loop**- ↔ **Song**-Modus wechseln"]
+          - ["[btn:SAVE] + [w:14]", "Die Song-Reihenfolge **aufnehmen**"]
+          - ["[btn:SAVE] + [w:16]", "Der **SONG**-Screen"]
+  - h3: Sections aus deinem Drop machen
+  - steps:
+    - hold: "[btn:SAVE] + [w:7]: dein voller Loop ist als **C** (der Drop) gespeichert. Auf dem Screen steht [scr:SAVED C]."
+    - hold: >-
+        Mach das **Intro**: stoppen, Track 4 wählen, Kick löschen ([btn:EDIT] + [w:1]) und
+        Bass löschen (Track 1, [btn:REC] halten). Dann [btn:SAVE] + [w:5], um ihn als **A** zu speichern.
+    - hold: >-
+        [btn:SAVE] + [w:3] (im Stopp) lädt den Drop wieder zurück. Änder ihn zu einem **Build**.
+        Speichere mit [btn:SAVE] + [w:6] als **B**.
+    - hold: "Lade C nochmal, lösch die Drums (Track 4, [btn:REC] halten). Speichere mit [btn:SAVE] + [w:8] als **D**."
+  - oops:
+      title: EINE SECTION ÜBERSCHREIBEN
+      body: >-
+        Wenn in einem Slot schon etwas liegt, fragt der FM-1 zur Sicherheit nach: drück dieselbe Taste
+        **innerhalb von 3 Sekunden nochmal**, um sie zu überschreiben.
+
+- title: Einen gespeicherten Loop ändern
+  lead: Section B schon gespeichert, aber du willst noch was ändern? Laden, ändern, wieder speichern.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: save-layer
+          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 press", "4 SAVE hold @640,522", "4 W6 press"]
+          lit: {W2: green, W6: green}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] zum **Stoppen**."
+        - hold: "[btn:SAVE] + [w:2]. Section B ist jetzt dein Arbeits-Loop."
+        - press: "Änder alles, was du willst: Drums, Bass, Sounds, Effekte, Tempo."
+        - hold: "[btn:SAVE] + [w:6], dann drück [w:6] innerhalb von 3 Sekunden nochmal. B ist aktualisiert!"
+  - h3: Loops live umschalten
+  - p: >-
+      Während die Musik läuft, springt [btn:SAVE] + [w:1]–[w:4] zu einer anderen Section. Er wartet bis zum
+      Ende des Takts, damit es immer im Takt bleibt. So **performst** du einen Song.
+  - tip:
+      title: SCHNELLE KETTE (QUICK CHAIN)
+      body: >-
+        Lass [btn:SAVE] gedrückt und tipp mehrere Section-Tasten an, wie [w:1] [w:1] [w:2] [w:3]. Lass los.
+        Der FM-1 spielt sie in dieser Reihenfolge, immer im Kreis: A A B C A A B C…
+  - oops:
+      title: LÄSST SICH NICHT ÄNDERN?
+      body: >-
+        Wenn auf dem Screen [scr:STOP THE SONG FIRST] steht, drück [btn:PLAY] zum Stoppen. Manche Änderungen funktionieren
+        nur, wenn die Musik gestoppt ist.
+
+- title: Deinen Song in Reihenfolge bringen
+  lead: Zwei Wege, die Reihenfolge deines Songs festzulegen. Nimm den, der dir besser gefällt.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          title: "WEG 1: SPIEL IHN"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] deine Musik."
+              - hold: "[btn:SAVE] + [w:14]. Ab dem nächsten Takt schreibt der FM-1 alles mit, was du spielst."
+              - hold: "Wechsle Sections mit [btn:SAVE] + [w:1]–[w:4], wann immer du willst."
+              - tap: "[btn:PLAY] zum Stoppen. Dein Song ist gespeichert."
+      right:
+      - bigcard:
+          title: "WEG 2: SCHREIB IHN"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] zum Stoppen. Geh zu [scr:TRACKS] ([btn:HOME]), dann tipp auf [btn:SAVE]. Der SONG-Screen öffnet sich."
+              - turn: "[knob:KNOB 4] legt fest, wie viele Teile dein Song hat (bis zu 16)."
+              - turn: >-
+                  [knob:KNOB 1] wählt einen Teil. [knob:KNOB 2] wählt seine Section (A–D).
+                  [knob:KNOB 3] wählt die Anzahl der Takte.
+              - tap: "[btn:SAVE], um den Song zu speichern."
+  - h3: Spiel deinen Song
+  - panel:
+      width: 78%
+      tags: true
+      marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
+      lit: {W13: yellow}
+  - p: >-
+      Halt [btn:SAVE], drück [w:13]: der Screen wechselt in den **Song**-Modus. Drück [btn:PLAY]: dein
+      ganzer Song spielt von Anfang bis Ende! Mach [btn:SAVE] + [w:13] nochmal, um zurück in den **Loop**-Modus zu gehen.
+
+- title: Neu anfangen
+  lead: Lust auf einen brandneuen, leeren Loop? So geht's. Deine gespeicherten Sections A–D bleiben **sicher erhalten**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 PLAY tap", "2 GLO tap", "3 SAVE tap", "4 SELECT turn", "5 K4 turn"]}
+      right:
+      - steps:
+        - tap: "[btn:PLAY], um die Musik zu stoppen."
+        - tap: "[btn:GLO] (jede Seite geht; wir müssen nur den TRACKS-Screen verlassen)."
+        - tap: "[btn:SAVE]. Die SAVE-Seiten öffnen sich."
+        - turn: "[knob:SELECT], bis oben auf dem Screen [scr:TOOLS] steht."
+        - turn: >-
+            [knob:KNOB 4] (NEW) einen Klick. Auf dem Screen steht [scr:AGAIN: NEW]. Dreh ihn **sofort noch einen
+            Klick** weiter.
+      - p: Fertig! Vier leere Tracks mit den Start-Sounds, bei 90 BPM.
+  - cards:
+    - title: Nur ein Track?
+      body: Halt [btn:REC] für 2 Sekunden. Nur der gewählte Track wird gelöscht.
+    - title: Nur eine Drum?
+      body: "Im Stopp: halt [btn:EDIT] und drück die Taste der Drum. Aus dem ganzen Beat gelöscht."
+    - title: Upps, falsche Taste!
+      body: "[btn:EDIT] + [btn:OCT-] macht es rückgängig. Mach es sofort."
+  - oops:
+      title: SEI VORSICHTIG
+      body: >-
+        Bevor du neu anfängst, speichere alles, was dir gefällt, in einer Section. NEW behält nur das, was in
+        A, B, C und D liegt.
+
+- kicker: LETZTE MISSION
+  title: Bau einen ganzen Track
+  lead: >-
+    Du weißt jetzt alles, was du brauchst. Plane deinen Track hier und bau ihn dann. Füll diese Seite mit einem Bleistift aus!
+  blocks:
+  - plan:
+    - "Track-Name:"
+    - ["Style:", "Tempo:"]
+    - "Drum-Kit:"
+    - "Bass-Sound (1):"
+    - "Chord-Sound (2):"
+    - "Melodie-Sound (3):"
+  - h3: Song-Reihenfolge (schreib eine Section und Takte in jedes Kästchen)
+  - slots: {count: 8, label: Takte}
+  - mission:
+      title: Die große Mission
+      items:
+      - Bau den DROP-Loop und speichere ihn als C.
+      - Mach A, B und D, indem du Dinge wegnimmst.
+      - Bring den Song in Reihenfolge und speichere ihn.
+      - Spiel ihn im Song-Modus von Anfang bis Ende ab.
+      - Spiel ihn deiner Familie vor. Verbeug dich.
+  - cert:
+      title: ★ ZERTIFIZIERTER PRODUCER ★
+      line: "Unterschrift: ______________________ &nbsp;&nbsp; Datum: ____________"
