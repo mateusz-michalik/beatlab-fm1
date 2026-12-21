@@ -1,0 +1,74 @@
+part: 1
+pages:
+
+- layout: opener
+  title: Make<br>a groove
+  sub: Your beat already works. Now make it bounce your way.
+  learn:
+  - Make a beat with just three drum sounds
+  - Move the snare and hear the rhythm change
+  - Give the beat one little twist of your own
+  - Pick a beat for your song
+
+- title: One beat, three sounds
+  lead: >-
+    Count **1, 2, 3, 4**. In the grid those four counts land on steps
+    **1, 5, 9 and 13**. Let's give each drum a job.
+  blocks:
+  - p: >-
+      Start with an empty loop. See **Start fresh** in BEAT LAB, Part 5, if you need it.
+      Keep the same drum kit for both pages.
+  - panel:
+      view: full
+      width: 75%
+      screen: drums-grid
+      marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 SEQ tap", "4 B1 press",
+              "4 B2 press", "4 B5 press", "5 PLAY tap"]
+  - steps:
+    - turn: "[knob:ALGORITHM] to track **4** (orange)."
+    - turn: "On [scr:TRACKS], turn [knob:SELECT] to **140**."
+    - tap: "[btn:SEQ] until you see the drum grid."
+    - press: >-
+        For each row below, pick the sound with its black key.
+        Then turn on the numbered steps with the white keys.
+    - tap: "[btn:PLAY]. Count along with the kick. Which two counts get a snare?"
+  - grid:
+    - [KICK, [1, 5, 9, 13]]
+    - [SNARE, [5, 13]]
+    - [HAT, [3, 7, 11, 15]]
+  - oops: >-
+      See [scr:SNARE 2] or [scr:PEDAL HAT]? Press that black key again to get
+      [scr:SNARE] or [scr:HAT]. Check the [scr:SOUND] dial before adding steps.
+
+- title: Move the snare
+  lead: >-
+    Same tempo, same kick, same hats. Move just the snare.
+    Can you make the beat feel slower without turning it down?
+  blocks:
+  - panel:
+      view: keys
+      key_numbers: true
+      key_text: black-numbers
+      marks: ["1 B2 press", "2 W5 press", "2 W13 press", "3 W9 press"]
+      lit: {W9: "grid:SNARE"}
+      caption: The lit key shows where the snare ends up.
+  - steps:
+    - press: "Pick [scr:SNARE] with [b:2]."
+    - press: "Switch off the old snare hits at [w:5] and [w:13]."
+    - press: "Switch on [w:9]. Now the snare hits just once in the bar."
+  - grid:
+    - [KICK, [1, 5, 9, 13]]
+    - [SNARE, [9]]
+    - [HAT, [3, 7, 11, 15]]
+  - tip:
+      title: HEAR THE ROOM BETWEEN THE HITS
+      body: >-
+        Keep counting with the kick. The snare now lands on count **3**. That gives the beat
+        a **half-time** feel. Try turning off the kicks on [w:5] and [w:13] after picking
+        [scr:KICK] with [b:1]. Does it feel even more spacious?
+  - mission:
+      title: Make it yours
+      items:
+      - Switch back to the first snare pattern and listen again.
+      - Pick the version you like. Move one kick or hat and see what changes.
+      - "Keep your favourite beat for your song. Give it a name: ____________________"
