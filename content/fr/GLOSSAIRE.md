@@ -15,7 +15,7 @@ pour que tout le livre reste cohérent. Si un terme manque, l'ajouter ici avant 
 - Tout bloc `panel:` et ses enfants (`marks`, `lit`, coordonnées de `callouts`…) : copié de l'anglais sans rien changer, **sauf `caption`** (sous-titre de l'image) et les **libellés texte de `callouts`**, qui se traduisent.
 - Tout ce qui est dans `[scr:…]`, `[btn:…]`, `[knob:…]`, `[w:…]`, `[b:…]`, `[act:…]` (c'est ce qu'affiche le FM-1, en anglais).
 - Noms de sons, de kits et de presets : `KICK`, `SNARE`, `HAT`, `OPEN HAT`, `JUNGLE`, `ACID 303`, `WOBBLE`, `RAVE STAB`…
-- Noms de pages/paramètres de SLOOP cités dans le texte : TRACKS, FX, SLICER, INSERT, LFO DEST, DLY, REV, DST, CHO, CUT, RES, GATE, VLEAD, DIV, ATTACK, RELEASE, TUNE, DECAY, MODE, RATE, HOLD, SYNC, CHORD, SCALE, KEYS, NEW, TOOLS, PATTERN, SAVE, SONG…
+- Noms de pages/paramètres de SLOOP cités dans le texte : TRACKS, SOUNDS, NOTES, STEP, SHEET, FX, SLICER, SLICE, INSERT, LFO DEST, DLY, REV, DST, CHO, CUT, RES, GATE, VLEAD, DIV, PTCH, ATTACK, RELEASE, TUNE, DEC, DECAY, LEVEL, LVL, PAN, RATCH, NUDGE, FORCE, QUANT, MODE, RATE, HOLD, SYNC, CHORD, SCALE, KEYS, NEW, OPEN, TOOLS, PATTERN, PROJECT, SAVE, SONG, FAVS, CAT…
 - Noms de boutons et molettes cités sans balise : HOME, SEQ, OCT−, MASTER, KNOB 1…
 - Clés YAML et valeurs « techniques » : `marks`, `rows` des recettes, `bpm`, `kit`, `lit`, `view`, `screen`, `img`, `start`, `layout`, `colour`, `letter`, `grid`, `keylist`, ancres `&amen` / `*amen`…
 - Les clés d'action des étapes (`- tap:`, `- press:`, `- hold:`, `- turn:`, `- look:`, `- say:`).
@@ -65,14 +65,21 @@ pour que tout le livre reste cohérent. Si un terme manque, l'ajouter ici avant 
 | bar | mesure |
 | step | pas |
 | beat grid / grid | grille rythmique / grille |
-| track (piste 1–4) | piste |
+| track (piste 1–5) | piste |
 | track (un morceau, « dance track ») | morceau |
-| song | morceau / chanson (mode : `song` → mode morceau) |
+| song | morceau / chanson (mode : `song` → mode SONG) |
+| project | projet |
+| pattern (1–8) | pattern (patterns 1 à 8) |
 | loop | boucle |
 | working loop | boucle de travail |
-| section | section |
+| section | section / partie |
 | slot | emplacement |
-| song mode / loop mode | mode morceau / mode boucle |
+| song mode / loop mode | mode SONG / mode LOOP |
+| visualiser | visualiseur |
+| piano roll | piano roll |
+| ratchet | ratchet (roulement ultra-rapide) |
+| parameter lock / sound lock | verrou de paramètres / verrou de son |
+| slice (SLICE engine) | tranche (moteur SLICE, découper un break) |
 | song order | ordre du morceau |
 | tempo | tempo |
 | tap tempo | tap tempo |

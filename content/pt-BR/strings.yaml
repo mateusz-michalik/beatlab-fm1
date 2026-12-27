@@ -27,6 +27,6 @@ tempo: BPM
 kit: KIT
 # {kit} and {bpm} are filled in for each recipe
 howto: >-
-  **Prepare:** [knob:ALGORITHM] → track 4 · [knob:PRESETS] → [scr:{kit}] · na tela [scr:TRACKS],
+  **Prepare:** [knob:ALGORITHM] → track 5 · [knob:PRESETS] → [scr:{kit}] · na tela [scr:TRACKS],
   gire [knob:SELECT] até **{bpm}** · toque [btn:SEQ] para abrir o grid · depois, para cada linha:
   tecla preta, depois as teclas brancas · [btn:PLAY]!

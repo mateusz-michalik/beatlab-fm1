@@ -9,11 +9,11 @@ pages:
   - Gravar um beat tocando ao vivo
   - Montar beats no **grid**, passo a passo
   - Fazer techno, dubstep, drum & bass e um amen break
-  - Consertar erros e começar de novo
+  - Adicionar rufos, chance e travas de som a passos individuais
 
 - title: Os 16 sons de bateria
   lead: >-
-    No track 4, cada tecla branca é uma peça de bateria. Decore onde ficam as principais: **bumbo**, **caixa** e **chimbal**.
+    No track 5, cada tecla branca é uma peça de bateria. Decore onde ficam as principais: **bumbo**, **caixa** e **chimbal**.
   blocks:
   - panel: {view: keys, lit: drums, key_numbers: true}
   - drumtable: true
@@ -44,16 +44,16 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-26
+          screen: rec-ready-3
           marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] até o track **4** (bateria)."
+        - turn: "[knob:ALGORITHM] até o track **5** (bateria)."
         - turn: "[knob:SELECT] muda o andamento. Comece com **100**. Devagar é mais fácil."
         - tap: "[btn:REC]. A tela mostra [scr:REC READY] e a luz do REC pisca."
         - turn: "[knob:KNOB 1] até [scr:TEMPO]. <small>(Só aparece num loop novinho e vazio.)</small>"
-        - turn: "[knob:KNOB 2] até **1** compasso."
-        - turn: "[knob:KNOB 3] até [scr:COUNT]."
+        - turn: "[knob:KNOB 2] (LENGTH) até **1 BAR**. <small>(Você pode escolher até 8 compassos!)</small>"
+        - turn: "[knob:KNOB 3] (START) até [scr:COUNT]."
         - tap: "[btn:PLAY]. Você ouve 4 cliques: **4, 3, 2, 1**… e VAI! Toque seu beat."
         - tap: "[btn:REC] quando terminar. Seu beat continua em loop. [btn:PLAY] faz ele parar."
   - cols:
@@ -65,12 +65,14 @@ pages:
           TUM = bumbo [w:1]. TÁ = caixa [w:3]. E cada "tsi" é o chimbal [w:5].
       right:
       - tip:
-          title: DEIXE O CLIQUE LIGADO
+          title: DEIXE O CLIQUE LIGADO (E MODO LIVRE!)
           body: |
             Quer ouvir o clique **enquanto** grava? Toque [btn:GLO] para abrir a página GLOBAL e
             gire [knob:KNOB 3] (CLICK) até [scr:REC].
 
-            O FM-1 encaixa suas batidas no tempo para você, então elas não precisam sair perfeitas.
+            O [knob:KNOB 4] (QUANT) na tela [scr:REC READY] encaixa suas batidas no tempo ([scr:ON])
+            ou deixa solto como você tocou ([scr:OFF]). Num loop vazio, deixe MODE em [scr:FREE]
+            para sair tocando e apertar [btn:REC] no tempo 1 — o FM-1 descobre o andamento para você!
 
 - title: Grave mais coisas por cima
   lead: >-
@@ -94,7 +96,7 @@ pages:
       - note: Faça os passos 5 e 6 enquanto grava e o rufo também fica gravado.
       right:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
       - tip:
           title: BATIDAS LEVES E FORTES
@@ -119,7 +121,7 @@ pages:
         Segure [btn:EDIT], aperte [btn:OCT-]. A última coisa que você fez sumiu.<br>Mudou de ideia?
         Segure [btn:EDIT], aperte [btn:OCT+] para **refazer**.
 
-        *O desfazer só volta **um** passo, então desfaça na hora.*
+        *O desfazer volta até **3** passos, então dá para consertar vários erros seguidos.*
     - title: APAGUE UM SOM DE BATERIA
       panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
       body: |
@@ -140,8 +142,7 @@ pages:
       - oops:
           title: COMECE TUDO DE NOVO
           body: >-
-            Quer um loop novinho e vazio? Isso está na página **Comece do zero**, na Parte 5.
-            As músicas que você salvou continuam lá.
+            Quer um loop ou projeto novinho e vazio? Isso está na página **Comece do zero**, na Parte 5.
 
 - title: O grid
   lead: >-
@@ -151,20 +152,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: drums-grid, width: 62mm, caption: "O grid DRUMS. Cada linha é um som de bateria, cada coluna é um passo."}
+      - screen: {img: drums-3, width: 62mm, caption: "O grid DRUMS. Cada linha é um som de bateria, cada coluna é um passo."}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] até o track **4**."
-        - tap: "[btn:SEQ]. O grid abre. (Aparecem pads em vez de um grid? Toque [btn:SEQ] até ver o grid.)"
+        - turn: "[knob:ALGORITHM] até o track **5**."
+        - tap: "[btn:SEQ]. O grid abre. (Aparecem pads em vez de um grid? Toque [btn:SEQ] até ver [scr:DRUMS].)"
         - press: >-
             Uma **tecla preta** escolhe em qual peça você está mexendo. [b:1] = bumbo (KICK).
-            O mostrador [scr:SOUND] mostra o nome dela.
+            O canto superior direito e o mostrador [scr:SOUND] mostram o nome dela.
         - press: >-
             Agora cada **tecla branca** é um passo. Aperte [w:1] para pôr um bumbo no passo 1.
             Aperte de novo para tirar. Teclas acesas = passos que tocam.
         - tap: "[btn:PLAY] para ouvir. Você pode continuar pondo passos enquanto toca."
   - panel:
-      screen: drums-grid
+      screen: drums-3
       width: 86%
       marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
       lit: {W1: orange, W5: orange, W9: orange, W13: orange}
@@ -298,14 +299,14 @@ pages:
           - turn: "[knob:KNOB 4] (LEVEL) até [scr:SOFT] ou [scr:GHOST]."
           - say: Faça o mesmo nos passos 10 e 16.
       right:
-      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: drums-amen-3}
       - tip:
           title: DEIXE COM DOIS COMPASSOS
           body: >-
             Segure [btn:EDIT] e gire [knob:KNOB 2] um clique para a direita: o beat dobra para 32
-            passos (uma cópia dele mesmo). No grid, toque [btn:OCT+] para ver os passos 17–32. Nessa
-            página, escolha KICK ([b:1]) e aperte [w:12] para tirar. Depois escolha SNARE ([b:2]):
-            aperte [w:13] (tira) e [w:15] (põe). Agora ele não fica tão repetitivo.
+            passos (uma cópia dele mesmo). No grid, toque [btn:OCT+] (toque rápido!) para ver os
+            passos 17–32. Nessa página, escolha KICK ([b:1]) e aperte [w:12] para tirar. Depois
+            escolha SNARE ([b:2]): aperte [w:13] (tira) e [w:15] (põe). Agora ele não fica tão repetitivo.
 
 - class: rec
   kicker: MAIS RECEITAS
@@ -358,26 +359,67 @@ pages:
         para trás. Parece um beat totalmente novo!
     - title: Viradas
       body: >-
-        Segure [btn:GLO] + segure [w:9]: a bateria faz uma **virada** enquanto você segura.
-        [btn:GLO] + [w:10]: o próximo compasso inteiro vira uma virada.
+        Segure [btn:GLO] + segure [w:11]: a bateria faz uma **virada** enquanto você segura.
+        [btn:GLO] + [w:12]: o próximo compasso inteiro vira uma virada.
     - title: Dobre o beat
       body: >-
         Segure [btn:EDIT] e gire [knob:KNOB 2] para a direita: o beat fica duas vezes mais longo
-        (copiado). Para a esquerda: metade do tamanho.
+        (copiado, até 128 passos!). Para a esquerda: metade do tamanho.
     - title: Ajuste os sons
       body: >-
         No grid, toque [btn:SEQ] até a página [scr:SOUND]. Aperte uma tecla para escolher uma peça;
-        aí [knob:KNOB 2] TUNE deixa o som mais agudo ou mais grave, e [knob:KNOB 3] DECAY deixa
-        mais curto ou mais longo.
+        aí [knob:KNOB 2] TUNE (mais agudo/mais grave), [knob:KNOB 3] DEC (mais curto/mais longo) e
+        [knob:KNOB 4] LEVEL (mais alto/mais baixo).
   - tip:
       title: UMA VIRADA QUE SÓ TOCA ÀS VEZES
       body: >-
         Quer um rufo de caixa que só toca quando você pede? Segure [btn:SEQ], segure o passo e
-        toque [btn:OCT+] até aparecer um [scr:F] pequenininho. Esse passo agora é **SÓ DE VIRADA**.
-        Ele só toca quando você segura [btn:GLO] + [w:9]. Coisa de profissional!
+        toque [btn:OCT+] até aparecer [scr:FILL]. Esse passo só toca quando você segura
+        [btn:GLO] + [w:11]. Bônus: segure [btn:EDIT] + qualquer tecla preta na bateria para mutar
+        peças individuais ao vivo com as teclas brancas!
   - mission:
       title: Groove
       items:
       - Faça um beat a 90 BPM com bastante swing.
       - Use EDIT + KNOB 1 para deslocar um beat e decida se ficou melhor.
       - Deixe o bumbo mais grave até ele soar GIGANTE.
+
+- title: "Magia nos passos: rufos, chance e travas"
+  lead: >-
+    Cada passo no FM-1 pode guardar um truque secreto: um rufo metralhadora, uma jogada de dados
+    para decidir se toca ou uma mudança de som só naquele passo!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: step-hold-3, width: 60mm, caption: "Segurando SEQ + uma tecla de passo: mude RATCH, LEVEL, NUDGE, condição e travas de som."}
+      right:
+      - steps:
+          small: true
+          items:
+          - hold: "[btn:SEQ], depois **segure uma tecla de passo acesa** (como [w:9]). A tela [scr:STEP] abre."
+          - turn: "[knob:KNOB 3] (RATCH) até [scr:X2], [scr:X3] ou [scr:X4]. Rufo metralhadora na hora só nesse passo!"
+          - tap: >-
+              [btn:OCT+] sem soltar para escolher uma **condição**: [scr:FILL] (só nas viradas),
+              [scr:1 OF 2] (um loop sim, outro não) ou [scr:50 %] (cara ou coroa!).
+          - turn: "[knob:KNOB 4] (NUDGE) empurra só essa batida um tiquinho antes ou depois para soar como baterista de verdade."
+  - cols:
+      left:
+      - tip:
+          title: TRAVAS DE PARÂMETRO (COISA DE PRO!)
+          body: >-
+            Ainda segurando [btn:SEQ] + um passo? Gire [knob:ALGORITHM] para escolher um ajuste (como
+            [scr:REV], [scr:DLY] ou [scr:CUT]) e depois gire [knob:PRESETS] para travar um valor
+            **só naquele passo**! Ponha um reverb gigante numa única caixa ou dê um grito numa só nota acid.
+      right:
+      - oops:
+          title: LIMPE UM PASSO
+          body: >-
+            Mudou de ideia? Segure [btn:SEQ] + esse passo e toque [btn:OCT-] para apagar o rufo,
+            a condição e as travas e voltar tudo ao normal. (Funciona nos passos de sintetizador também!)
+  - mission:
+      title: Mago dos passos
+      items:
+      - Ponha um rufo 3× ([scr:X3]) num passo de caixa ou de chimbal.
+      - Ajuste um prato de ataque ou uma caixa extra para [scr:1 OF 2] ou [scr:50 %] para o loop ficar sempre diferente.
+      - Trave mais [scr:REV] ou [scr:DLY] em apenas uma batida de caixa.

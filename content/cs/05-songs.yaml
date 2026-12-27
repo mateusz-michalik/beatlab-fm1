@@ -4,172 +4,196 @@ pages:
   title: Skladby
   sub: Smyčka je fajn. Skladba posluchače někam zavede.
   learn:
-  - 'Poznáš části skladby: intro, gradaci, drop a outro'
-  - Uložíš smyčky do pozic A, B, C a D
-  - Upravíš a opravíš uloženou smyčku
+  - 'Poznáš části skladby: intro, gradaci, drop a break'
+  - Uložíš smyčky do **patternů 1 až 8**
+  - Upravíš a opravíš uložený pattern
   - Zahraješ skladbu živě nebo zaznamenáš pořadí částí
   - Začneš od nuly
 - title: Jak fungují skladby
-  lead: 'Skladba je několik smyček přehrávaných za sebou. FM-1 má čtyři pozice pro smyčky. Říká jim **sekce**:
-    **A**, **B**, **C** a **D**.'
+  lead: >-
+    Skladba je několik smyček přehrávaných za sebou. FM-1 má **8 pozic pro patterny** (1 až 8).
+    Začneme se čtyřmi: **1**, **2**, **3** a **4**.
   blocks:
   - sections:
-    - letter: A
+    - letter: '1'
       name: INTRO
       hint: jen bicí a akordy
-    - letter: B
+    - letter: '2'
       name: GRADACE
       hint: přidej basu, otoč filtrem nahoru
-    - letter: C
+    - letter: '3'
       name: DROP
       hint: hraje všechno!
-    - letter: D
+    - letter: '4'
       name: BREAK
       hint: bez bicích, na pohodu
   - h3: 'Skladba pak může vypadat třeba takhle:'
   - songline:
-    - - A
+    - - '1'
       - 4 takty
-    - - B
+    - - '2'
       - '4'
-    - - C
+    - - '3'
       - '8'
-    - - D
+    - - '4'
       - '4'
-    - - B
+    - - '2'
       - '4'
-    - - C
+    - - '3'
       - '8'
   - h3: 'Trik: začni DROPEM'
-  - p: 'Nejdřív udělej nejlepší, nejplnější smyčku: beat, basu, akordy a melodii. Pak vytvoř ostatní sekce
-      tím, že z ní **něco ubereš**. Je to snazší než pokaždé začínat od nuly.'
+  - p: >-
+      Nejdřív udělej nejlepší, nejplnější smyčku: beat, basu, akordy a melodii. Pak vytvoř ostatní
+      patterny tím, že z ní **něco ubereš**. Je to snazší než pokaždé začínat od nuly — a patterny
+      **5 až 8** máš pořád volné, až budeš chtít přidat víc!
   - cols:
       left:
       - tip:
-          title: PRACOVNÍ SMYČKA
-          body: To, co právě hraješ a upravuješ, je tvoje **pracovní smyčka**. Sekce A–D jsou jako pozice pro
-            uložení hry. Pracovní smyčku zkopíruješ do sekce a uloženou sekci můžeš načíst zpět jako pracovní
-            smyčku.
+          title: JAK FUNGUJE UKLÁDÁNÍ PATTERNŮ
+          body: >-
+            To, co právě hraje, můžeš klidně měnit — FM-1 si to sám pamatuje. Uložené patterny **1–8**
+            se změní jen tehdy, když do nich vědomě uložíš, takže jejich znovunačtení ti vždy vrátí
+            čistou uloženou verzi (včetně zvuků!).
       right:
       - oops:
-          title: JEDNA SKLADBA NAJEDNOU
-          body: FM-1 uchová jednu skladbu se čtyřmi sekcemi. Chceš hotovou skladbu zachovat a začít novou?
-            Popros dospělého, ať uloží zálohu do počítače podle návodu na konci příručky.
+          title: JEDEN PROJEKT NAJEDNOU
+          body: >-
+            FM-1 uchová jeden projekt (5 stop × 8 patternů až po 128 krocích + tvou skladbu). Chceš
+            hotovou skladbu zachovat a začít novou? Popros dospělého, ať ji zazálohuje do počítače
+            (návod je na konci příručky).
 - title: Ulož smyčky
-  lead: Podrž [btn:SAVE] a horní dvě řady políček začnou ovládat sekce.
+  lead: Podrž [btn:SAVE] a první dvě řady bílých kláves (**1 až 8**) se stanou pozicemi pro tvé patterny.
   blocks:
   - cols:
       ratio: w45
       left:
       - screen:
-          img: save-layer
+          img: save-3
           width: 60mm
-          caption: Při podrženém SAVE první řada přehrává sekce A–D a druhá řada je ukládá.
+          caption: 'Při podržení SAVE jsou klávesy 1–8 tvých 8 patternů. Ťuknutím hraješ, podržením 1,5 s uložíš.'
       right:
       - table:
           style: mini big
           rows:
-          - - '[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]'
-            - '**Uložit** smyčku do A, B, C nebo D'
-          - - '[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]'
-            - '**Přehrát** sekci A, B, C nebo D'
+          - - '[btn:SAVE] + **podrž** [w:1]–[w:8]'
+            - '**Uložit** smyčku do patternu 1–8 (1,5 s)'
+          - - '[btn:SAVE] + **ťukni** [w:1]–[w:8]'
+            - '**Přehrát / načíst** pattern 1–8'
           - - '[btn:SAVE] + [w:13]'
-            - Přepnout režim **smyčka** ↔ **skladba**
+            - Přepnout režim **LOOP** ↔ **SONG**
           - - '[btn:SAVE] + [w:14]'
-            - '**Zaznamenat** pořadí sekcí'
+            - '**Zaznamenat** pořadí skladby'
+          - - '[btn:SAVE] + [w:15]'
+            - Přepnout **VŠECHNY** stopy ↔ jen **TUTO STOPU**
           - - '[btn:SAVE] + [w:16]'
-            - Obrazovka **SONG**
-  - h3: Vytvoř sekce z dropu
+            - Otevřít obrazovku **SONG**
+  - h3: Vytvoř patterny z dropu
   - steps:
-    - hold: Pomocí [btn:SAVE] + [w:7] ulož plnou smyčku jako **C** (drop). Na displeji uvidíš [scr:SAVED C].
-    - hold: Připrav **intro**. Zastav přehrávání, vyber stopu 4 a smaž kopák ([btn:EDIT] + [w:1]). Vymaž basu
-        (stopa 1, podrž [btn:REC]). Pak ulož výsledek jako **A** pomocí [btn:SAVE] + [w:5].
-    - hold: Při zastaveném přehrávání načti drop zpět pomocí [btn:SAVE] + [w:3]. Uprav ho na **gradaci**. Pak
-        ho ulož jako **B** pomocí [btn:SAVE] + [w:6].
-    - hold: Znovu načti C a vymaž bicí (stopa 4, podrž [btn:REC]). Výsledek ulož jako **D** pomocí [btn:SAVE]
-        + [w:8].
+    - hold: >-
+        Podrž [btn:SAVE] a **podrž** [w:3] na 1,5 sekundy, dokud se políčko nenaplní: tvoje plná smyčka
+        se uloží jako pattern **3** (drop). Naskočí velké zelené [scr:SAVED]!
+    - hold: >-
+        Připrav **intro**: zastav přehrávání, vyber stopu **5**, smaž kopák ([btn:EDIT] + [w:1]) a vymaž
+        basu (stopa **1**, podrž [btn:REC]). Pak podrž [btn:SAVE] + **podrž** [w:1] a ulož jako **1**.
+    - hold: >-
+        Při zastaveném přehrávání podrž [btn:SAVE] + **ťukni** na [w:3] a načti drop zpět. Uprav ho na
+        **gradaci** a pak podrž [btn:SAVE] + **podrž** [w:2] pro uložení jako **2**.
+    - hold: 'Znovu načti **3**, vymaž bicí (stopa **5**, podrž [btn:REC]). Ulož pomocí [btn:SAVE] + **podrž** [w:4] jako **4**.'
   - oops:
-      title: PŘEPSÁNÍ SEKCÍ
-      body: Pokud už v sekci něco je, FM-1 si vyžádá potvrzení. Pro přepsání stiskni stejnou klávesu **ještě
-        jednou do tří sekund**.
-- title: Změň uloženou smyčku
-  lead: Už máš uloženou sekci B, ale chceš ji opravit? Načti ji, uprav a ulož zpátky.
+      title: PŘEPSÁNÍ PATTERNU
+      body: >-
+        Pokud už v patternu něco je, displej ukáže [scr:AGAIN: SAVE INTO n]. Pro přepsání stiskni stejnou
+        klávesu **ještě jednou do 3 sekund**.
+- title: Změň uložený pattern
+  lead: Už máš uložený pattern 2, ale chceš ho opravit? Načti ho, uprav a ulož zpátky.
   blocks:
   - cols:
       ratio: w55
       left:
       - panel:
-          screen: save-layer
+          screen: save-3
           marks:
           - 1 PLAY tap
           - 2 SAVE hold @596,522
-          - 2 W2 press
+          - 2 W2 tap @170,782
           - 4 SAVE hold @640,522
-          - 4 W6 press
+          - 4 W2 hold @215,782
           lit:
             W2: green
-            W6: green
       right:
       - steps:
         - tap: Pomocí [btn:PLAY] **zastav přehrávání**.
-        - hold: Použij [btn:SAVE] + [w:2]. Sekce B je teď tvoje pracovní smyčka.
+        - hold: Podrž [btn:SAVE] a **ťukni** na [w:2]. Pattern **2** je načtený.
         - press: 'Uprav, co chceš: bicí, basu, zvuky, efekty nebo tempo.'
-        - hold: Použij [btn:SAVE] + [w:6] a do tří sekund znovu stiskni [w:6]. Sekce B je přepsaná.
-  - h3: Přepínání smyček při hraní
-  - p: Během přehrávání přeskočíš do další sekce pomocí [btn:SAVE] + [w:1]–[w:4]. FM-1 počká na konec taktu,
-      takže přepnutí zůstane v rytmu. Takhle skladbu zahraješ **živě**.
+        - hold: Podrž [btn:SAVE] a **podrž** [w:2] na 1,5 sekundy, až se objeví [scr:SAVED]. Pattern 2 je upravený!
+  - h3: Přepínání patternů při hraní
+  - p: >-
+      Během přehrávání podrž [btn:SAVE] + **ťukni** na [w:1]–[w:8] a přeskoč do jiného patternu. FM-1
+      počká na konec taktu, takže přepnutí zůstane v rytmu. Takhle skladbu zahraješ **živě**.
   - tip:
-      title: RYCHLÁ ŘADA SEKCÍ
-      body: 'Drž [btn:SAVE] a ťukni postupně na několik kláves sekcí, třeba [w:1] [w:1] [w:2] [w:3]. Pusť tlačítko.
-        FM-1 bude sekce hrát v tomto pořadí pořád dokola: A A B C A A B C…'
+      title: RYCHLÝ ŘETĚZEC PATTERNŮ
+      body: >-
+        Drž [btn:SAVE] a ťukni postupně na několik kláves patternů, třeba [w:1] [w:1] [w:2] [w:3]. Pusť
+        tlačítko. FM-1 bude přehrávat každý pattern celý v tomto pořadí pořád dokola: 1 1 2 3 1 1 2 3…
   - oops:
-      title: NEJDE TO ZMĚNIT?
-      body: Když displej hlásí [scr:STOP THE SONG FIRST], zastav přehrávání pomocí [btn:PLAY]. Některé změny
-        jdou dělat jen při zastavené hudbě.
-- title: Seřaď sekce skladby
+      title: JEDNA STOPA, NEBO VŠECHNY?
+      body: >-
+        Normálně [btn:SAVE] + [w:1]–[w:8] přepne **VŠECH 5** stop najednou. Stiskni [btn:SAVE] + [w:15]
+        a přepni do režimu **TRACK**, když chceš měnit pattern jen na jedné vybrané stopě!
+- title: Seřaď části skladby
   lead: Pořadí skladby jde nastavit dvěma způsoby. Vyber si, který ti sedí.
   blocks:
   - cols:
       left:
       - bigcard:
-          title: 1. ZAHRAJ JI
+          title: '1. ZAHRAJ JI'
           colour: yellow
           blocks:
           - steps:
               small: true
               items:
               - tap: Pomocí [btn:PLAY] spusť hudbu.
-              - hold: Použij [btn:SAVE] + [w:14]. Od dalšího taktu si FM-1 zapisuje, které sekce spouštíš.
-              - hold: Kdykoli přepni sekci pomocí [btn:SAVE] + [w:1]–[w:4].
-              - tap: Stiskni [btn:PLAY] pro zastavení. Skladba je uložená.
+              - hold: Použij [btn:SAVE] + [w:14]. Od dalšího taktu si FM-1 zapisuje každý pattern, který spustíš.
+              - hold: Kdykoli přepni pattern pomocí [btn:SAVE] + ťuknutí na [w:1]–[w:8].
+              - tap: Stiskni [btn:PLAY] pro zastavení. Skladba zůstane uložená.
       right:
       - bigcard:
-          title: 2. SESTAV JI RUČNĚ
+          title: '2. SESTAV JI RUČNĚ'
           colour: yellow
           blocks:
           - steps:
               small: true
               items:
-              - tap: Stiskni [btn:PLAY] pro zastavení. Vrať se na [scr:TRACKS] ([btn:HOME]) a ťukni na [btn:SAVE].
-                  Otevře se obrazovka SONG.
-              - turn: '[knob:KNOB 4] určuje počet částí skladby, až 16.'
-              - turn: '[knob:KNOB 1] vybírá část. [knob:KNOB 2] vybírá její sekci A–D. [knob:KNOB 3] určuje
-                  počet taktů.'
-              - tap: Pomocí [btn:SAVE] ulož skladbu.
+              - tap: Stiskni [btn:PLAY] pro zastavení. Vrať se na [scr:TRACKS] ([btn:HOME]) a ťukni na [btn:SAVE]. Otevře se obrazovka [scr:SONG].
+              - turn: '[knob:KNOB 4] (LINES) nastaví, kolik částí má skladba (až 96!).'
+              - turn: >-
+                  [knob:KNOB 1] vybírá řádek (LINE). [knob:KNOB 2] vybírá pattern (P1–P8).
+                  [knob:KNOB 3] určuje počet taktů (BARS).
+              - tap: Ťukni na [btn:SAVE] znovu pro [scr:PROJECT 3/3] a otoč [knob:KNOB 1] (SAVE) doprava.
   - h3: Přehraj skladbu
-  - panel:
-      width: 78%
-      tags: true
-      marks:
-      - 1 SAVE hold
-      - 2 W13 press
-      - 3 PLAY tap
-      lit:
-        W13: yellow
-  - p: Podrž [btn:SAVE] a stiskni [w:13]. Obrazovka přejde do režimu **skladby**. Stiskni [btn:PLAY] a skladba
-      zahraje od začátku do konce! Pomocí [btn:SAVE] + [w:13] se vrátíš do režimu **smyčky**.
-- title: Začneš od nuly
-  lead: Chceš úplně novou, prázdnou smyčku? Tady je postup. Uložené sekce A–D **zůstanou v bezpečí**.
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: song-3
+          width: 56mm
+          caption: 'Obrazovka SONG 2/3: každý řádek určuje pattern (P1–P8) a kolik taktů má hrát.'
+      right:
+      - panel:
+          width: 100%
+          tags: true
+          marks:
+          - 1 SAVE hold
+          - 2 W13 press
+          - 3 PLAY tap
+          lit:
+            W13: yellow
+      - p: >-
+          Podrž [btn:SAVE] a stiskni [w:13]: přepneš do režimu **SONG**. Stiskni [btn:PLAY] a celá
+          skladba zahraje od začátku do konce! Pomocí [btn:SAVE] + [w:13] se vrátíš do režimu **LOOP**.
+- title: Začni od nuly
+  lead: >-
+    Chceš čistý štít? Můžeš otevřít **prázdný pattern** ve své skladbě, nebo začít úplně **nový projekt**.
   blocks:
   - cols:
       ratio: w55
@@ -177,31 +201,32 @@ pages:
       - panel:
           marks:
           - 1 PLAY tap
-          - 2 GLO tap
-          - 3 SAVE tap
-          - 4 SELECT turn
-          - 5 K4 turn
+          - 2 HOME hold
+          - 3 W3 press
+          lit:
+            W3: yellow
       right:
       - steps:
         - tap: Pomocí [btn:PLAY] zastav hudbu.
-        - tap: Ťukni na [btn:GLO]. Stačí libovolná stránka, jen potřebujeme opustit TRACKS.
-        - tap: Ťukni na [btn:SAVE]. Otevřou se stránky SAVE.
-        - turn: Otáčej [knob:SELECT], až nahoře na displeji uvidíš [scr:TOOLS].
-        - turn: 'Otoč [knob:KNOB 4] (NEW) o jedno cvaknutí. Displej ukáže [scr:AGAIN: NEW]. Hned otoč **ještě
-            o jedno cvaknutí**.'
-      - p: Hotovo! Máš čtyři prázdné stopy s výchozími zvuky a tempem 90 BPM.
+        - hold: Podrž [btn:HOME]. Rozsvítí se klávesy [w:1] (OPEN), [w:3] (NEW) a [w:5] (SAVE).
+        - press: >-
+            Při podrženém [btn:HOME] stiskni [w:3]. Displej ukáže [scr:AGAIN FOR A NEW ONE]. Stiskni
+            [w:3] **ještě jednou** do 3 sekund.
+      - p: >-
+          Hotovo! Pět prázdných stop s výchozími zvuky a tempem **92 BPM**. (Nebo na obrazovce [scr:TRACKS]
+          dvakrát ťukni na [btn:SAVE], otevři [scr:PROJECT 3/3] a dvakrát otoč [knob:KNOB 2] NEW.)
   - cards:
+    - title: Jen prázdný pattern?
+      body: Podrž [btn:SAVE] a ťukni na prázdnou klávesu (třeba [w:5]). Ostatní patterny zůstanou v bezpečí!
     - title: Jen jednu stopu?
       body: Podrž [btn:REC] dvě sekundy. Vymaže se jen vybraná stopa.
-    - title: Jen jeden zvuk bicích?
-      body: Při zastaveném přehrávání podrž [btn:EDIT] a stiskni klávesu daného zvuku. Zvuk zmizí z celého
-        beatu.
-    - title: Jejda, jiný zvuk!
-      body: Hned použij [btn:EDIT] + [btn:OCT-] a vrátíš poslední změnu.
+    - title: Jejda, omyl!
+      body: '[btn:EDIT] + [btn:OCT-] vrátí až 3 kroky zpátky. Udělej to hned.'
   - oops:
-      title: POZOR
-      body: Než začneš od nuly, ulož si oblíbené smyčky do sekcí. Příkaz NEW zachová jen to, co je v A, B,
-        C a D.
+      title: POZOR NA NEW!
+      body: >-
+        Spuštění příkazu **NEW** vymaže **všech 8 patternů** i tvou skladbu! Pokud máš svou skladbu
+        rád, popros nejdřív dospělého o zálohu do počítače (viz stránka Pro dospělé).
 - kicker: ZÁVĚREČNÝ ÚKOL
   title: Vytvoř celou skladbu
   lead: Všechno potřebné už umíš. Naplánuj si skladbu a pak ji vytvoř. Tahle stránka je na poznámky tužkou!
@@ -210,21 +235,22 @@ pages:
     - 'Název skladby:'
     - - 'Styl:'
       - 'Tempo:'
-    - 'Sada bicích:'
-    - 'Zvuk basy (1):'
-    - 'Zvuk akordů (2):'
-    - 'Zvuk melodie (3):'
-  - h3: Pořadí skladby (do každého políčka napiš sekci a počet taktů)
+    - 'Basa (1):'
+    - 'Akordy (2):'
+    - 'Melodie (3):'
+    - - 'Další syntezátor (4):'
+      - 'Sada bicích (5):'
+  - h3: Pořadí skladby (do každého políčka napiš pattern 1–8 a počet taktů)
   - slots:
       count: 8
       label: taktů
   - mission:
       title: Velké finále
       items:
-      - Vytvoř smyčku pro DROP a ulož ji jako C.
-      - Uber z ní různé stopy nebo zvuky a vytvoř A, B a D.
-      - Seřaď části skladby a ulož ji.
-      - Přehraj ji v režimu skladby od začátku do konce.
+      - Vytvoř smyčku pro DROP a ulož ji jako pattern 3.
+      - Uber z ní různé zvuky nebo stopy a vytvoř patterny 1, 2 a 4.
+      - Seřaď části skladby a ulož projekt.
+      - Přehraj ji v režimu SONG od začátku do konce.
       - Zahraj ji své rodině. A nezapomeň se uklonit!
   - cert:
       title: ★ CERTIFIKOVANÝ PRODUCENT ★

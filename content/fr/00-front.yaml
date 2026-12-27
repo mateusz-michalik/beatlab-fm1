@@ -4,9 +4,9 @@ pages:
 - layout: cover
   title: BEAT LAB
   tagline: Crée des beats, des drops et des morceaux entiers sur ton **FM-1**
-  screen: tracks-26
+  screen: tracks-3
   owner: "Ce beat lab appartient à :"
-  footer: Pour le M-VAVE FM-1 avec le firmware SLOOP 2.8.5
+  footer: Pour le M-VAVE FM-1 avec le firmware SLOOP 3.4.5
 
 - title: Comment marche ce livre
   lead: >-

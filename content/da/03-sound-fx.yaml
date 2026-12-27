@@ -18,7 +18,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: punch-26, width: 60mm, caption: "Når du holder FX: hvide tangenter er de brede felter, de sorte sidder over dem."}
+      - screen: {img: punch-3, width: 60mm, caption: "Når du holder FX: hvide tangenter er de brede felter, de sorte sidder over dem."}
       right:
       - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
       - steps:
@@ -42,7 +42,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: punch-26
+          screen: punch-3
           marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
       right:
       - steps:
@@ -74,10 +74,10 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
+      - panel: {view: top, screen: fx-3, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM]: vælg et synthspor (1, 2 eller 3)."
+        - turn: "[knob:ALGORITHM]: vælg et synthspor (1, 2, 3 eller 4)."
         - tap: "[btn:FX]. FX-siden åbner."
         - turn: "[knob:KNOB 3] **DLY**: mere ekko."
         - turn: "[knob:KNOB 4] **REV**: mere rumklang."
@@ -91,8 +91,9 @@ pages:
   - oops:
       title: TROMMERNE ER ANDERLEDES
       body: >-
-        Trommernes rumklang bor i trommegitteret: klik på [btn:SEQ] på spor 4, indtil du når **kit**-siden.
-        [knob:KNOB 3] er rumklang til trommerne.
+        Trommernes rumklang bor i trommegitteret: klik på [btn:SEQ] på spor 5, indtil du når **KIT**-siden.
+        [knob:KNOB 3] er rumklang til trommerne (eller hold [btn:GLO] nede med spor 5 valgt, og
+        drej [knob:KNOB 4]).
 
 - title: Mixeren & DROPPET
   lead: >-
@@ -102,19 +103,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: mix-layer, width: 60mm, caption: "MIX-laget: øverste række muter, anden række er solo."}
+      - screen: {img: mix-3, width: 60mm, caption: "MIX-laget (hold GLO): spor 1–5 øverst (mute), S1–S5 nedenunder (solo)."}
       right:
       - table:
           style: mini big
           rows:
-          - ["[btn:GLO] + [w:1]–[w:4]", "**Mute** spor 1–4"]
-          - ["[btn:GLO] + [w:5]–[w:8]", "**Solo** spor 1–4 (kun det ene spiller)"]
-          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Lydstyrke** for spor 1–4"]
-          - ["[btn:GLO] + [w:9]", "Tromme-**fill**"]
+          - ["[btn:GLO] + [w:1]–[w:5]", "**Mute** spor 1–5"]
+          - ["[btn:GLO] + [w:6]–[w:10]", "**Solo** spor 1–5 (kun det ene spiller)"]
+          - ["[btn:GLO] + [knob:ALGORITHM]", "Vælg, hvilket spor de 4 drejeknapper styrer"]
+          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**LVL**, **PAN**, **DLY**, **REV** for det spor"]
+          - ["[btn:GLO] + [w:11] / [w:12]", "Tromme-**fill** (hold) / **1-takts fill**"]
           - ["[btn:GLO] + [w:16]", "**Tap** tempo"]
   - h3: Sådan laver du et DROP
   - steps:
-    - hold: "[btn:GLO], og mute trommerne ([w:4]) og bassen ([w:1]). Kun akkorderne eller melodien spiller videre."
+    - hold: "[btn:GLO], og mute trommerne ([w:5]) og bassen ([w:1]). Kun akkorderne eller melodien spiller videre."
     - hold: "[btn:FX], og drej langsomt [knob:KNOB 1] til højre over nogle takter. Spændingen stiger…"
     - hold: "På det sidste slag: [btn:FX] + [btn:OCT-] for et rumklangs-throw."
     - press: "Præcis på **1**: drej filteret tilbage til midten, og tænd for trommer og bas igen. **DROP!**"

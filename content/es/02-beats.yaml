@@ -9,11 +9,11 @@ pages:
   - Graba un ritmo tocándolo
   - Crea ritmos en la **cuadrícula de pasos**, paso a paso
   - Haz techno, dubstep, drum & bass y el Amen Break
-  - Arregla los fallos y empieza de nuevo
+  - Añade redobles rápidos, probabilidad y ajustes por paso
 
 - title: Los 16 sonidos de batería
   lead: >-
-    En la pista 4, cada tecla blanca toca un sonido. Localiza estos tres: **bombo**,
+    En la pista 5, cada tecla blanca toca un sonido. Localiza estos tres: **bombo**,
     **caja** y **charles**.
   blocks:
   - panel: {view: keys, lit: drums, key_numbers: true}
@@ -45,16 +45,16 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-26
+          screen: rec-ready-3
           marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] a la pista **4** (batería)."
+        - turn: "[knob:ALGORITHM] a la pista **5** (batería)."
         - turn: "[knob:SELECT] ajusta el tempo. Prueba con **100** para empezar. Es más fácil despacio."
         - tap: "[btn:REC]. La pantalla dice [scr:REC READY] y la luz REC parpadea."
         - turn: "[knob:KNOB 1] hasta [scr:TEMPO]. <small>(Solo aparece en un bucle nuevo y vacío.)</small>"
-        - turn: "[knob:KNOB 2] a **1** compás."
-        - turn: "[knob:KNOB 3] a [scr:COUNT]."
+        - turn: "[knob:KNOB 2] (LENGTH) a **1 BAR**. <small>(¡Puedes elegir hasta 8 compases!)</small>"
+        - turn: "[knob:KNOB 3] (START) a [scr:COUNT]."
         - tap: "[btn:PLAY]. Oyes 4 clics: **4, 3, 2, 1**… ¡ya! Toca tu ritmo."
         - tap: "[btn:REC] cuando termines. Tu ritmo sigue en bucle. [btn:PLAY] lo para."
   - cols:
@@ -66,12 +66,14 @@ pages:
           BUM = bombo [w:1]. CRAC = caja [w:3]. Añade el charles [w:5] en cada «y».
       right:
       - tip:
-          title: ACTIVA EL METRÓNOMO
+          title: ACTIVA EL METRÓNOMO (¡Y GRABA LIBRE!)
           body: |
             ¿Quieres oír el clic **mientras** grabas? Toca [btn:GLO] para abrir la página GLOBAL y
             gira [knob:KNOB 3] (CLICK) a [scr:REC].
 
-            La FM-1 ajusta tus golpes al compás. No hace falta que claves todos los tiempos.
+            [knob:KNOB 4] (QUANT) en [scr:REC READY] ajusta tus golpes al compás ([scr:ON]) o los
+            deja tal cual los tocas ([scr:OFF]). En un bucle vacío, deja MODE en [scr:FREE] para
+            tocar sin más y pulsar [btn:REC] en el 1: ¡la FM-1 calcula el tempo por ti!
 
 - title: Graba sobre tu ritmo
   lead: >-
@@ -95,7 +97,7 @@ pages:
       - note: Haz los pasos 5 y 6 mientras grabas y el redoble también se graba.
       right:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
       - tip:
           title: GOLPES SUAVES Y FUERTES
@@ -120,7 +122,7 @@ pages:
         Mantén [btn:EDIT] y pulsa [btn:OCT-]. Lo último que hiciste desaparece.<br>¿Te has
         arrepentido? Mantén [btn:EDIT] y pulsa [btn:OCT+] para **rehacer**.
 
-        *Deshacer solo vuelve **un** paso atrás, así que deshaz enseguida.*
+        *Deshacer vuelve **3** pasos atrás, así que puedes corregir varios errores seguidos.*
     - title: BORRA UN SONIDO DE BATERÍA
       panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
       body: |
@@ -141,8 +143,8 @@ pages:
       - oops:
           title: EMPIEZA TODO OTRA VEZ
           body: >-
-            ¿Quieres un bucle totalmente nuevo y vacío? Ve a **Empieza de cero**, en la parte 5.
-            Las secciones guardadas se conservan.
+            ¿Quieres un bucle o un proyecto totalmente nuevo y vacío? Mira la página **Empieza de cero**,
+            en la parte 5.
 
 - title: La cuadrícula de pasos
   lead: >-
@@ -152,20 +154,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: drums-grid, width: 62mm, caption: "La cuadrícula DRUMS. Cada fila es un sonido de batería, cada columna es un paso."}
+      - screen: {img: drums-3, width: 62mm, caption: "La cuadrícula DRUMS. Cada fila es un sonido de batería, cada columna es un paso."}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] a la pista **4**."
-        - tap: "[btn:SEQ]. Se abre la cuadrícula de pasos. (¿Ves pads en vez de una cuadrícula? Toca [btn:SEQ] hasta que veas la cuadrícula.)"
+        - turn: "[knob:ALGORITHM] a la pista **5**."
+        - tap: "[btn:SEQ]. Se abre la cuadrícula de pasos. (¿Ves pads en vez de una cuadrícula? Toca [btn:SEQ] hasta que veas [scr:DRUMS].)"
         - press: >-
             Una **tecla negra** elige el sonido que vas a usar. [b:1] = bombo.
-            El indicador [scr:SOUND] muestra su nombre.
+            La esquina superior derecha y el indicador [scr:SOUND] muestran su nombre.
         - press: >-
             Ahora cada **tecla blanca** es un paso. Pulsa [w:1] para poner un bombo en el paso 1.
             Púlsala otra vez para quitarlo. Teclas encendidas = pasos que suenan.
         - tap: "[btn:PLAY] para oírlo. Puedes seguir añadiendo pasos mientras suena."
   - panel:
-      screen: drums-grid
+      screen: drums-3
       width: 86%
       marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
       lit: {W1: orange, W5: orange, W9: orange, W13: orange}
@@ -300,11 +302,12 @@ pages:
           - turn: "[knob:KNOB 4] (LEVEL) a [scr:SOFT] o [scr:GHOST]."
           - say: Haz lo mismo con los pasos 10 y 16.
       right:
-      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: drums-amen-3}
       - tip:
           title: HAZ QUE DURE DOS COMPASES
           body: >-
-            Mantén [btn:EDIT] y gira [knob:KNOB 2] un clic a la derecha: el ritmo se copia y pasa a 32 pasos. En la cuadrícula, toca [btn:OCT+] para ver los pasos 17–32. Ahí elige KICK ([b:1])
+            Mantén [btn:EDIT] y gira [knob:KNOB 2] un clic a la derecha: el ritmo se copia y pasa a 32 pasos.
+            En la cuadrícula, toca [btn:OCT+] (¡toque rápido!) para ver los pasos 17–32. Ahí elige KICK ([b:1])
             y pulsa [w:12] para quitarlo. Luego SNARE ([b:2]): pulsa [w:13] (quitar) y [w:15] (poner).
             Así se repite menos.
 
@@ -359,27 +362,67 @@ pages:
         atrás. ¡Suena como un ritmo totalmente nuevo!
     - title: Rellenos
       body: >-
-        Mantén pulsados [btn:GLO] + [w:9] para tocar un **relleno** de batería hasta que sueltes.
-        [btn:GLO] + [w:10]: todo el compás siguiente es un relleno.
+        Mantén pulsados [btn:GLO] + [w:11] para tocar un **relleno** de batería hasta que sueltes.
+        [btn:GLO] + [w:12]: todo el compás siguiente es un relleno.
     - title: Duplícalo
       body: >-
-        Mantén [btn:EDIT] y gira [knob:KNOB 2] a la derecha: el ritmo dura el doble (copiado).
-        A la izquierda: la mitad.
+        Mantén [btn:EDIT] y gira [knob:KNOB 2] a la derecha: el ritmo dura el doble (copiado, ¡hasta
+        128 pasos!). A la izquierda: la mitad.
     - title: Retoques de sonido
       body: >-
-        En la cuadrícula, toca [btn:SEQ] hasta la página [scr:SOUND]. Elige un sonido con una tecla.
-        Con [knob:KNOB 2] TUNE ajustas el tono (agudo o grave) y con [knob:KNOB 3] DECAY,
-        la duración.
+        En la cuadrícula, toca [btn:SEQ] hasta la página [scr:SOUND]. Pulsa una tecla para elegir un
+        sonido y ajusta [knob:KNOB 2] TUNE (más agudo o grave), [knob:KNOB 3] DEC (más corto o largo)
+        y [knob:KNOB 4] LEVEL (más alto o bajo).
   - tip:
       title: UN RELLENO QUE SOLO SUENA A VECES
       body: >-
         ¿Quieres un redoble de caja que solo suene cuando tú lo pidas? Mantén [btn:SEQ], mantén pulsada la
-        tecla del paso y toca [btn:OCT+] hasta que aparezca una [scr:F] pequeñita. Ese paso ahora es **SOLO
-        RELLENO**. Solo suena cuando mantienes [btn:GLO] + [w:9]. ¡Truco de profesional!
-
+        tecla del paso y toca [btn:OCT+] hasta que ponga [scr:FILL]. Ese paso solo suena cuando mantienes
+        [btn:GLO] + [w:11]. Extra: mantén [btn:EDIT] + cualquier tecla negra en batería para silenciar
+        sonidos sueltos en directo con las teclas blancas.
   - mission:
       title: Groove
       items:
       - Haz un ritmo a 90 BPM con mucho swing.
       - Usa EDIT + KNOB 1 para desplazar un ritmo y decide si suena mejor.
       - Baja el tono del bombo hasta que suene ENORME.
+
+- title: "Magia por pasos: redobles, azar y ajustes"
+  lead: >-
+    Cada paso de la FM-1 puede guardar su propio truco secreto: un redoble metralleta, un dado
+    que decide si suena o un cambio de sonido solo para ese golpe.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: step-hold-3, width: 60mm, caption: "Mantén SEQ + una tecla de paso: cambia RATCH, LEVEL, NUDGE, condición y ajustes de sonido."}
+      right:
+      - steps:
+          small: true
+          items:
+          - hold: "[btn:SEQ] y, sin soltar, **mantén una tecla de paso encendida** (como [w:9]). Se abre la pantalla [scr:STEP]."
+          - turn: "[knob:KNOB 3] (RATCH) a [scr:X2], [scr:X3] o [scr:X4]. ¡Redoble ultrarrápido al instante en ese único paso!"
+          - tap: >-
+              [btn:OCT+] sin soltar para elegir una **condición**: [scr:FILL] (solo en rellenos),
+              [scr:1 OF 2] (una vuelta sí y otra no) o [scr:50 %] (¡a cara o cruz!).
+          - turn: "[knob:KNOB 4] (NUDGE) adelanta o atrasa un pelín solo ese golpe, como un baterista de verdad."
+  - cols:
+      left:
+      - tip:
+          title: BLOQUEO DE PARÁMETROS (¡NIVEL PRO!)
+          body: >-
+            ¿Sigues manteniendo [btn:SEQ] + un paso? Gira [knob:ALGORITHM] para elegir un ajuste
+            (como [scr:REV], [scr:DLY] o [scr:CUT]) y luego gira [knob:PRESETS] para fijar un valor
+            **solo en ese paso**. Pon una reverb gigante en una sola caja o haz chirriar una única nota acid.
+      right:
+      - oops:
+          title: REINICIA UN PASO
+          body: >-
+            ¿Has cambiado de idea? Mantén [btn:SEQ] + ese paso y toca [btn:OCT-] para borrar su
+            redoble, condición y ajustes y dejarlo normal. (¡También funciona en pasos de sinte!)
+  - mission:
+      title: Mago de los pasos
+      items:
+      - Añade un redoble triple ([scr:X3]) a un paso de caja o charles.
+      - Pon un crash o una caja extra en [scr:1 OF 2] o [scr:50 %] para que el bucle no aburra.
+      - Bloquea más [scr:REV] o [scr:DLY] en un solo golpe de caja.

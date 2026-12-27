@@ -1,16 +1,16 @@
 # SLOOP FM-1 BEAT LAB
 
-**A hands-on manual for kids (and anyone new to music-making) for the M-VAVE FM-1 running the [SLOOP](https://github.com/isod89/sloop-fm1) firmware.**
+**A hands-on manual for kids (and anyone new to music-making) for the M-VAVE FM-1 running the [SLOOP 3](https://github.com/isod89/sloop3-fm1) firmware.**
 
 <p align="center">
   <img src="assets/cover.png" alt="BEAT LAB manual cover" width="540">
 </p>
 
-48 illustrated A4 pages that take you from switching the FM-1 on to finishing a whole track: beats, the step grid, effects, basslines, chords, wobble bass and songs. Every page has a drawing of the FM-1 with numbered, colour-coded dots, like a LEGO instruction book. It includes beat recipes to punch in (techno, dubstep, drum & bass, an amen-style break, house, trap and breakbeat), a mission at the end of each section, a fix-it page and a cheat sheet.
+52 illustrated A4 pages that take you from switching the FM-1 on to finishing a whole track: beats, the step grid, step locks & ratchets, effects, basslines, chords, wobble bass, the NOTES piano roll, SLICE break chopping, visualisers and songs. Every page has a drawing of the FM-1 with numbered, colour-coded dots, like a LEGO instruction book. It includes beat recipes to punch in (techno, dubstep, drum & bass, an amen-style break, house, trap and breakbeat), a mission at the end of each section, a fix-it page and a cheat sheet.
 
 **[Download the latest PDF →](../../releases/latest)**. Print it at 100% scale ("actual size") on A4.
 
-Written for **SLOOP 2.8.5**. See [`SLOOP_VERSION`](SLOOP_VERSION).
+Written for **SLOOP 3.4.5 (public beta)**. See [`SLOOP_VERSION`](SLOOP_VERSION). *(Looking for the SLOOP 2.8.5 manual? See the `main` branch.)*
 
 > ⚠️ The steps follow SLOOP's guide, but not every page has been checked on a real FM-1 yet. If a step doesn't work on yours, please [open an issue](../../issues/new?template=wrong-step.md) with the page number and your SLOOP version.
 
@@ -68,6 +68,6 @@ Fixes, new recipes and translations are very welcome. See **[CONTRIBUTING.md](CO
 ## Credits and licences
 
 - Text and illustrations: [CC BY-SA 4.0](LICENSE-content.md). Builder code: [MIT](LICENSE).
-- SLOOP is free, open-source firmware by **isod89**, based on **Felucca** by Leo Kuroshita / Hügelton Instruments. The screen images in the book come from the SLOOP repository and are not stored here; `tools/fetch_assets.py` downloads them at build time.
+- SLOOP 3 is free, open-source firmware by **isod89** (rebuilt from scratch; sounds and workflow from SLOOP 2.8.5, originally based on **Felucca** by Leo Kuroshita / Hügelton Instruments). The screen images in the book are rendered directly from the SLOOP 3 repository's UI code at build time by `tools/fetch_assets.py` (requires a C compiler such as `cc`/`gcc`/`clang`) and are not committed here.
 - Fonts: Fredoka, Poppins and Space Mono, all under the SIL Open Font License (see `theme/fonts/`).
 - M-VAVE and FM-1 are trademarks of their owners. This project isn't affiliated with M-VAVE or SLOOP.

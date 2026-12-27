@@ -1,32 +1,22 @@
 #!/usr/bin/env python3
-"""Fetch the SLOOP screen images used in the manual into assets/sloop/.
+"""Render the SLOOP 3 screen images used in the manual into assets/sloop/.
 
-They come from the SLOOP repo (github.com/isod89/sloop-fm1) at the commit pinned in
-SLOOP_VERSION, and are cropped out of SLOOP's composite screenshots. They are not
-committed here, because their licence is SLOOP's to give.
+SLOOP 3 screens are rendered directly using SLOOP 3's own UI code (app/ui.c,
+app/gfx.c, app/vis.c, app/fonts.c) from github.com/isod89/sloop3-fm1 at the
+commit pinned in SLOOP_VERSION, plus its transparent 5-sail logo (web/sloop-logo.png).
+Images are not committed here, because their licence is SLOOP's to give.
 
-    python tools/fetch_assets.py            # uses the pinned commit
-    python tools/fetch_assets.py --src ~/dev/sloop-fm1   # use a local checkout instead
+    python tools/fetch_assets.py                          # uses the pinned commit
+    python tools/fetch_assets.py --src ~/dev/sloop3-fm1   # use a local SLOOP 3 checkout
 """
-import argparse, os, subprocess, tempfile
+import argparse, glob, os, shutil, subprocess, tempfile
 from contextlib import nullcontext
-from PIL import Image, ImageChops
+from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'assets', 'sloop')
-REPO = 'https://github.com/isod89/sloop-fm1.git'
-
-# Composite screenshot -> grid of named tiles: (file, x starts, y starts, tile size, names by row)
-COMPOSITES = [
-    ('sloop-screens.png', [36, 554, 1072], [36, 632, 1228], 480,
-     [['drums-grid', 'drums-kit', 'seq-layer'], ['mix-layer', 'save-layer', 'phys'], ['fm6', 'sel-layer', 'visualiser']]),
-    ('sloop-2.6-screens.png', [36, 554, 1072], [36, 632, 1228], 480,
-     [['tracks-26', 'punch-26', 'insert-page'], ['lfo2-page', 'seq-step', 'texture-page'], ['midi-page', 'midi2-page', 'midi-learn']]),
-    ('screens.png', [16, 392, 768, 1144], [16, 392, 768], 360,
-     [['logo', 'tracks-rec', 'drums-techno', 'drums-kit-old'], ['presets', 'punch-layer', 'steps-old', 'key-old'],
-      ['mix-old', 'erase-layer', 'free-take', 'fx-page']]),
-]
-SINGLES = ['live-tracks', 'live-grid', 'layer-steps', 'layer-punch-on']
+RENDERER = os.path.join(ROOT, 'tools', 'render_screens.c')
+REPO = 'https://github.com/isod89/sloop3-fm1.git'
 
 
 def pinned():
@@ -43,38 +33,52 @@ def checkout(commit, dest):
     run('checkout', '-q', 'FETCH_HEAD')
 
 
+def render_v3_screens(src):
+    cc = os.environ.get('CC') or shutil.which('cc') or shutil.which('gcc') or shutil.which('clang')
+    if not cc:
+        raise SystemExit('A C compiler (cc/gcc/clang) is needed to render SLOOP 3 screens.')
+    n = 0
+    with tempfile.TemporaryDirectory() as tmp:
+        bin_path = os.path.join(tmp, 'render_screens')
+        srcs = [
+            RENDERER,
+            os.path.join(src, 'app', 'ui.c'),
+            os.path.join(src, 'app', 'gfx.c'),
+            os.path.join(src, 'app', 'vis.c'),
+            os.path.join(src, 'app', 'fonts.c'),
+            os.path.join(src, 'engine', 'common.c'),
+        ]
+        cmd = [cc, '-O2', '-std=c11', '-Wall', '-Wno-unused-parameter', '-I', src, *srcs, '-lm', '-o', bin_path]
+        subprocess.run(cmd, check=True)
+        subprocess.run([bin_path, tmp], check=True)
+        for ppm in sorted(glob.glob(os.path.join(tmp, '*.ppm'))):
+            name = os.path.splitext(os.path.basename(ppm))[0]
+            im = Image.open(ppm).convert('RGB')
+            # Exact 2x integer upscale (240x240 -> 480x480) keeps LCD pixels razor sharp in print
+            im = im.resize((480, 480), Image.NEAREST)
+            im.save(os.path.join(OUT, name + '.png'))
+            n += 1
+    return n
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--src', help='a local SLOOP checkout to use instead of fetching')
+    ap.add_argument('--src', help='a local SLOOP 3 checkout to use instead of fetching')
     a = ap.parse_args()
     commit, version = pinned()
+    os.makedirs(OUT, exist_ok=True)
+    n = 0
     ctx = nullcontext(os.path.expanduser(a.src)) if a.src else tempfile.TemporaryDirectory()
     with ctx as src:
         if not a.src:
             print(f'Fetching SLOOP {version} ({commit[:7]})…')
             checkout(commit, src)
-        screens = os.path.join(src, 'assets', 'screens')
-        os.makedirs(OUT, exist_ok=True)
-        n = 0
-        for fn, xs, ys, size, names in COMPOSITES:
-            im = Image.open(os.path.join(screens, fn)).convert('RGB')
-            for r, y in enumerate(ys):
-                for col, x in enumerate(xs):
-                    tile = im.crop((x, y, x + size, y + size))
-                    if size != 480:
-                        tile = tile.resize((480, 480), Image.LANCZOS)
-                    tile.save(os.path.join(OUT, names[r][col] + '.png'))
-                    n += 1
-        for name in SINGLES:
-            Image.open(os.path.join(screens, name + '.png')).convert('RGB').save(os.path.join(OUT, name + '.png'))
+        n += render_v3_screens(src)
+        # SLOOP 3's 5-sail logo already has a transparent background for the dark cover
+        logo_path = os.path.join(src, 'web', 'sloop-logo.png')
+        if os.path.exists(logo_path):
+            Image.open(logo_path).convert('RGBA').save(os.path.join(OUT, 'sloop-logo-t.png'))
             n += 1
-        # the sailboat logo, black made transparent for the dark cover
-        logo = Image.open(os.path.join(src, 'assets', 'logo', 'sloop-logo.png')).convert('RGB')
-        r, g, b = logo.split()
-        alpha = ImageChops.lighter(ImageChops.lighter(r, g), b).point(lambda v: min(255, int(v * 1.6)))
-        logo.putalpha(alpha)
-        logo.save(os.path.join(OUT, 'sloop-logo-t.png'))
-        n += 1
     print(f'{n} images -> {os.path.relpath(OUT, ROOT)}/')
 
 

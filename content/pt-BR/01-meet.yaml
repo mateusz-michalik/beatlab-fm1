@@ -6,16 +6,16 @@ pages:
   sub: Um estúdio de música minúsculo que cabe na mochila.
   learn:
   - Ligar o aparelho e achar cada botão
-  - Conhecer os quatro tracks coloridos
+  - Conhecer os cinco tracks coloridos
   - "Descobrir o grande segredo: TOQUE ou SEGURE"
-  - Tocar bateria e sintetizador pela primeira vez
+  - Tocar bateria, sintetizador, SOUNDS e visualizadores
 
 - title: Conheça o FM-1
   lead: Aqui estão todos os controles. Não tente decorar tudo. Você vai aprender um de cada vez.
   blocks:
   - panel:
       view: labels
-      screen: tracks-26
+      screen: tracks-3
       callouts:   # [control, label, label x, label y, text anchor]
       - [MASTER, Volume, 30, 262, end]
       - [SELECT, Andamento, 30, 310, end]
@@ -88,34 +88,38 @@ pages:
 
             Sem som? Aumente o MASTER. Tem fone de ouvido ligado? O som vai para o fone em vez do alto-falante.
       right:
-      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo-3}
       - tip:
-          title: ELE NÃO ESQUECE
+          title: ELE NÃO ESQUECE (E VISUALIZA!)
           body: >-
             Quando você para de tocar, o FM-1 salva sua música sozinho depois de alguns segundos.
-            Desligue, ligue de novo: está tudo lá.
+            Repare no **ícone da bateria** no canto superior direito. Na tela [scr:TRACKS], toque [btn:HOME]
+            para ver 6 visualizadores ao vivo ([knob:SELECT] muda o estilo, [btn:HOME] volta)!
 
-- title: Os quatro tracks
-  lead: O FM-1 é como uma banda com **4 músicos**. Cada um se chama **track** e tem sua própria cor.
+- title: Os cinco tracks
+  lead: O FM-1 é como uma banda com **5 músicos**. Cada um se chama **track** e tem sua própria cor.
   blocks:
   - tracks:
     - {name: AZUL, kind: um sintetizador, hint: ótimo para baixo}
     - {name: VERDE, kind: um sintetizador, hint: ótimo para acordes}
     - {name: AMARELO, kind: um sintetizador, hint: ótimo para melodia}
+    - {name: ROSA, kind: um sintetizador, hint: camada extra ou FX}
     - {name: LARANJA, kind: a bateria!, hint: 16 sons de bateria}
   - cols:
       ratio: w45
       left:
       - screen:
-          img: tracks-26
+          img: tracks-3
           width: 66mm
-          caption: "A tela TRACKS: quatro tracks, um por linha. O destacado é o que você está tocando."
+          caption: "A tela TRACKS: cinco tracks, um por linha. O destacado é o que você está tocando."
       right:
       - steps:
-        - turn: Gire [knob:ALGORITHM] para escolher um track. A tela muda de cor junto.
+        - turn: Gire [knob:ALGORITHM] para escolher um track (1 a 5). A tela muda de cor junto.
         - press: Toque as teclas. Você ouve o som **daquele** track.
-        - turn: Gire [knob:PRESETS] para trocar o som do track. Tem mais de 150!
-      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
+        - turn: >-
+            Gire [knob:PRESETS] para trocar o som. Uma grade [scr:SOUNDS] aparece mostrando mais de
+            150 sons e 46 kits de bateria!
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-3}
   - note: >-
       As telas deste livro vêm das pessoas que criaram o SLOOP. A sua pode mostrar um número de
       versão mais novo ou estar um pouquinho diferente. É a mesma coisa.
@@ -147,12 +151,12 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      - panel: {marks: ["1 GLO hold", "2 W5 press", "3 W5 press @290,782"], screen: mix-3}
       right:
       - steps:
-        - hold: "[btn:GLO]. A tela mostra 16 quadradinhos. Um para cada tecla branca."
-        - press: "Sem soltar, aperte [w:4]. O quadradinho laranja **MUTE 4** apaga: a bateria ficou muda!"
-        - press: "Aperte [w:4] de novo. Ele acende em laranja outra vez: a bateria voltou."
+        - hold: "[btn:GLO]. A tela mostra a camada [scr:MIX]: os tracks 1–5 em cima."
+        - press: "Sem soltar, aperte [w:5]. O quadradinho laranja **5** apaga: a bateria ficou muda!"
+        - press: "Aperte [w:5] de novo. Ele acende em laranja outra vez: a bateria voltou."
         - say: Solte [btn:GLO]. Tudo normal de novo!
       - tip:
           title: TRAVE UMA CAMADA
@@ -168,18 +172,18 @@ pages:
       left:
       - h3: O track da bateria
       - steps:
-        - turn: "[knob:ALGORITHM] até o track **4** (laranja)."
+        - turn: "[knob:ALGORITHM] até o track **5** (laranja)."
         - press: Cada tecla branca é uma peça de bateria. [w:1] é o bumbo (KICK), [w:3] é a caixa (SNARE), [w:5] é o chimbal (HAT).
         - turn: "[knob:PRESETS] escolhe outro **kit de bateria**. Experimente [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
       - h3: Os sintetizadores
       - steps:
           start: 4
           items:
-          - turn: "[knob:ALGORITHM] até o track **1**, **2** ou **3**."
-          - turn: "[knob:PRESETS]: baixos, pianos, pads, leads, sinos, barulhos esquisitos…"
+          - turn: "[knob:ALGORITHM] até o track **1**, **2**, **3** ou **4**."
+          - turn: "[knob:PRESETS]: baixos, pianos, pads, leads, sinos, breaks picotados, barulhos esquisitos…"
           - tap: "[btn:OCT-] / [btn:OCT+] deixam as teclas mais graves ou mais agudas. Toque os dois juntos para voltar ao meio."
       right:
-      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-3}
       - tip:
           title: O TRUQUE DE SEGURAR UMA TECLA
           body: >-
@@ -190,4 +194,39 @@ pages:
       items:
       - "Ache 3 kits de bateria que você curtiu. Escreva aqui: ______________________"
       - Ache um som de baixo que faça o alto-falante tremer.
-      - "Ache o som mais esquisito do FM-1. (Dica: procure SCRATCH, ROBOT ou RISER.)"
+      - "Ache o som mais esquisito do FM-1. (Dica: procure SCRATCH, ROBOT, RISER ou BREAK 16.)"
+
+- title: SOUNDS e visualizadores
+  lead: >-
+    O SLOOP 3 facilita achar sons com uma grade visual **SOUNDS** — e ainda transforma a tela num
+    visualizador de música ao vivo!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: sounds-3, width: 60mm, caption: "A grade SOUNDS: 16 sons por página, um em cada tecla branca. Pontinho amarelo = favorito."}
+      right:
+      - h3: Explore os sons nas teclas
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:PRESETS] para espiar [scr:SOUNDS] (fecha depois de 4 segundos)."
+          - tap: "[btn:EDIT] com [scr:SOUNDS] aberto (ou toque [btn:EDIT] até chegar em [scr:SOUNDS]). Agora **as teclas brancas escolhem e tocam** cada quadradinho!"
+          - turn: "[knob:KNOB 1] (CAT) muda a categoria: [scr:FAVS], [scr:BASS], [scr:KEYS], [scr:PAD], [scr:LEAD], [scr:PLUCK], [scr:FX]…"
+          - turn: "[knob:KNOB 4] (FAV) para a direita para favoritar (para a esquerda remove). Você tem **16** favoritos!"
+  - h3: Seis visualizadores ao vivo
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+          small: true
+          items:
+          - tap: "Na tela [scr:TRACKS], toque [btn:HOME] uma vez. Visualizador em tela cheia!"
+          - turn: "[knob:SELECT] passa pelos 6: [scr:OSCILLOSCOPE], [scr:SLOOP], [scr:WIRES], [scr:VU METERS], [scr:SPECTRUM], [scr:LCD]."
+          - tap: "[btn:HOME] de novo para voltar. As teclas, o [btn:PLAY] e os efeitos continuam funcionando enquanto ele roda!"
+      right:
+      - cols:
+          left:
+          - screen: {img: vis-sloop-3, width: 32mm, caption: "SLOOP"}
+          right:
+          - screen: {img: vis-spec-3, width: 32mm, caption: "SPECTRUM"}

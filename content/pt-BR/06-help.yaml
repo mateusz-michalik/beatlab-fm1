@@ -8,61 +8,68 @@ pages:
       style: help
       rows:
       - ["Está tudo confuso e me perdi em alguma tela", "Toque [btn:HOME]. Você volta para a tela TRACKS. Sempre funciona."]
-      - ["Não sai som nenhum", "Aumente o [knob:MASTER]. Segure [btn:GLO] e confira se nada está mutado (o quadradinho MUTE de um track mutado fica cinza-escuro: aperte a tecla dele para ele acender colorido). Tem fone ligado?"]
-      - ["As teclas fazem coisas estranhas, um botão está piscando", "Tem uma camada travada. Toque [btn:HOME] para destravar."]
+      - ["A tela virou linhas onduladas ou barras coloridas", "Você abriu o **visualizador**! Toque [btn:HOME] para voltar à TRACKS (ou gire [knob:SELECT] para testar os 6 estilos!)."]
+      - ["Não sai som nenhum", "Aumente o [knob:MASTER]. Segure [btn:GLO] e confira se nada está mutado (o quadradinho 1–5 de um track mutado fica escuro: aperte a tecla dele para acender colorido). Tem fone ligado?"]
+      - ["As teclas fazem coisas estranhas, um botão está piscando", "Tem uma camada travada (ou o menu HOME está aberto). Toque [btn:HOME] para destravar ou fechar."]
       - ["As teclas pretas não fazem som", "Os acordes ou as teclas mágicas estão ligados. Segure [btn:SEL]: [knob:KNOB 1] em [scr:OFF] e [knob:KNOB 3] em [scr:OFF]. (Ou foi você que ajustou assim. Aí está tudo certo!)"]
       - ["Uma tecla toca um acorde inteiro", "O modo de acorde está ligado: segure [btn:SEL], [knob:KNOB 1] em [scr:OFF]. Ou é um som de STAB."]
-      - ["Gravei uma coisa horrível", "[btn:EDIT] + [btn:OCT-] = desfazer. Ou segure [btn:REC] por 2 segundos para limpar o track."]
+      - ["Gravei uma coisa horrível", "[btn:EDIT] + [btn:OCT-] = desfazer (até 3 passos!). Ou segure [btn:REC] por 2 segundos para limpar o track."]
       - ["Está gravando e eu não quero", "A luz do REC está acesa. Toque [btn:REC] para parar de gravar."]
-      - ["Minhas notas mudaram um pouquinho de lugar depois de gravar", "É normal. O FM-1 encaixa as notas no tempo para soarem certinhas."]
+      - ["Minhas notas mudaram um pouquinho de lugar depois de gravar", "É o QUANT ON — ele encaixa as batidas no tempo. Gire [knob:KNOB 4] (QUANT) para [scr:OFF] em [scr:REC READY] para manter o seu tempo exato."]
       - ["Um som que eu mexi ficou horrível", "Gire [knob:PRESETS] um clique e volte. Ele recarrega."]
-      - ["A tela mostra [scr:STOP THE SONG FIRST]", "Aperte [btn:PLAY] para parar e tente de novo."]
-      - ["A tela mostra [scr:EMPTY SECTION: REC]", "Não tem nada salvo nessa seção. Salve um loop nela antes ([btn:SAVE] + [w:5]–[w:8])."]
-      - ["A tela mostra [scr:AGAIN: ...]", "Ela quer que você confirme. Gire o knob mais um clique para fazer, ou deixe quieto para cancelar."]
-      - ["O FM-1 não liga", "Carregue com o cabo USB-C."]
+      - ["A tela mostra [scr:NO SONG: REC]", "Você mudou para o modo SONG sem ter uma música ainda. Grave uma ([btn:SAVE] + [w:14]) ou escreva linhas na tela SONG."]
+      - ["A tela mostra [scr:AGAIN: ...]", "Ela quer que você confirme. Aperte a tecla ou gire o knob mais uma vez para fazer, ou deixe quieto para cancelar."]
+      - ["A barra da bateria pisca em vermelho / não liga", "Ligue um cabo USB-C para carregar o FM-1."]
       - ["Botões ou knobs fazem a coisa errada", "Chame um adulto e mostre a próxima página."]
 
 - title: Para os adultos
   lead: >-
     Algumas coisas de que pais e responsáveis podem precisar. A referência completa é o guia do
-    SLOOP no GitHub (isod89/sloop-fm1, GUIDE.md, em inglês).
+    SLOOP 3 no GitHub (isod89/sloop3-fm1, docs/GUIDE.md, em inglês). Nota: o SLOOP 3 está em beta
+    público — faça backups!
   blocks:
   - cols:
       left:
       - h3: Backups e várias músicas
       - p: >-
-          O FM-1 guarda uma música (seções A–D). Para guardar mais, abra o editor web no Chrome ou
-          no Edge num computador, ligue o FM-1 por USB-C (cabo de dados, sem hub) e clique em **Connect**:
-      - url: isod89.github.io/sloop-fm1/webapp/editor/
+          O FM-1 guarda um projeto (5 tracks × 8 padrões + música). Para guardar mais, abra o editor
+          web do SLOOP 3 no Chrome ou no Edge num computador, ligue o FM-1 por USB-C (cabo de dados,
+          sem hub) e clique em **Connect**:
+      - url: isod89.github.io/sloop3-fm1/editor.html
       - p: >-
-          **Song & sections** → Backup → **Save a backup** grava tudo num arquivo só.
-          **Restore from a file** carrega um arquivo de volta (pare a reprodução antes). Faça um backup antes de qualquer atualização de firmware.
+          **Projects** → **BACK UP EVERYTHING** salva o projeto inteiro, os sons de usuário e os
+          favoritos num arquivo `.s3b` (ou exporte projetos individuais `.s3p`). **RESTORE** devolve
+          um backup. Faça um backup antes de qualquer atualização de firmware!
       - h3: Gravando as músicas das crianças
       - p: >-
-          Pelo USB, o FM-1 aparece como uma entrada de áudio chamada **Felucca**. Grave no GarageBand,
-          no Audacity ou num programa parecido. Deixe o MASTER bem alto, ou ajuste no menu HOME (segure HOME) → AUDIO → USB AUDIO para FULL.
+          Pelo USB, o FM-1 aparece como uma entrada de áudio chamada **FM-1 SLOOP 3** (44,1 ou 48 kHz).
+          Grave no GarageBand, no Audacity ou direto na aba **LIVE** do editor web. Deixe o MASTER
+          alto, ou ajuste no menu HOME (segure HOME) → AUDIO → USB AUDIO para FULL.
       - h3: Versão
-      - p: Segure HOME → SYSTEM → ABOUT. Este livro foi escrito para o SLOOP 2.8.5.
+      - p: Segure HOME (0,7 s) → gire SELECT até SYSTEM → KNOB 4 (VERSION). Escrito para o SLOOP 3.4.5.
       right:
-      - h3: Resgate
+      - h3: Resgate e atualizações
       - table:
           rows:
           - ["Botões/knobs funcionando errado", "Segure OCT− e OCT+ enquanto liga: calibração do hardware. Ou menu HOME → SYSTEM → HARDWARE CALIBRATION."]
-          - ["O SLOOP não inicia", "Segure OCT− enquanto liga (USB RESCUE) e reinstale por isod89.github.io/sloop-fm1"]
-          - ["A instalação parou no meio", "Clique em INSTALL de novo na página do instalador."]
-          - ["\"UPDATE MODE\" sem querer", "Segurar OCT− e OCT+ por 5 s com a música parada ativa esse modo. Solte durante a contagem para cancelar."]
-      - h3: Ajustes úteis (segure HOME)
+          - ["Início seguro / não abre", "Segure OCT− enquanto liga (RESCUE): aperte PLAY para um início seguro vazio (seu projeto salvo fica intacto), ou REC para modo de download USB (M-Flasher)."]
+          - ["Reinstalar ou atualizar", "Segure PLAY enquanto liga (m-bootloader) → escolha MIDI MODE e instale por isod89.github.io/sloop3-fm1/"]
+          - ["A instalação parou no meio", "O m-bootloader abre o menu de recuperação sozinho na próxima ligada — escolha MIDI MODE e instale de novo."]
+      - h3: Ajustes úteis (segure HOME 0,7 s)
       - p: >-
-          **SCREEN → COLOR** muda as cores da tela. **LIGHTS** ajusta as luzes das teclas.
-          **AUDIO → SPEAKER LOWCUT** evita que o alto-falante pequeno distorça com grave forte.
-      - h3: Voltar ao firmware original
+          **SCREEN → COLOR** muda as cores (temas personalizados no editor web). **LIGHTS** ajusta
+          as luzes das teclas. **AUDIO → SPEAKER LOWCUT** deixa a bateria mais encorpada no
+          alto-falante interno (deixe em OFF com fone/caixas). **SYSTEM → 2ND CORE** controla a
+          divisão de vozes em dois núcleos.
+      - h3: Voltar ao SLOOP 2.8 ou firmware original
       - p: >-
-          Use a ferramenta M-UPGRADE da M-VAVE com o firmware oficial do FM-1. Os detalhes estão no
-          guia do SLOOP, seção 25.
+          O SLOOP 3 nunca apaga os dados do SLOOP 2.8. Restaure seu backup completo de flash com o
+          M-Flasher para voltar ao SLOOP 2.8, ou use o M-UPGRADE da M-VAVE para o firmware original.
   - note: >-
-      O SLOOP é um firmware livre e de código aberto feito por isod89, baseado no Felucca, de Leo
-      Kuroshita / Hügelton Instruments. M-VAVE e FM-1 são marcas registradas de seus donos. As imagens
-      de tela são do projeto SLOOP.
+      O SLOOP 3 é um firmware livre e de código aberto feito por isod89 (reconstruído do zero; sons
+      e fluxo de trabalho do SLOOP 2.8.5, originalmente baseado no Felucca, de Leo Kuroshita /
+      Hügelton Instruments). M-VAVE e FM-1 são marcas registradas de seus donos. As imagens de tela
+      são do projeto SLOOP 3.
 
 - title: Cola
   blocks:
@@ -75,58 +82,56 @@ pages:
           - ["[btn:PLAY]", "começa / para"]
           - ["[btn:REC]", "grava agora / para de gravar"]
           - ["segure [btn:REC] 2 s", "limpa este track"]
-          - ["[btn:HOME]", "volta para a TRACKS"]
+          - ["[btn:HOME]", "volta à TRACKS (na TRACKS: visualizador!)"]
+          - ["segure [btn:HOME] 0,7 s", "menu de ajustes (SELECT = seções)"]
           - ["[btn:OCT-] [btn:OCT+]", "oitava abaixo / acima (os dois: meio)"]
-          - ["[btn:SEQ] na bateria", "o grid (de novo: kit, som)"]
-          - ["[btn:SAVE] na TRACKS", "tela SONG"]
+          - ["[btn:SEQ] na bateria", "grid (de novo: KIT, SOUND, PATTERN)"]
+          - ["[btn:SEQ] nos synths", "piano roll NOTES (de novo: PATTERN)"]
+          - ["[btn:SAVE] na TRACKS", "tela SONG (de novo: PROJECT 3/3)"]
       - h3: Knobs
       - table:
           style: cs
           rows:
-          - ["[knob:ALGORITHM]", "escolhe o track 1–4"]
-          - ["[knob:PRESETS]", "som / kit de bateria"]
-          - ["[knob:SELECT]", "andamento (na TRACKS)"]
+          - ["[knob:ALGORITHM]", "escolhe o track 1–5 (para nas pontas)"]
+          - ["[knob:PRESETS]", "grade SOUNDS / kit de bateria"]
+          - ["[knob:SELECT]", "andamento (na TRACKS) / páginas"]
           - ["[knob:MASTER]", "volume"]
-          - ["[knob:KNOB 1] na TRACKS", "swing"]
-          - ["[knob:KNOB 2] na TRACKS", "volume do track"]
+          - ["[knob:KNOB 1]–[knob:KNOB 4] TRACKS", "SWING, LEVEL, STEPS, PAN"]
       - h3: Conserte
       - table:
           style: cs
           rows:
-          - ["[btn:EDIT] + [btn:OCT-]", "DESFAZER"]
+          - ["[btn:EDIT] + [btn:OCT-]", "DESFAZER (3 passos!)"]
           - ["[btn:EDIT] + [btn:OCT+]", "refazer"]
           - ["[btn:EDIT] + tecla", "apaga aquela peça / nota"]
-          - ["páginas SAVE → TOOLS → NEW", "loop novo e vazio"]
+          - ["[btn:HOME] + [w:3] (×2)", "projeto novinho e vazio"]
       right:
       - h3: Segure + …
       - table:
           style: cs
           rows:
-          - ["[btn:FX] + tecla", "efeito na hora"]
-          - ["[btn:FX] + [knob:KNOB 1]", "filtro de DJ"]
-          - ["[btn:FX] + [knob:KNOB 3]", "duck / pulsar"]
+          - ["[btn:FX] + tecla", "efeito na hora (27 no total)"]
+          - ["[btn:FX] + [knob:KNOB 1] / [knob:KNOB 3]", "filtro de DJ / duck (pulsar)"]
           - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "banho de reverb / eco"]
           - ["[btn:ARP] + tecla", "rufo / nota repetida"]
-          - ["[btn:SEQ] + tecla", "liga / desliga um passo"]
-          - ["[btn:SEQ] + [knob:KNOB 2]", "velocidade dos passos (DIV)"]
-          - ["[btn:SEQ] + [knob:KNOB 4]", "quantos passos"]
+          - ["[btn:SEQ] + tecla", "põe / tira passo (segure para editar)"]
+          - ["[btn:SEQ] + [knob:KNOB 2] / [knob:KNOB 4]", "velocidade (DIV) / número de passos"]
           - ["[btn:SEL] + tecla", "tom da música"]
-          - ["[btn:SEL] + [knob:KNOB 1]", "acordes"]
-          - ["[btn:SEL] + [knob:KNOB 2]", "escala"]
-          - ["[btn:SEL] + [knob:KNOB 3]", "teclas mágicas (WHITE)"]
-          - ["[btn:GLO] + [w:1]–[w:4]", "mutar"]
-          - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
-          - ["[btn:GLO] + [w:9]", "virada"]
+          - ["[btn:SEL] + [knob:KNOB 1]–[knob:KNOB 3]", "CHORD / SCALE / teclas mágicas (WHITE)"]
+          - ["[btn:GLO] + [w:1]–[w:5]", "mutar track 1–5"]
+          - ["[btn:GLO] + [w:6]–[w:10]", "solo track 1–5"]
+          - ["[btn:GLO] + [w:11] / [w:12]", "virada (segure) / virada de 1 compasso"]
           - ["[btn:GLO] + [w:16]", "tap tempo"]
-          - ["[btn:SAVE] + [w:1]–[w:4]", "toca a seção A–D"]
-          - ["[btn:SAVE] + [w:5]–[w:8]", "salva a seção A–D"]
-          - ["[btn:SAVE] + [w:13]", "modo loop ↔ música"]
-          - ["[btn:SAVE] + [w:14]", "grava a ordem da música"]
-          - ["qualquer camada + [btn:HOME]", "trava aberta"]
+          - ["[btn:SAVE] + toque [w:1]–[w:8]", "toca / carrega padrão 1–8"]
+          - ["[btn:SAVE] + segure [w:1]–[w:8]", "salva no padrão 1–8 (1,5 s)"]
+          - ["[btn:SAVE] + [w:13] / [w:14]", "LOOP ↔ SONG / grava música"]
+          - ["[btn:SAVE] + [w:15]", "ALL tracks ↔ THIS TRACK"]
+          - ["[btn:HOME] + [w:1] / [w:3] / [w:5]", "OPEN / NEW / SAVE projeto"]
+          - ["qualquer camada + [btn:HOME]", "trava a camada aberta"]
 
 - title: "Cola: teclas"
   blocks:
-  - h3: Sons de bateria (track 4)
+  - h3: Sons de bateria (track 5)
   - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
   - note: Rótulos em cima das teclas pretas = qual peça elas escolhem no grid.
   - h3: Efeitos na hora (segure FX)

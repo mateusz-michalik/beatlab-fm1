@@ -8,61 +8,65 @@ pages:
       style: help
       rows:
       - ["Alt er forvirrende, og jeg er faret vild på en eller anden skærm", "Klik på [btn:HOME]. Så er du tilbage på TRACKS-skærmen. Virker altid."]
-      - ["Slet ingen lyd", "Skru op for [knob:MASTER]. Hold [btn:GLO] nede, og tjek, at intet er mutet (et mutet spors MUTE-felt er mørkegråt — tryk på dets tangent, så det lyser i farver). Sidder der høretelefoner i?"]
-      - ["Tangenterne gør mærkelige ting, en knap blinker", "Et lag er låst. Klik på [btn:HOME] for at låse det op."]
+      - ["Skærmen blev til bølgelinjer eller farverige søjler", "Du har åbnet **visualiseringen**! Klik på [btn:HOME] for at komme tilbage til TRACKS (eller drej [knob:SELECT] for at prøve alle 6 stilarter!)."]
+      - ["Slet ingen lyd", "Skru op for [knob:MASTER]. Hold [btn:GLO] nede, og tjek, at intet er mutet (et mutet spors felt 1–5 er mørkt — tryk på dets tangent, så det lyser i farver). Sidder der høretelefoner i?"]
+      - ["Tangenterne gør mærkelige ting, en knap blinker", "Et lag er låst (eller HOME-menuen er åben). Klik på [btn:HOME] for at låse op eller lukke den."]
       - ["De sorte tangenter giver ingen lyd", "Akkorder eller magiske tangenter er slået til. Hold [btn:SEL] nede: [knob:KNOB 1] til [scr:OFF] og [knob:KNOB 3] til [scr:OFF]. (Eller også har du selv sat det sådan. Så er det helt fint!)"]
       - ["Én tangent spiller en hel akkord", "Akkord-tilstand er slået til: hold [btn:SEL] nede, [knob:KNOB 1] til [scr:OFF]. Eller også er det en STAB-lyd."]
-      - ["Jeg har optaget noget forfærdeligt", "[btn:EDIT] + [btn:OCT-] = fortryd. Eller hold [btn:REC] nede i 2 sekunder for at rydde sporet."]
+      - ["Jeg har optaget noget forfærdeligt", "[btn:EDIT] + [btn:OCT-] = fortryd (op til 3 skridt!). Eller hold [btn:REC] nede i 2 sekunder for at rydde sporet."]
       - ["Den optager, og det vil jeg ikke have", "REC-lyset er tændt. Klik på [btn:REC] for at stoppe optagelsen."]
-      - ["Mine toner flyttede sig en lille smule efter optagelsen", "Det er normalt. FM-1'eren rykker dem hen på takten, så det lyder stramt."]
+      - ["Mine toner flyttede sig en lille smule efter optagelsen", "Det er QUANT ON — den rykker slag hen på takten. Drej [knob:KNOB 4] (QUANT) til [scr:OFF] på [scr:REC READY] for at beholde din nøjagtige timing."]
       - ["En lyd, jeg har skruet på, lyder forfærdeligt nu", "Drej [knob:PRESETS] ét hak væk og tilbage. Så bliver den hentet ind igen."]
-      - ["Der står [scr:STOP THE SONG FIRST] på skærmen", "Tryk på [btn:PLAY] for at stoppe, og prøv igen."]
-      - ["Der står [scr:EMPTY SECTION: REC] på skærmen", "Der er ikke gemt noget i den sektion. Gem et loop der først ([btn:SAVE] + [w:5]–[w:8])."]
-      - ["Der står [scr:AGAIN: ...] på skærmen", "Den vil være sikker på, at du mener det. Drej knappen ét hak mere for at gøre det, eller lad være for at fortryde."]
-      - ["FM-1'eren vil ikke tænde", "Oplad den med USB-C-kablet."]
+      - ["Der står [scr:NO SONG: REC] på skærmen", "Du skiftede til SONG-tilstand uden at have lavet en sang endnu. Optag en ([btn:SAVE] + [w:14]) eller skriv linjer på SONG-skærmen."]
+      - ["Der står [scr:AGAIN: ...] på skærmen", "Den vil være sikker på, at du mener det. Tryk på tangenten eller drej knappen én gang mere for at gøre det, eller lad den være for at annullere."]
+      - ["Batteribjælken blinker rødt / den vil ikke tænde", "Sæt et USB-C-kabel i for at oplade FM-1'eren."]
       - ["Knapper eller drejeknapper gør det forkerte", "Hent en voksen, og vis dem den næste side."]
 
 - title: Til de voksne
   lead: >-
-    Et par ting, en forælder kan få brug for. Det fulde opslagsværk er SLOOP-guiden på GitHub
-    (isod89/sloop-fm1, GUIDE.md).
+    Et par ting, en forælder kan få brug for. Det fulde opslagsværk er SLOOP 3-guiden på GitHub
+    (isod89/sloop3-fm1, docs/GUIDE.md). Bemærk: SLOOP 3 er i øjeblikket en offentlig beta — husk backup!
   blocks:
   - cols:
       left:
       - h3: Backup og flere sange
       - p: >-
-          FM-1'eren rummer én sang (sektion A–D). Vil I gemme flere, så åbn web-editoren i Chrome eller
-          Edge på en computer, sæt FM-1'eren til med USB-C (et datakabel, ingen hub), og tryk på **Connect**:
-      - url: isod89.github.io/sloop-fm1/webapp/editor/
+          FM-1'eren rummer ét projekt (5 spor × 8 mønstre + sang). Vil I gemme flere, så åbn SLOOP 3-webeditoren
+          i Chrome eller Edge, sæt FM-1'eren til med USB-C (et datakabel, ingen hub), og tryk på
+          **Connect**:
+      - url: isod89.github.io/sloop3-fm1/editor.html
       - p: >-
-          **Song & sections** → Backup → **Save a backup** skriver alt til én fil.
-          **Restore from a file** lægger en fil tilbage (stop afspilningen først). Gem en backup før enhver firmwareopdatering.
+          **Projects** → **BACK UP EVERYTHING** gemmer hele projektet, egne lyde og favoritter
+          i en `.s3b`-fil (eller eksportér enkelte `.s3p`-projekter). **RESTORE** lægger en backup tilbage.
+          Gem en backup før enhver firmwareopdatering!
       - h3: Optag deres numre
       - p: >-
-          Via USB dukker FM-1'eren op som en lydindgang ved navn **Felucca**. Optag den i GarageBand,
-          Audacity eller lignende. Hold MASTER godt oppe, eller sæt HOME-menuen (hold HOME) → AUDIO → USB AUDIO til FULL.
+          Via USB dukker FM-1'eren op som en lydindgang ved navn **FM-1 SLOOP 3** (44,1 eller 48 kHz).
+          Optag den i GarageBand, Audacity eller direkte i webeditorens **LIVE**-fane. Hold
+          MASTER oppe, eller sæt HOME-menuen (hold HOME) → AUDIO → USB AUDIO til FULL.
       - h3: Version
-      - p: Hold HOME → SYSTEM → ABOUT. Denne bog er skrevet til SLOOP 2.8.5.
+      - p: Hold HOME (0,7 s) → drej SELECT til SYSTEM → KNOB 4 (VERSION). Skrevet til SLOOP 3.4.5.
       right:
-      - h3: Redning
+      - h3: Redning & opdateringer
       - table:
           rows:
           - ["Knapper/drejeknapper opfører sig forkert", "Hold OCT− og OCT+ nede, mens du tænder: hardwarekalibrering. Eller HOME-menuen → SYSTEM → HARDWARE CALIBRATION."]
-          - ["SLOOP vil ikke starte", "Hold OCT− nede, mens du tænder (USB RESCUE), og geninstallér så fra isod89.github.io/sloop-fm1"]
-          - ["Installationen stoppede halvvejs", "Tryk på INSTALL igen på installationssiden."]
-          - ["\"UPDATE MODE\" ved et uheld", "Det starter, hvis man holder OCT− og OCT+ nede i 5 s, mens der er stoppet. Slip under nedtællingen for at annullere."]
-      - h3: Nyttige indstillinger (hold HOME)
+          - ["Sikker start / vil ikke åbne", "Hold OCT− nede, mens du tænder (RESCUE): tryk PLAY for en sikker tom start (dit gemte projekt forbliver i sikkerhed), eller REC for USB-downloadtilstand (M-Flasher)."]
+          - ["Geninstallér eller opdatér", "Hold PLAY nede, mens du tænder (m-bootloader) → vælg MIDI MODE, og installér derefter fra isod89.github.io/sloop3-fm1/"]
+          - ["Installationen stoppede halvvejs", "m-bootloader åbner automatisk sin gendannelsesmenu ved næste start — vælg MIDI MODE, og installér igen."]
+      - h3: Nyttige indstillinger (hold HOME 0,7 s)
       - p: >-
-          **SCREEN → COLOR** skifter skærmens farvepalet. **LIGHTS** indstiller tangentlysene.
-          **AUDIO → SPEAKER LOWCUT** forhindrer den lille højttaler i at forvrænge ved kraftig bas.
-      - h3: Tilbage til den originale firmware
+          **SCREEN → COLOR** skifter farvepaletten (egne temaer i webeditoren). **LIGHTS** indstiller
+          tangentlysene. **AUDIO → SPEAKER LOWCUT** giver trommerne mere punch i den lille indbyggede
+          højttaler (lad den være OFF ved høretelefoner/højttalere). **SYSTEM → 2ND CORE** styrer dual-core-stemmefordeling.
+      - h3: Tilbage til SLOOP 2.8 eller original firmware
       - p: >-
-          Brug M-VAVEs M-UPGRADE-værktøj med den officielle FM-1-firmware. Detaljerne står i SLOOP-guiden,
-          afsnit 25.
+          SLOOP 3 overskriver aldrig SLOOP 2.8's data. Gendan din fulde flash-backup med M-Flasher
+          for at vende tilbage til SLOOP 2.8, eller brug M-VAVEs M-UPGRADE-værktøj til den originale firmware.
   - note: >-
-      SLOOP er gratis open source-firmware af isod89, baseret på Felucca af Leo Kuroshita / Hügelton
-      Instruments. M-VAVE og FM-1 er varemærker tilhørende deres ejere. Skærmbillederne kommer fra
-      SLOOP-projektet.
+      SLOOP 3 er gratis open source-firmware af isod89 (bygget op fra bunden; lyde og arbejdsgang
+      fra SLOOP 2.8.5, oprindeligt baseret på Felucca af Leo Kuroshita / Hügelton Instruments).
+      M-VAVE og FM-1 er varemærker tilhørende deres ejere. Skærmbillederne kommer fra SLOOP 3-projektet.
 
 - title: Snydeark
   blocks:
@@ -75,58 +79,56 @@ pages:
           - ["[btn:PLAY]", "start / stop"]
           - ["[btn:REC]", "optag nu / stop optagelsen"]
           - ["hold [btn:REC] 2 s", "ryd dette spor"]
-          - ["[btn:HOME]", "tilbage til TRACKS"]
+          - ["[btn:HOME]", "tilbage til TRACKS (på TRACKS: visualisering!)"]
+          - ["hold [btn:HOME] 0,7 s", "indstillingsmenu (SELECT = afsnit)"]
           - ["[btn:OCT-] [btn:OCT+]", "oktav ned / op (begge: midten)"]
-          - ["[btn:SEQ] på trommer", "beat-gitteret (igen: kit, lyd)"]
-          - ["[btn:SAVE] på TRACKS", "SONG-skærmen"]
+          - ["[btn:SEQ] på trommer", "beat-gitter (igen: KIT, SOUND, PATTERN)"]
+          - ["[btn:SEQ] på synths", "NOTES piano roll (igen: PATTERN)"]
+          - ["[btn:SAVE] på TRACKS", "SONG-skærm (igen: PROJECT 3/3)"]
       - h3: Drejeknapper
       - table:
           style: cs
           rows:
-          - ["[knob:ALGORITHM]", "vælg spor 1–4"]
-          - ["[knob:PRESETS]", "lyd / trommesæt"]
-          - ["[knob:SELECT]", "tempo (på TRACKS)"]
+          - ["[knob:ALGORITHM]", "vælg spor 1–5 (stopper ved enderne)"]
+          - ["[knob:PRESETS]", "SOUNDS-gitter / trommesæt"]
+          - ["[knob:SELECT]", "tempo (på TRACKS) / sider"]
           - ["[knob:MASTER]", "lydstyrke"]
-          - ["[knob:KNOB 1] på TRACKS", "swing"]
-          - ["[knob:KNOB 2] på TRACKS", "sporets lydstyrke"]
+          - ["[knob:KNOB 1]–[knob:KNOB 4] TRACKS", "SWING, LEVEL, STEPS, PAN"]
       - h3: Fiks det
       - table:
           style: cs
           rows:
-          - ["[btn:EDIT] + [btn:OCT-]", "FORTRYD"]
+          - ["[btn:EDIT] + [btn:OCT-]", "FORTRYD (3 skridt!)"]
           - ["[btn:EDIT] + [btn:OCT+]", "gendan"]
           - ["[btn:EDIT] + tangent", "slet den tromme / tone"]
-          - ["SAVE-siderne → TOOLS → NEW", "nyt tomt loop"]
+          - ["[btn:HOME] + [w:3] (×2)", "helt nyt tomt projekt"]
       right:
       - h3: Hold + …
       - table:
           style: cs
           rows:
-          - ["[btn:FX] + tangent", "punch-in-effekt"]
-          - ["[btn:FX] + [knob:KNOB 1]", "DJ-filter"]
-          - ["[btn:FX] + [knob:KNOB 3]", "duck / pump"]
+          - ["[btn:FX] + tangent", "punch-in-effekt (27 i alt)"]
+          - ["[btn:FX] + [knob:KNOB 1] / [knob:KNOB 3]", "DJ-filter / duck (pump)"]
           - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "rumklangs- / ekko-throw"]
           - ["[btn:ARP] + tangent", "trommehvirvel / gentag tone"]
-          - ["[btn:SEQ] + tangent", "slå et trin til / fra"]
-          - ["[btn:SEQ] + [knob:KNOB 2]", "trinfart (DIV)"]
-          - ["[btn:SEQ] + [knob:KNOB 4]", "antal trin"]
+          - ["[btn:SEQ] + tangent", "tilføj / slet trin (hold trin for at redigere)"]
+          - ["[btn:SEQ] + [knob:KNOB 2] / [knob:KNOB 4]", "trinfart (DIV) / antal trin"]
           - ["[btn:SEL] + tangent", "sangens toneart"]
-          - ["[btn:SEL] + [knob:KNOB 1]", "akkorder"]
-          - ["[btn:SEL] + [knob:KNOB 2]", "skala"]
-          - ["[btn:SEL] + [knob:KNOB 3]", "magiske tangenter (WHITE)"]
-          - ["[btn:GLO] + [w:1]–[w:4]", "mute"]
-          - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
-          - ["[btn:GLO] + [w:9]", "fill"]
+          - ["[btn:SEL] + [knob:KNOB 1]–[knob:KNOB 3]", "CHORD / SCALE / magiske tangenter (WHITE)"]
+          - ["[btn:GLO] + [w:1]–[w:5]", "mute spor 1–5"]
+          - ["[btn:GLO] + [w:6]–[w:10]", "solo spor 1–5"]
+          - ["[btn:GLO] + [w:11] / [w:12]", "tromme-fill (hold) / 1-takts fill"]
           - ["[btn:GLO] + [w:16]", "tap tempo"]
-          - ["[btn:SAVE] + [w:1]–[w:4]", "spil sektion A–D"]
-          - ["[btn:SAVE] + [w:5]–[w:8]", "gem sektion A–D"]
-          - ["[btn:SAVE] + [w:13]", "loop- ↔ sang-tilstand"]
-          - ["[btn:SAVE] + [w:14]", "optag sangens rækkefølge"]
-          - ["et lag + [btn:HOME]", "lås det åbent"]
+          - ["[btn:SAVE] + klik [w:1]–[w:8]", "spil / hent mønster 1–8"]
+          - ["[btn:SAVE] + hold [w:1]–[w:8]", "gem i mønster 1–8 (1,5 s)"]
+          - ["[btn:SAVE] + [w:13] / [w:14]", "LOOP ↔ SONG / optag sang"]
+          - ["[btn:SAVE] + [w:15]", "ALLE spor ↔ DETTE SPOR"]
+          - ["[btn:HOME] + [w:1] / [w:3] / [w:5]", "OPEN / NEW / SAVE projekt"]
+          - ["et lag + [btn:HOME]", "lås lag åbent"]
 
 - title: "Snydeark: tangenter"
   blocks:
-  - h3: Trommelyde (spor 4)
+  - h3: Trommelyde (spor 5)
   - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
   - note: Navnene over de sorte tangenter = hvilken tromme de vælger i beat-gitteret.
   - h3: Punch-in-effekter (hold FX)

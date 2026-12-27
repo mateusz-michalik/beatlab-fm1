@@ -15,7 +15,7 @@ pages:
       ratio: w45
       left:
       - screen:
-          img: punch-26
+          img: punch-3
           width: 60mm
           caption: Při podržení FX jsou bílé klávesy široká políčka. Černé leží nad nimi.
       right:
@@ -43,7 +43,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: punch-26
+          screen: punch-3
           marks:
           - 1 FX hold
           - 2 K1 turn
@@ -79,7 +79,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: fx-page
+          screen: fx-3
           marks:
           - 1 ALGORITHM turn
           - 2 FX tap
@@ -87,7 +87,7 @@ pages:
           - 4 K4 turn
       right:
       - steps:
-        - turn: Ovladačem [knob:ALGORITHM] vyber syntezátorovou stopu (1, 2 nebo 3).
+        - turn: Ovladačem [knob:ALGORITHM] vyber syntezátorovou stopu (1, 2, 3 nebo 4).
         - tap: Ťukni na [btn:FX]. Otevře se stránka FX.
         - turn: '[knob:KNOB 3] **DLY** přidává ozvěnu.'
         - turn: '[knob:KNOB 4] **REV** přidává dozvuk.'
@@ -99,8 +99,9 @@ pages:
         (fuzz, crush, phaser…) a nastavení ozvěny a dozvuku. Otoč [knob:SELECT], když chceš o stránku zpátky.
   - oops:
       title: BICÍ MAJÍ EFEKTY JINDE
-      body: Dozvuk bicích najdeš v jejich mřížce. Na stopě 4 ťukej na [btn:SEQ], až se dostaneš na stránku
-        **sady bicích**. [knob:KNOB 3] nastavuje jejich dozvuk.
+      body: Dozvuk bicích najdeš v jejich mřížce. Na stopě 5 ťukej na [btn:SEQ], až se dostaneš na stránku
+        **KIT**. [knob:KNOB 3] nastavuje jejich dozvuk (nebo podrž [btn:GLO] se zvolenou stopou 5 a otoč
+        [knob:KNOB 4]).
 - title: Mix a DROP
   lead: Podrž [btn:GLO] a otevřeš **mix**. DJové a producenti oživují skladbu vypínáním a zapínáním stop.
   blocks:
@@ -108,26 +109,28 @@ pages:
       ratio: w45
       left:
       - screen:
-          img: mix-layer
+          img: mix-3
           width: 60mm
-          caption: Ve vrstvě MIX horní řada ztlumuje stopy a druhá řada je pouští sólově.
+          caption: 'Vrstva MIX (podrž GLO): stopy 1–5 nahoře (ztlumení), S1–S5 dole (sólo).'
       right:
       - table:
           style: mini big
           rows:
-          - - '[btn:GLO] + [w:1]–[w:4]'
-            - '**Ztlumit** stopu 1–4'
-          - - '[btn:GLO] + [w:5]–[w:8]'
-            - '**Sólo** stopy 1–4 (hraje jen ona)'
+          - - '[btn:GLO] + [w:1]–[w:5]'
+            - '**Ztlumit** stopu 1–5'
+          - - '[btn:GLO] + [w:6]–[w:10]'
+            - '**Sólo** stopy 1–5 (hraje jen ona)'
+          - - '[btn:GLO] + [knob:ALGORITHM]'
+            - Vyber stopu pro čtveřici ovladačů
           - - '[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]'
-            - '**Hlasitost** stopy 1–4'
-          - - '[btn:GLO] + [w:9]'
-            - '**Přechod** bicích'
+            - '**LVL**, **PAN**, **DLY**, **REV** dané stopy'
+          - - '[btn:GLO] + [w:11] / [w:12]'
+            - '**Přechod** bicích (podrž) / **1taktový přechod**'
           - - '[btn:GLO] + [w:16]'
             - '**Tap** tempo'
   - h3: Jak udělat DROP
   - steps:
-    - hold: Podrž [btn:GLO] a ztlum bicí ([w:4]) a basu ([w:1]). Zůstanou jen akordy nebo melodie.
+    - hold: Podrž [btn:GLO] a ztlum bicí ([w:5]) a basu ([w:1]). Zůstanou jen akordy nebo melodie.
     - hold: Podrž [btn:FX] a několik taktů pomalu otáčej [knob:KNOB 1] doprava. Napětí roste…
     - hold: Na poslední dobu podrž [btn:FX] + [btn:OCT-] pro pořádnou dávku dozvuku.
     - press: Přesně na **první dobu** vrať filtr doprostřed a zapni bicí a basu. **DROP!**

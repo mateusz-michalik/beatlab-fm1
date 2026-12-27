@@ -4,9 +4,9 @@ pages:
 - layout: cover
   title: BEAT LAB
   tagline: Lav beats, drops og hele sange på din **FM-1**
-  screen: tracks-26
+  screen: tracks-3
   owner: "Dette beat lab tilhører:"
-  footer: Til M-VAVE FM-1 med SLOOP 2.8.5-firmware
+  footer: Til M-VAVE FM-1 med SLOOP 3.4.5-firmware
 
 - title: Sådan virker bogen
   lead: >-

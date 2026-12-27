@@ -24,6 +24,6 @@ grid_label: ZVUK · VYBER POMOCÍ
 soft: tiše
 tempo: TEMPO
 kit: KIT
-howto: '**Nastavení:** [knob:ALGORITHM] → stopa 4 · [knob:PRESETS] → [scr:{kit}] · na obrazovce [scr:TRACKS]
+howto: '**Nastavení:** [knob:ALGORITHM] → stopa 5 · [knob:PRESETS] → [scr:{kit}] · na obrazovce [scr:TRACKS]
   nastav ovladačem [knob:SELECT] tempo **{bpm}** · ťukni na [btn:SEQ] a otevři mřížku · pro každý řádek stiskni
   černou a pak bílé klávesy · nakonec [btn:PLAY]!'

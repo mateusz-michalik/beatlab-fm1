@@ -5,15 +5,15 @@ pages:
   sub: Malé hudební studio, které se ti vejde do batohu.
   learn:
   - Zapneš přístroj a najdeš všechna tlačítka
-  - Poznáš čtyři barevné stopy
+  - Poznáš pět barevných stop
   - Zjistíš, kdy ťuknout a kdy podržet
-  - Poprvé si zahraješ na bicí a syntezátory
+  - Vyzkoušíš bicí, syntezátory, SOUNDS i vizualizéry
 - title: Seznam se s FM-1
   lead: Tady jsou všechny ovládací prvky. Nemusíš si je pamatovat hned. Poznáš je jeden po druhém.
   blocks:
   - panel:
       view: labels
-      screen: tracks-26
+      screen: tracks-3
       callouts:
       - - MASTER
         - Hlasitost
@@ -129,12 +129,15 @@ pages:
           - 2 SCREEN look @395,226
           - 3 MASTER turn
           view: top
-          screen: logo
+          screen: logo-3
       - tip:
-          title: PAMATUJE SI TVOU HUDBU
-          body: Když přestaneš hrát, FM-1 za pár sekund hudbu sám uloží. Po vypnutí a zapnutí na tebe počká.
-- title: Čtyři stopy
-  lead: FM-1 je jako kapela se **čtyřmi hráči**. Každý hráč má vlastní **stopu** a barvu.
+          title: PAMATUJE SI HUDBU (A KRESLÍ JI!)
+          body: >-
+            Když přestaneš hrát, FM-1 za pár sekund hudbu sám uloží.
+            V pravém horním rohu najdeš **ikonu baterie**. Na obrazovce [scr:TRACKS] ťukni na [btn:HOME]
+            a spusť 6 živých vizualizérů ([knob:SELECT] mění styl, [btn:HOME] se vrací zpět)!
+- title: Pět stop
+  lead: FM-1 je jako kapela s **pěti hráči**. Každý hráč má vlastní **stopu** a barvu.
   blocks:
   - tracks:
     - name: MODRÁ
@@ -146,6 +149,9 @@ pages:
     - name: ŽLUTÁ
       kind: syntezátor
       hint: skvělý na melodie
+    - name: RŮŽOVÁ
+      kind: syntezátor
+      hint: další vrstva nebo efekty
     - name: ORANŽOVÁ
       kind: bicí!
       hint: 16 zvuků bicích
@@ -153,21 +159,23 @@ pages:
       ratio: w45
       left:
       - screen:
-          img: tracks-26
+          img: tracks-3
           width: 66mm
-          caption: Na obrazovce TRACKS má každá stopa svůj řádek. Zvýrazněný řádek ukazuje, na kterou právě
-            hraješ.
+          caption: 'Obrazovka TRACKS: pět stop, každá na svém řádku. Zvýrazněný řádek ukazuje, na kterou právě
+            hraješ.'
       right:
       - steps:
-        - turn: Vyber stopu ovladačem [knob:ALGORITHM]. Displej se zbarví podle ní.
+        - turn: Vyber stopu (1 až 5) ovladačem [knob:ALGORITHM]. Displej se zbarví podle ní.
         - press: Zahraj na klávesy. Slyšíš zvuk **vybrané** stopy.
-        - turn: Otočením [knob:PRESETS] změníš zvuk stopy. Zvuků je přes 150!
+        - turn: >-
+            Otočením [knob:PRESETS] změníš zvuk. Otevře se přehled [scr:SOUNDS] s více než 150 zvuky
+            a 46 sadami bicích!
       - panel:
           marks:
           - 1 ALGORITHM turn
           - 3 PRESETS turn
           view: top
-          screen: tracks-26
+          screen: tracks-3
   - note: Snímky obrazovek v příručce pocházejí od tvůrců SLOOP. Na tvém přístroji může být novější číslo verze
       nebo se může vzhled trochu lišit.
 - title: 'Hlavní trik: ťukni, nebo podrž'
@@ -201,14 +209,14 @@ pages:
       - panel:
           marks:
           - 1 GLO hold
-          - 2 W4 press
-          - 3 W4 press @240,782
-          screen: mix-layer
+          - 2 W5 press
+          - 3 W5 press @290,782
+          screen: mix-3
       right:
       - steps:
-        - hold: '[btn:GLO]. Na displeji uvidíš 16 políček, jedno pro každou bílou klávesu.'
-        - press: Při podržení stiskni [w:4]. Oranžové políčko **MUTE 4** zhasne a bicí ztichnou.
-        - press: Stiskni [w:4] znovu. Políčko se rozsvítí oranžově a bicí se vrátí.
+        - hold: '[btn:GLO]. Na displeji se ukáže vrstva [scr:MIX]: stopy 1–5 nahoře v řadě.'
+        - press: Při podržení stiskni [w:5]. Oranžové políčko **5** zhasne a bicí ztichnou!
+        - press: Stiskni [w:5] znovu. Políčko se rozsvítí oranžově a bicí jsou zpátky.
         - say: Pusť [btn:GLO]. Vše je zase jako předtím.
       - tip:
           title: ZAMKNI VRSTVU
@@ -222,15 +230,15 @@ pages:
       left:
       - h3: Stopa bicích
       - steps:
-        - turn: '[knob:ALGORITHM] na oranžovou stopu **4**.'
+        - turn: '[knob:ALGORITHM] nastav na oranžovou stopu **5**.'
         - press: Každá bílá klávesa hraje jiný zvuk bicích. [w:1] je kopák, [w:3] virbl a [w:5] hi-hat.
         - turn: '[knob:PRESETS] vybírá **sadu bicích**. Zkus [scr:808], [scr:TECHNO], [scr:JUNGLE] nebo [scr:DUBSTEP].'
       - h3: Syntezátory
       - steps:
           start: 4
           items:
-          - turn: '[knob:ALGORITHM] na stopu **1**, **2** nebo **3**.'
-          - turn: '[knob:PRESETS] vybírá basy, piana, plochy, sólové zvuky, zvonky i podivné ruchy…'
+          - turn: '[knob:ALGORITHM] nastav na stopu **1**, **2**, **3** nebo **4**.'
+          - turn: '[knob:PRESETS] vybírá basy, piana, plochy, sólové zvuky, zvonky, rozsekané breaky i podivné ruchy…'
           - tap: '[btn:OCT-] a [btn:OCT+] posouvají klávesy o oktávu dolů a nahoru. Ťuknutím na obě najednou
               se vrátíš doprostřed.'
       right:
@@ -240,7 +248,7 @@ pages:
           - 2 W1 press
           - 3 PRESETS turn
           - 6 OCT+ tap
-          screen: tracks-26
+          screen: tracks-3
       - tip:
           title: TRIK S PODRŽENÍM
           body: Na stopě bicích drž [btn:OCT-] a zahraj **tichý** úder. S podrženým [btn:OCT+] zahraješ **silný**
@@ -250,4 +258,47 @@ pages:
       items:
       - 'Najdi tři sady bicích, které se ti líbí, a napiš je sem: ______________________'
       - Najdi basu, která rozvibruje reproduktor.
-      - 'Najdi nejpodivnější zvuk v FM-1. Nápověda: zkus SCRATCH, ROBOT nebo RISER.'
+      - 'Najdi nejpodivnější zvuk v FM-1. (Nápověda: zkus SCRATCH, ROBOT, RISER nebo BREAK 16.)'
+- title: SOUNDS a vizualizéry
+  lead: >-
+    SLOOP 3 usnadňuje hledání zvuků díky přehledné mřížce **SOUNDS** — a promění displej
+    v živý hudební vizualizér!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: sounds-3
+          width: 60mm
+          caption: 'Mřížka SOUNDS: 16 zvuků na stránku, každý na jedné bílé klávese. Žlutá tečka = oblíbený.'
+      right:
+      - h3: Procházej zvuky na klávesách
+      - steps:
+          small: true
+          items:
+          - turn: '[knob:PRESETS] otevře rychlý náhled [scr:SOUNDS] (po 4 sekundách se zavře).'
+          - tap: '[btn:EDIT] při otevřeném [scr:SOUNDS] (nebo ťukej na [btn:EDIT], dokud se neobjeví [scr:SOUNDS]). Teď každá **bílá klávesa vybere a zahraje** své políčko!'
+          - turn: '[knob:KNOB 1] (CAT) přepíná kategorie: [scr:FAVS], [scr:BASS], [scr:KEYS], [scr:PAD], [scr:LEAD], [scr:PLUCK], [scr:FX]…'
+          - turn: '[knob:KNOB 4] (FAV) doprava přidá zvuk mezi oblíbené (doleva ho odebere). Máš celkem **16** oblíbených!'
+  - h3: Šest živých vizualizérů
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+          small: true
+          items:
+          - tap: Na obrazovce [scr:TRACKS] jednou ťukni na [btn:HOME]. Vizualizér přes celý displej!
+          - turn: '[knob:SELECT] přepíná všech 6 stylů: [scr:OSCILLOSCOPE], [scr:SLOOP], [scr:WIRES], [scr:VU METERS], [scr:SPECTRUM], [scr:LCD].'
+          - tap: Dalším ťuknutím na [btn:HOME] se vrátíš zpět. Klávesy, [btn:PLAY] i efekty mezitím normálně fungují!
+      right:
+      - cols:
+          left:
+          - screen:
+              img: vis-sloop-3
+              width: 32mm
+              caption: SLOOP
+          right:
+          - screen:
+              img: vis-spec-3
+              width: 32mm
+              caption: SPECTRUM

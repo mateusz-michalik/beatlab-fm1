@@ -9,11 +9,11 @@ pages:
   - Enregistrer un beat en le jouant
   - Construire des beats sur la **grille rythmique**, pas à pas
   - Faire de la techno, du dubstep, de la drum & bass et un amen break
-  - Corriger les erreurs et recommencer
+  - Ajouter des ratchets, du hasard et des verrous de son à des pas précis
 
 - title: Les 16 sons de batterie
   lead: >-
-    Sur la piste 4, chaque touche blanche est un son de batterie. Retiens où sont les plus importants : **kick**, **caisse claire** et **charley**.
+    Sur la piste 5, chaque touche blanche est un son de batterie. Retiens où sont les plus importants : **kick**, **caisse claire** et **charley**.
   blocks:
   - panel: {view: keys, lit: drums, key_numbers: true}
   - drumtable: true
@@ -44,16 +44,16 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-26
+          screen: rec-ready-3
           marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] sur la piste **4** (batterie)."
+        - turn: "[knob:ALGORITHM] sur la piste **5** (batterie)."
         - turn: "[knob:SELECT] règle le tempo. Commence à **100**. C'est plus facile lentement."
         - tap: "[btn:REC]. L'écran affiche [scr:REC READY] et le voyant REC clignote."
         - turn: "[knob:KNOB 1] sur [scr:TEMPO]. <small>(Visible seulement sur une boucle toute neuve et vide.)</small>"
-        - turn: "[knob:KNOB 2] sur **1** mesure."
-        - turn: "[knob:KNOB 3] sur [scr:COUNT]."
+        - turn: "[knob:KNOB 2] (LENGTH) sur **1 BAR**. <small>(Tu peux choisir jusqu'à 8 mesures !)</small>"
+        - turn: "[knob:KNOB 3] (START) sur [scr:COUNT]."
         - tap: "[btn:PLAY]. Tu entends 4 clics : **4, 3, 2, 1**… et C'EST PARTI ! Joue ton beat."
         - tap: "[btn:REC] quand tu as fini. Ton beat continue en boucle. [btn:PLAY] l'arrête."
   - cols:
@@ -65,12 +65,14 @@ pages:
           BOUM = kick [w:1]. TCHAK = caisse claire [w:3]. Puis ajoute du charley [w:5] sur chaque « et ».
       right:
       - tip:
-          title: GARDE LE CLIC
+          title: GARDE LE CLIC (ET LA PRISE LIBRE !)
           body: |
             Tu veux entendre le clic **pendant** que tu enregistres ? Tape [btn:GLO] pour ouvrir la page GLOBAL et
             tourne [knob:KNOB 3] (CLICK) sur [scr:REC].
 
-            Le FM-1 cale tes coups sur le temps pour toi, donc pas besoin d'être parfait.
+            [knob:KNOB 4] (QUANT) sur [scr:REC READY] cale tes coups sur le temps ([scr:ON]) ou les
+            laisse bruts ([scr:OFF]). Sur une boucle vide, laisse MODE sur [scr:FREE] pour jouer librement et
+            appuie sur [btn:REC] sur le 1 : le FM-1 trouve le tempo tout seul !
 
 - title: Ajoute des choses par-dessus
   lead: >-
@@ -94,7 +96,7 @@ pages:
       - note: Fais les étapes 5 et 6 pendant l'enregistrement et le roulement est enregistré aussi.
       right:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
       - tip:
           title: COUPS DOUX ET FORTS
@@ -118,7 +120,7 @@ pages:
         Maintiens [btn:EDIT], appuie sur [btn:OCT-]. La dernière chose que tu as faite disparaît.<br>Tu as changé d'avis ?
         Maintiens [btn:EDIT], appuie sur [btn:OCT+] pour **rétablir**.
 
-        *Annuler ne revient en arrière que d'**une** étape, alors annule tout de suite.*
+        *Annuler revient jusqu'à **3** étapes en arrière, donc tu peux corriger plusieurs erreurs d'affilée.*
     - title: EFFACER UN SON DE BATTERIE
       panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
       body: |
@@ -139,8 +141,7 @@ pages:
       - oops:
           title: TOUT RECOMMENCER
           body: >-
-            Tu veux une boucle toute neuve et vide ? C'est sur la page **Repars de zéro** de la partie 5.
-            Elle garde les morceaux que tu as sauvegardés.
+            Tu veux une boucle ou un projet tout neuf et vide ? C'est sur la page **Repars de zéro** de la partie 5.
 
 - title: La grille rythmique
   lead: >-
@@ -150,20 +151,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: drums-grid, width: 62mm, caption: "La grille DRUMS. Chaque ligne est un son de batterie, chaque colonne est un pas."}
+      - screen: {img: drums-3, width: 62mm, caption: "La grille DRUMS. Chaque ligne est un son de batterie, chaque colonne est un pas."}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] sur la piste **4**."
-        - tap: "[btn:SEQ]. La grille rythmique s'ouvre. (Tu vois des pads au lieu d'une grille ? Tape [btn:SEQ] jusqu'à voir la grille.)"
+        - turn: "[knob:ALGORITHM] sur la piste **5**."
+        - tap: "[btn:SEQ]. La grille rythmique s'ouvre. (Tu vois des pads au lieu d'une grille ? Tape [btn:SEQ] jusqu'à voir [scr:DRUMS].)"
         - press: >-
             Une **touche noire** choisit le son de batterie sur lequel tu travailles. [b:1] = kick.
-            Le cadran [scr:SOUND] affiche son nom.
+            Le coin en haut à droite et le cadran [scr:SOUND] affichent son nom.
         - press: >-
             Maintenant chaque **touche blanche** est un pas. Appuie sur [w:1] pour mettre un kick sur le pas 1. Appuie
             encore pour l'enlever. Touches allumées = pas qui jouent.
         - tap: "[btn:PLAY] pour l'écouter. Tu peux continuer à ajouter des pas pendant que ça joue."
   - panel:
-      screen: drums-grid
+      screen: drums-3
       width: 86%
       marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
       lit: {W1: orange, W5: orange, W9: orange, W13: orange}
@@ -295,12 +296,12 @@ pages:
           - turn: "[knob:KNOB 4] (LEVEL) sur [scr:SOFT] ou [scr:GHOST]."
           - say: Fais pareil pour les pas 10 et 16.
       right:
-      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: drums-amen-3}
       - tip:
           title: PASSE À DEUX MESURES
           body: >-
             Maintiens [btn:EDIT] et tourne [knob:KNOB 2] d'un cran vers la droite : le beat double et passe à 32 pas
-            (une copie de lui-même). Sur la grille, tape [btn:OCT+] pour voir les pas 17–32. Sur cette page, choisis
+            (une copie de lui-même). Sur la grille, tape [btn:OCT+] (tape vite !) pour voir les pas 17–32. Sur cette page, choisis
             KICK ([b:1]) et appuie sur [w:12] pour l'enlever. Puis choisis SNARE ([b:2]) : appuie sur [w:13]
             (éteint) et [w:15] (allumé). Maintenant il se répète beaucoup moins.
 
@@ -355,25 +356,67 @@ pages:
         On dirait un tout nouveau beat !
     - title: Fills
       body: >-
-        Maintiens [btn:GLO] + maintiens [w:9] : la batterie joue un **fill** tant que tu maintiens.
-        [btn:GLO] + [w:10] : toute la mesure suivante est un fill.
+        Maintiens [btn:GLO] + maintiens [w:11] : la batterie joue un **fill** tant que tu maintiens.
+        [btn:GLO] + [w:12] : toute la mesure suivante est un fill.
     - title: Double-le
       body: >-
-        Maintiens [btn:EDIT] et tourne [knob:KNOB 2] vers la droite : le beat devient deux fois plus long (copié).
-        Vers la gauche : deux fois plus court.
+        Maintiens [btn:EDIT] et tourne [knob:KNOB 2] vers la droite : le beat devient deux fois plus long (copié, jusqu'à
+        128 pas !). Vers la gauche : deux fois plus court.
     - title: Retouche les sons
       body: >-
         Sur la grille, tape [btn:SEQ] jusqu'à la page [scr:SOUND]. Appuie sur une touche pour choisir un son, puis
-        [knob:KNOB 2] TUNE le rend plus aigu ou plus grave, [knob:KNOB 3] DECAY le rend plus court ou plus long.
+        [knob:KNOB 2] TUNE (plus aigu/grave), [knob:KNOB 3] DEC (plus court/long) et [knob:KNOB 4]
+        LEVEL (plus fort/doux).
   - tip:
       title: UN FILL QUI NE JOUE QUE DE TEMPS EN TEMPS
       body: >-
         Tu veux un roulement de caisse claire qui ne joue que quand tu le demandes ? Maintiens [btn:SEQ], maintiens le pas, et
-        tape [btn:OCT+] jusqu'à voir un petit [scr:F]. Ce pas est maintenant **FILL ONLY**. Il ne joue
-        que quand tu maintiens [btn:GLO] + [w:9]. Technique de pro !
+        tape [btn:OCT+] jusqu'à ce qu'il affiche [scr:FILL]. Ce pas ne joue que quand tu maintiens
+        [btn:GLO] + [w:11]. Bonus : maintiens [btn:EDIT] + n'importe quelle touche noire sur la batterie pour couper des sons
+        de batterie un par un en direct avec les touches blanches !
   - mission:
       title: Groove
       items:
       - Fais un beat à 90 BPM avec plein de swing.
       - Utilise EDIT + KNOB 1 pour décaler un beat, et décide si c'est mieux.
       - Rends le kick plus grave avec TUNE jusqu'à ce qu'il sonne ÉNORME.
+
+- title: "Magie des pas : roulements, hasard & verrous"
+  lead: >-
+    Chaque pas du FM-1 peut cacher son propre secret : un roulement mitraillette, un lancer de dé
+    pour décider s'il joue, ou un changement de son sur mesure !
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: step-hold-3, width: 60mm, caption: "En maintenant SEQ + une touche de pas : change RATCH, LEVEL, NUDGE, condition et verrous de son."}
+      right:
+      - steps:
+          small: true
+          items:
+          - hold: "[btn:SEQ], puis **maintiens une touche de pas allumée** (comme [w:9]). L'écran [scr:STEP] s'ouvre."
+          - turn: "[knob:KNOB 3] (RATCH) sur [scr:X2], [scr:X3] ou [scr:X4]. Roulement ultra-rapide instantané sur ce seul pas !"
+          - tap: >-
+              [btn:OCT+] sans lâcher pour choisir une **condition** : [scr:FILL] (seulement dans les fills),
+              [scr:1 OF 2] (une boucle sur deux), ou [scr:50 %] (à pile ou face !).
+          - turn: "[knob:KNOB 4] (NUDGE) décale légèrement juste ce coup en avance ou en retard, comme un vrai batteur."
+  - cols:
+      left:
+      - tip:
+          title: VERROUS DE PARAMÈTRES (TECHNIQUE DE PRO !)
+          body: >-
+            Tu maintiens toujours [btn:SEQ] + un pas ? Tourne [knob:ALGORITHM] pour choisir un réglage (comme
+            [scr:REV], [scr:DLY] ou [scr:CUT]), puis tourne [knob:PRESETS] pour verrouiller une valeur pour
+            **ce seul pas** ! Mets une énorme réverb sur un seul coup de caisse claire ou fais couiner une seule note acid.
+      right:
+      - oops:
+          title: RÉINITIALISER UN PAS
+          body: >-
+            Tu as changé d'avis ? Maintiens [btn:SEQ] + ce pas et tape [btn:OCT-] pour effacer son ratchet,
+            sa condition et ses verrous et tout remettre à la normale. (Ça marche aussi sur les pas de synthé !)
+  - mission:
+      title: Sorcier des pas
+      items:
+      - Ajoute un roulement ratchet 3× ([scr:X3]) sur un pas de caisse claire ou de charley.
+      - Règle une crash ou une caisse claire en plus sur [scr:1 OF 2] ou [scr:50 %] pour que ta boucle reste fraîche.
+      - Verrouille de la [scr:REV] ou du [scr:DLY] en plus sur un seul coup de caisse claire.

@@ -223,8 +223,11 @@ def b_road(v, c):
 
 
 def b_tracks(v, c):
+    cols = [D.TRACK_COLOURS[i + 1] for i in range(len(v))]
+    if len(v) == 4:
+        cols[3] = D.TRACK_COLOURS[5]
     return '<div class="tracks">' + ''.join(
-        f'<div style="--c:{D.TRACK_COLOURS[i + 1]}"><b>{i + 1}</b><span>{c.i(t["name"])}</span>{c.i(t["kind"])}<br>'
+        f'<div style="--c:{cols[i]}"><b>{i + 1}</b><span>{c.i(t["name"])}</span>{c.i(t["kind"])}<br>'
         f'<small>{c.i(t["hint"])}</small></div>' for i, t in enumerate(v)) + '</div>'
 
 
@@ -255,18 +258,22 @@ def b_prog(v, c):
     return '<div class="prog">' + ''.join(f'<div><b><b class="wk">{k}</b></b><span>{c.i(n)}</span></div>' for k, n in v) + '</div>'
 
 
-SEC_COL = {'A': '#2F7BFF', 'B': '#19B36B', 'C': '#FF6A1A', 'D': '#B84DFF'}
+SEC_COL = {
+    'A': '#2F7BFF', 'B': '#19B36B', 'C': '#FF6A1A', 'D': '#B84DFF',
+    '1': '#2F7BFF', '2': '#19B36B', '3': '#FF6A1A', '4': '#B84DFF',
+    '5': '#0E9AA7', '6': '#E0A800', '7': '#F06EC8', '8': '#FF3D6E',
+}
 
 
 def b_sections(v, c):
     return '<div class="secs">' + ''.join(
-        f'<div style="--c:{SEC_COL[x["letter"]]}"><b>{x["letter"]}</b>{c.i(x["name"])}<small>{c.i(x["hint"])}</small></div>'
+        f'<div style="--c:{SEC_COL[str(x["letter"])]}"><b>{x["letter"]}</b>{c.i(x["name"])}<small>{c.i(x["hint"])}</small></div>'
         for x in v) + '</div>'
 
 
 def b_songline(v, c):
     return '<div class="songline">' + ''.join(
-        f'<span style="--c:{SEC_COL[s]}">{s}<small>{c.i(b)}</small></span>' for s, b in v) + '</div>'
+        f'<span style="--c:{SEC_COL[str(s)]}">{s}<small>{c.i(b)}</small></span>' for s, b in v) + '</div>'
 
 
 def b_plan(v, c):

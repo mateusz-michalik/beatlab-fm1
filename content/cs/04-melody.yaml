@@ -6,11 +6,12 @@ pages:
   learn:
   - Vybereš zvuky pro basu, akordy a melodii
   - Nastavíš kouzelné klávesy, aby všechny tóny ladily
-  - Nahraješ basovou linku
-  - Zahraješ plné akordy jedním prstem
-  - Vytvoříš kolísavou basu
+  - Nahraješ basové linky, akordy i melodie
+  - Upravíš tóny v **piano rollu NOTES**
+  - Vytvoříš kolísavou basu a nasekáš break pomocí **SLICE**
 - title: Zvuky syntezátoru
-  lead: 'Stopy 1, 2 a 3 jsou syntezátory. Zkus je použít takhle: **1 = basa**, **2 = akordy**, **3 = melodie**.'
+  lead: 'Stopy 1, 2, 3 a 4 jsou syntezátory. Zkus je použít takhle: **1 = basa**, **2 = akordy**, **3 = melodie**
+    a **4 = další vrstva** (plocha, druhý sólový zvuk nebo nasekaný break!).'
   blocks:
   - soundtab:
       head:
@@ -51,15 +52,17 @@ pages:
       left:
       - steps:
         - turn: Ovladačem [knob:ALGORITHM] vyber stopu.
-        - turn: 'Otáčej [knob:PRESETS], až uvidíš název zvuku. Zvuky jsou seřazené podle typu: basy, klávesy,
-            varhany, plochy, sólové zvuky, drnknutí a zvonky, krátké zvukové údery a efekty.'
+        - turn: >-
+            [knob:PRESETS] otevře mřížku [scr:SOUNDS] (nebo ťukej na [btn:EDIT] až na [scr:SOUNDS], aby bílé klávesy
+            přímo vybíraly a hrály každé políčko!). Zvuky jsou roztříděné do kategorií: BASS, KEYS, ORGAN, PAD, LEAD,
+            PLUCK, STAB, VOICE, FX.
         - tap: Použij [btn:OCT-] nebo [btn:OCT+], pokud je zvuk moc hluboký nebo vysoký.
       right:
       - tip:
           title: OBLÍBENÉ ZVUKY
-          body: 'Našel jsi zvuk, který se ti líbí? Přidej ho do **oblíbených**, ať je na začátku seznamu. Ťukni
-            na [btn:GLO] a pak na [btn:SAVE]. Otáčej [knob:SELECT], až uvidíš [scr:PRESETS], a otoč [knob:KNOB
-            4] doprava. Hotovo: [scr:FAV ADDED]!'
+          body: >-
+            Našel jsi zvuk, který se ti líbí? Na obrazovce [scr:SOUNDS] otoč [knob:KNOB 4] (FAV) doprava a přidáš
+            ho do [scr:FAVS] (úplně první kategorie — celkem 16 míst!). Otočením doleva ho odebereš.
   - oops:
       title: ZVUKY STAB UŽ HRAJÍ AKORDY
       body: Zvuky označené STAB nebo CHORD, třeba RAVE STAB, už samy zahrají celý akord na jedné klávese. Akordový
@@ -72,9 +75,9 @@ pages:
       ratio: w45
       left:
       - screen:
-          img: sel-layer
+          img: sel-3
           width: 58mm
-          caption: Vrstva KEY se otevře podržením SEL. V SLOOP 2.8 svítí tón C na bílých klávesách 5 a 12.
+          caption: Vrstva KEY se otevře podržením SEL. Tón C svítí na bílých klávesách 5 a 12.
       right:
       - steps:
         - hold: Podrž [btn:SEL], druhé tlačítko vedle FX.
@@ -85,7 +88,7 @@ pages:
         - turn: Pořád drž a ovladačem [knob:KNOB 3] nastav KEYS na [scr:WHITE].
   - panel:
       width: 80%
-      screen: sel-layer
+      screen: sel-3
       marks:
       - 1 SEL hold
       - 2 W5 press
@@ -102,7 +105,7 @@ pages:
       right:
       - oops:
           title: UDĚLEJ TO PRO KAŽDOU STOPU
-          body: Zopakuj krok 4 pro stopy 1, 2 a 3. Vždy nejdřív vyber stopu ovladačem [knob:ALGORITHM].
+          body: Zopakuj krok 4 pro stopy 1, 2, 3 a 4. Vždy nejdřív vyber stopu ovladačem [knob:ALGORITHM].
 - title: Nahraješ basovou linku
   lead: Beat hraje a ty k němu přidáš basu. Jako v opravdové kapele.
   blocks:
@@ -110,7 +113,7 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks:
           - 1 ALGORITHM turn
           - 2 PLAY tap
@@ -135,8 +138,14 @@ pages:
       items:
       - press: Zahraj jednou tón, který chceš použít, třeba [w:5].
       - hold: Podrž [btn:SEQ]. Bílé klávesy jsou zase jednotlivé kroky, stejně jako v mřížce bicích.
-      - press: Stiskni kroky, na kterých má tón zaznít. Pak pusť SEQ.
+      - press: Stiskni kroky, na kterých má tón zaznít (stisknutím svítícího kroku ho smažeš). Pak pusť SEQ.
       - say: Zahraj jiný tón, znovu podrž SEQ a přidej jeho kroky. A znova!
+  - tip:
+      title: PIANO ROLL (NOTES)
+      body: >-
+        Chceš svou basovou linku nebo melodii **vidět**? Ťukni na [btn:SEQ] na jakékoli syntezátorové stopě
+        a otevře se [scr:NOTES] — přehledný piano roll! Klávesami zapisuješ tóny krok po kroku, ovladačem
+        [knob:KNOB 3] (LEN) tón natáhneš a ťuknutím na [btn:EDIT] ho smažeš.
 - title: Recepty na basové linky
   lead: 'Zapni **kouzelné klávesy** (KEY C, SCALE MIN a KEYS WHITE). Pak použij mřížku: zahraj klávesu, podrž
     [btn:SEQ] a stiskni kroky.'
@@ -222,7 +231,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: lfo2-page
+          screen: lfo2-3
           marks:
           - 1 ALGORITHM turn
           - 2 LFO tap @698,371
@@ -261,7 +270,7 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: sel-layer
+          screen: sel-3
           marks:
           - 1 ALGORITHM turn
           - 2 SEL hold
@@ -313,7 +322,7 @@ pages:
         - tap: Stiskni [btn:PLAY]. Pod beatem zazní velké, temné akordy!
       right:
       - screen:
-          img: seq-layer
+          img: seq-3
           width: 58mm
           caption: Při podrženém SEQ na syntezátorové stopě svítí políčka kroků, které mají tóny.
       - tip:
@@ -382,6 +391,51 @@ pages:
       title: TIPY PRO MELODII
       body: Použij pár tónů a nápady opakuj. Když skončíš na základním tónu [w:5] nebo [w:12], melodie působí
         dokončeně. Zkus občas převzít rytmus bicích. Melodie a beat pak do sebe zapadnou.
+- title: Piano roll (NOTES)
+  lead: >-
+    Ťukni na [btn:SEQ] na kterékoli syntezátorové stopě (1–4) a uvidíš svou basovou linku, akordy
+    nebo melodii jako proužky na celoobrazovkovém **piano rollu**.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: notes-3
+          width: 62mm
+          caption: 'Piano roll NOTES: výš = vyšší tón, širší = delší tón.'
+      right:
+      - steps:
+          small: true
+          items:
+          - tap: '[btn:SEQ] na syntezátorové stopě. Otevře se [scr:NOTES].'
+          - press: Stiskni klávesu (nebo celý akord!). Zapíše se na zvýrazněný krok a kurzor skočí na další.
+          - turn: '[knob:KNOB 1] (STEP) se posouvá po patternu. [knob:KNOB 2] (NOTE) mění výšku tónu.'
+          - turn: '[knob:KNOB 3] (LEN) natáhne tón přes víc kroků! [knob:KNOB 4] (FORCE) nastaví sílu: [scr:GHOST], [scr:SOFT], [scr:NORM], [scr:HARD] nebo [scr:ACC].'
+          - tap: '[btn:EDIT] smaže vybraný tón. Ovladač [knob:PRESETS] přibližuje a oddaluje pohled (8, 16, 32 nebo 64 kroků).'
+  - panel:
+      view: top
+      screen: notes-3
+      marks:
+      - 1 SEQ tap
+      - 3 K1 turn
+      - 4 K3 turn
+      - 5 EDIT tap
+      - 5 PRESETS turn
+  - cols:
+      left:
+      - tip:
+          title: 'NABÍDKA TÓNU (SLIDE, COPY, MOVE)'
+          body: >-
+            Podrž [btn:OCT+] v [scr:NOTES] a otevřeš nabídku [scr:SHEET] pro vybraný tón: ovladačem [knob:KNOB 1]
+            vyber [scr:SLIDE] (tón plynule sklouzne do dalšího!), [scr:NUDGE], [scr:FILL], [scr:MOVE],
+            [scr:COPY] nebo [scr:DELETE]. Ťuknutím na [btn:OCT+] akci provedeš, [btn:OCT-] ji zavře.
+      right:
+      - mission:
+          title: Piano roll
+          items:
+          - Otevři [scr:NOTES] u své melodie a natáhni jeden tón na délku 3 kroků.
+          - Jednomu tónu nastav FORCE na [scr:ACC] (důraz) a jinému na [scr:GHOST].
+          - Oddal si zobrazení na 32 kroků pomocí [knob:PRESETS].
 - title: Zvuková dílna
   lead: Každý zvuk můžeš proměnit v nový. Na syntezátorové stopě zkus tyhle stránky. Otáčej ovladači, zatímco
     zní tón, a **poslouchej**.
@@ -403,12 +457,54 @@ pages:
       body: Zkoušel jsi moc ovladačů a zvuk je příšerný? Otoč [knob:PRESETS] o jedno cvaknutí a zase zpátky.
         Původní zvuk se načte znovu.
   - tip:
-      title: EFEKT SLICER
-      body: Ťukej na [btn:FX], až otevřeš **SLICER**. Nastav [knob:KNOB 1] na [scr:GATE]. Dlouhá plocha se
-        rozseká do rytmu jako v trancu! Ovladačem [knob:KNOB 2] vybereš jeden ze 16 vzorů.
+      title: EFEKT SLICER A ENGINE SLICE
+      body: >-
+        Ťukej na [btn:FX], až otevřeš [scr:SLICER], a nastav [knob:KNOB 1] na [scr:GATE] — plocha se rozseká
+        do rytmu ([knob:KNOB 2] vybírá 16 vzorů). Zkus taky [scr:BREAK 16] nebo [scr:CHOP 8] v kategorii
+        zvuků [scr:FX]: engine **SLICE** rozkrájí bicí break na jednotlivé klávesy!
   - mission:
       title: Tvůrce zvuků
       items:
       - Předělej piano na zvuk, který piano vůbec nepřipomíná.
       - Vytvoř zvuk s velmi pomalým náběhem.
       - Rozsekej plochu do rytmu pomocí SLICER.
+- title: Nasekej break (SLICE)
+  lead: >-
+    Růžová stopa **4** je tvůj syntezátor navíc — ideální pro engine **SLICE** v SLOOP 3, který rozkrájí
+    opravdový bicí break přes klávesy jako klasický sampler!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: slice-3
+          width: 60mm
+          caption: 'Engine SLICE na růžové stopě 4: BREAK 16 rozdělí bicí break na 16 kousků.'
+      right:
+      - steps:
+          small: true
+          items:
+          - turn: '[knob:ALGORITHM] nastav na růžovou stopu **4**.'
+          - turn: '[knob:PRESETS] (nebo [btn:EDIT] → [scr:SOUNDS]), přejdi do kategorie [scr:FX] a vyber [scr:BREAK 16].'
+          - turn: Na obrazovce [scr:TRACKS] nastav tempo na **120**.
+          - press: 'Zahraj klávesy zleva doprava: každá klávesa (bílá I černá!) přehraje jiný kousek breaku.'
+          - tap: '[btn:EDIT] upraví [scr:DIV] (4, 8, 16, 32, AUTO) a [scr:PTCH] (výšku a rychlost). Dalším ťuknutím na [btn:EDIT] najdeš [scr:REV] (pozpátku!) a [scr:MODE] ([scr:ONE] / [scr:GATE] / [scr:LOOP]).'
+  - cols:
+      left:
+      - tip:
+          title: ZREMIXUJ BREAK
+          body: >-
+            Pomocí mřížky (podržené [btn:SEQ] + kroky, nebo [scr:NOTES]) spouštěj kousky v libovolném pořadí —
+            zopakuj virbl, skoč zpátky na kopák nebo zapni [scr:REV] na ON a máš parádní jungle a hip-hopové seky!
+      right:
+      - tip:
+          title: NASEKEJ VLASTNÍ ZVUKY
+          body: >-
+            S dospělým otevři webový editor SLOOP 3 (**Samples → as a BREAK**), přetáhni do něj libovolný zvuk
+            nebo nahrávku z mikrofonu, rozkrájej ji na kousky a pošli rovnou do svého FM-1!
+  - mission:
+      title: Sekáč breaků
+      items:
+      - Zahraj kousky z [scr:BREAK 16] živě přes basovou linku.
+      - Vyzkoušej [scr:CHOP 8] a [scr:REVERSE] v kategorii [scr:FX].
+      - Zrychli a zvedni break (+4) ovladačem [knob:KNOB 4] na stránce [scr:CUT] pro klasický jungle zvuk!

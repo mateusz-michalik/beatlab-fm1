@@ -5,105 +5,110 @@ pages:
   title: Sange
   sub: Et loop er fedt. En SANG tager folk med på en rejse.
   learn:
-  - "Forstå sektioner: intro, opbygning, drop, outro"
-  - Gemme loops i plads A, B, C og D
-  - Ændre og rette et gemt loop
+  - "Forstå dele: intro, opbygning, drop, break"
+  - Gemme loops i **mønstre 1 til 8**
+  - Ændre og rette et gemt mønster
   - Spille din sang live eller optage rækkefølgen
   - Starte forfra
 
 - title: Sådan virker sange
   lead: >-
-    En sang er nogle loops, der spilles i rækkefølge. FM-1'eren har 4 pladser til loops. De kaldes
-    **sektioner**: **A**, **B**, **C** og **D**.
+    En sang er nogle loops, der spilles i rækkefølge. FM-1'eren har **8 mønsterpladser** (1 til 8) til dine
+    loops. Lad os starte med at bruge fire af dem: **1**, **2**, **3** og **4**.
   blocks:
   - sections:
-    - {letter: A, name: INTRO, hint: kun trommer & akkorder}
-    - {letter: B, name: OPBYGNING, hint: "bas på, filter op"}
-    - {letter: C, name: DROP, hint: det hele!}
-    - {letter: D, name: BREAK, hint: "ingen trommer, rolig"}
+    - {letter: "1", name: INTRO, hint: kun trommer & akkorder}
+    - {letter: "2", name: OPBYGNING, hint: "bas på, filter op"}
+    - {letter: "3", name: DROP, hint: det hele!}
+    - {letter: "4", name: BREAK, hint: "ingen trommer, rolig"}
   - h3: "Så kunne en sang gå sådan her:"
-  - songline: [[A, 4 takter], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - songline: [["1", 4 takter], ["2", "4"], ["3", "8"], ["4", "4"], ["2", "4"], ["3", "8"]]
   - h3: "Tricket: byg DROPPET først"
   - p: >-
-      Lav dit største og bedste loop først: beat, bas, akkorder, melodi. Lav så de andre sektioner
-      ved at **tage ting væk**. Meget nemmere end at starte fra ingenting hver gang.
+      Lav dit største og bedste loop først: beat, bas, akkorder, melodi. Lav så de andre mønstre
+      ved at **tage ting væk**. Meget nemmere end at starte fra ingenting hver gang — og du har stadig
+      mønster **5 til 8** i reserve, når du vil have mere!
   - cols:
       left:
       - tip:
-          title: DIT ARBEJDSLOOP
+          title: SÅDAN VIRKER GEMTE MØNSTRE
           body: >-
-            Det, du spiller og ændrer på lige nu, er dit **arbejdsloop**. Sektion A–D er
-            som gemmepladser i et spil. Du kopierer dit loop over i en plads, og du kan hente en plads
-            tilbage i dit loop.
+            Du kan skrue frit på det, der spiller — FM-1'eren husker det automatisk. Dine gemte
+            mønstre **1–8** ændrer sig kun, når du aktivt gemmer i dem, så når du henter et mønster
+            igen, får du altid din rene, gemte version tilbage (med dens lyde!).
       right:
       - oops:
-          title: ÉN SANG AD GANGEN
+          title: ÉT PROJEKT AD GANGEN
           body: >-
-            FM-1'eren kan rumme én sang (fire sektioner). Vil du beholde en færdig sang og starte på en
-            ny? Bed en voksen om at gemme en backup på computeren (se bagerst i bogen).
+            FM-1'eren rummer ét projekt (5 spor × 8 mønstre på op til 128 trin + din sang). Vil du
+            beholde en færdig sang og starte på en ny? Bed en voksen om at gemme en backup på
+            computeren (se bagerst i bogen).
 
 - title: Gem dine loops
-  lead: Hold [btn:SAVE] nede, og de to øverste rækker tangenter bliver dine sektionsknapper.
+  lead: Hold [btn:SAVE] nede, og de to første rækker hvide tangenter (**1 til 8**) bliver dine mønsterpladser.
   blocks:
   - cols:
       ratio: w45
       left:
-      - screen: {img: save-layer, width: 60mm, caption: "Når du holder SAVE: række 1 spiller A–D, række 2 gemmer A–D."}
+      - screen: {img: save-3, width: 60mm, caption: "Når du holder SAVE: tangent 1–8 er dine 8 mønstre. Klik for at spille, hold 1,5 s for at gemme."}
       right:
       - table:
           style: mini big
           rows:
-          - ["[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]", "**Gem** dit loop i A, B, C, D"]
-          - ["[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]", "**Spil** sektion A, B, C, D"]
-          - ["[btn:SAVE] + [w:13]", "Skift **loop**- ↔ **sang**-tilstand"]
+          - ["[btn:SAVE] + **hold** [w:1]–[w:8]", "**Gem** dit loop i mønster 1–8 (1,5 s)"]
+          - ["[btn:SAVE] + **klik** [w:1]–[w:8]", "**Spil / hent** mønster 1–8"]
+          - ["[btn:SAVE] + [w:13]", "Skift **LOOP**- ↔ **SONG**-tilstand"]
           - ["[btn:SAVE] + [w:14]", "**Optag** sangens rækkefølge"]
-          - ["[btn:SAVE] + [w:16]", "**SONG**-skærmen"]
-  - h3: Lav sektioner ud fra dit drop
+          - ["[btn:SAVE] + [w:15]", "Skift **ALLE** spor ↔ kun **DETTE SPOR**"]
+          - ["[btn:SAVE] + [w:16]", "Åbn **SONG**-skærmen"]
+  - h3: Lav mønstre ud fra dit drop
   - steps:
-    - hold: "[btn:SAVE] + [w:7]: hele dit loop bliver gemt som **C** (droppet). Der står [scr:SAVED C] på skærmen."
     - hold: >-
-        Lav **introen**: stop, vælg spor 4, slet kicken ([btn:EDIT] + [w:1]), og ryd
-        bassen (spor 1, hold [btn:REC] nede). Så [btn:SAVE] + [w:5] for at gemme den som **A**.
+        [btn:SAVE], og **hold** [w:3] nede i 1,5 sekunder, indtil feltet fyldes op: hele dit loop bliver
+        gemt som mønster **3** (droppet). Et stort grønt [scr:SAVED] dukker op!
     - hold: >-
-        [btn:SAVE] + [w:3] (mens der er stoppet) henter droppet tilbage. Lav det om til en **opbygning**.
-        Gem med [btn:SAVE] + [w:6] som **B**.
-    - hold: "Hent C igen, ryd trommerne (spor 4, hold [btn:REC] nede). Gem med [btn:SAVE] + [w:8] som **D**."
+        Lav **introen**: stop, vælg spor **5**, slet kicken ([btn:EDIT] + [w:1]), og ryd
+        bassen (spor **1**, hold [btn:REC] nede). Hold så [btn:SAVE] + **hold** [w:1] for at gemme som **1**.
+    - hold: >-
+        Hold [btn:SAVE] + **klik** [w:3] (mens der er stoppet) for at hente droppet tilbage. Lav det om til en
+        **opbygning**, og hold så [btn:SAVE] + **hold** [w:2] for at gemme som **2**.
+    - hold: "Hent **3** igen, ryd trommerne (spor **5**, hold [btn:REC] nede). Gem med [btn:SAVE] + **hold** [w:4] som **4**."
   - oops:
-      title: GEM OVEN I EN SEKTION
+      title: GEM OVEN I ET MØNSTER
       body: >-
-        Hvis der allerede er noget i en plads, spørger FM-1'eren, om du er sikker: tryk på den samme tangent
-        **igen inden for 3 sekunder** for at gemme oven i.
+        Hvis der allerede er gemt noget i et mønster, står der [scr:AGAIN: SAVE INTO n] på skærmen.
+        Tryk på den samme tangent **igen inden for 3 sekunder** for at gemme oven i.
 
-- title: Ændr et gemt loop
-  lead: Har du allerede gemt sektion B, men vil rette den? Hent den, ændr den, gem den igen.
+- title: Ændr et gemt mønster
+  lead: Har du allerede gemt mønster 2, men vil rette det? Hent det, ændr det, gem det igen.
   blocks:
   - cols:
       ratio: w55
       left:
       - panel:
-          screen: save-layer
-          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 press", "4 SAVE hold @640,522", "4 W6 press"]
-          lit: {W2: green, W6: green}
+          screen: save-3
+          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 tap @170,782", "4 SAVE hold @640,522", "4 W2 hold @215,782"]
+          lit: {W2: green}
       right:
       - steps:
         - tap: "[btn:PLAY] for at **stoppe**."
-        - hold: "[btn:SAVE] + [w:2]. Nu er sektion B dit arbejdsloop."
+        - hold: "[btn:SAVE], og **klik** på [w:2]. Nu er mønster **2** hentet."
         - press: "Ændr hvad som helst: trommer, bas, lyde, effekter, tempo."
-        - hold: "[btn:SAVE] + [w:6], og tryk så på [w:6] igen inden for 3 sekunder. B er opdateret!"
-  - h3: Skift loops live
+        - hold: "[btn:SAVE], og **hold** [w:2] nede i 1,5 sekunder, indtil der står [scr:SAVED]. Mønster 2 er opdateret!"
+  - h3: Skift mønstre live
   - p: >-
-      Mens musikken spiller, hopper [btn:SAVE] + [w:1]–[w:4] til en anden sektion. Den venter til
-      taktens slutning, så det altid er i takt. Det er sådan, du **optræder** med en sang.
+      Mens musikken spiller, kan du holde [btn:SAVE] + **klikke** på [w:1]–[w:8] for at hoppe til et andet mønster.
+      Den venter til taktens slutning, så det altid er i takt. Det er sådan, du **optræder** med en sang.
   - tip:
       title: HURTIG KÆDE
       body: >-
-        Hold [btn:SAVE] nede, og tryk på flere sektionstangenter, for eksempel [w:1] [w:1] [w:2] [w:3]. Slip.
-        FM-1'eren spiller dem i den rækkefølge, igen og igen: A A B C A A B C…
+        Hold [btn:SAVE] nede, og klik på flere mønstertangenter, for eksempel [w:1] [w:1] [w:2] [w:3]. Slip.
+        FM-1'eren spiller hvert mønster helt færdigt i den rækkefølge, igen og igen: 1 1 2 3 1 1 2 3…
   - oops:
-      title: KAN DU IKKE ÆNDRE DET?
+      title: ÉT SPOR ELLER ALLE SPOR?
       body: >-
-        Hvis der står [scr:STOP THE SONG FIRST] på skærmen, så tryk på [btn:PLAY] for at stoppe. Nogle
-        ændringer virker kun, når musikken er stoppet.
+        Normalt skifter [btn:SAVE] + [w:1]–[w:8] **ALLE** 5 spor samtidig. Tryk på [btn:SAVE] +
+        [w:15] for at skifte til **TRACK**-tilstand, hvis du kun vil skifte ét spors mønster ad gangen!
 
 - title: Sæt din sang i rækkefølge
   lead: Der er to måder at bestemme rækkefølgen i din sang på. Brug den, du bedst kan lide.
@@ -118,8 +123,8 @@ pages:
               small: true
               items:
               - tap: "[btn:PLAY] for at starte din musik."
-              - hold: "[btn:SAVE] + [w:14]. Fra næste takt skriver FM-1'eren alt ned, hvad du spiller."
-              - hold: "Skift sektion med [btn:SAVE] + [w:1]–[w:4], når du har lyst."
+              - hold: "[btn:SAVE] + [w:14]. Fra næste takt skriver FM-1'eren hvert mønster ned, du spiller."
+              - hold: "Skift mønster med [btn:SAVE] + klik [w:1]–[w:8], når du har lyst."
               - tap: "[btn:PLAY] for at stoppe. Din sang er gemt."
       right:
       - bigcard:
@@ -129,51 +134,58 @@ pages:
           - steps:
               small: true
               items:
-              - tap: "[btn:PLAY] for at stoppe. Gå til [scr:TRACKS] ([btn:HOME]), og klik så på [btn:SAVE]. SONG-skærmen åbner."
-              - turn: "[knob:KNOB 4] bestemmer, hvor mange dele din sang har (op til 16)."
+              - tap: "[btn:PLAY] for at stoppe. Gå til [scr:TRACKS] ([btn:HOME]), og klik så på [btn:SAVE]. [scr:SONG]-skærmen åbner."
+              - turn: "[knob:KNOB 4] (LINES) bestemmer, hvor mange dele din sang har (op til 96!)."
               - turn: >-
-                  [knob:KNOB 1] vælger en del. [knob:KNOB 2] vælger dens sektion (A–D).
-                  [knob:KNOB 3] vælger, hvor mange takter.
-              - tap: "[btn:SAVE] for at gemme sangen."
+                  [knob:KNOB 1] vælger en LINE. [knob:KNOB 2] vælger dens mønster (P1–P8).
+                  [knob:KNOB 3] vælger, hvor mange BARS (takter).
+              - tap: "[btn:SAVE] igen for [scr:PROJECT 3/3], og drej så [knob:KNOB 1] (SAVE) til højre."
   - h3: Spil din sang
-  - panel:
-      width: 78%
-      tags: true
-      marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
-      lit: {W13: yellow}
-  - p: >-
-      Hold [btn:SAVE] nede, tryk på [w:13]: skærmen skifter til **sang**-tilstand. Tryk på [btn:PLAY]: hele
-      din sang spiller fra start til slut! Gør [btn:SAVE] + [w:13] igen for at gå tilbage til **loop**-tilstand.
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: song-3, width: 56mm, caption: "SONG 2/3-skærmen: hver linje vælger et mønster (P1–P8) og hvor mange takter det spiller."}
+      right:
+      - panel:
+          width: 100%
+          tags: true
+          marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
+          lit: {W13: yellow}
+      - p: >-
+          Hold [btn:SAVE] nede, tryk på [w:13]: skifter til **SONG**-tilstand. Tryk på [btn:PLAY]: hele
+          din sang spiller fra start til slut! Gør [btn:SAVE] + [w:13] igen for at gå tilbage til **LOOP**-tilstand.
 
 - title: Start forfra
-  lead: Vil du have et helt nyt, tomt loop? Sådan gør du. Dine gemte sektioner A–D er **i sikkerhed**.
+  lead: >-
+    Vil du starte på en frisk? Du kan åbne et **tomt mønster** inde i din sang, eller starte et
+    **helt nyt projekt**.
   blocks:
   - cols:
       ratio: w55
       left:
-      - panel: {marks: ["1 PLAY tap", "2 GLO tap", "3 SAVE tap", "4 SELECT turn", "5 K4 turn"]}
+      - panel: {marks: ["1 PLAY tap", "2 HOME hold", "3 W3 press"], lit: {W3: yellow}}
       right:
       - steps:
         - tap: "[btn:PLAY] for at stoppe musikken."
-        - tap: "[btn:GLO] (alle sider kan bruges; vi skal bare væk fra TRACKS-skærmen)."
-        - tap: "[btn:SAVE]. SAVE-siderne åbner."
-        - turn: "[knob:SELECT], indtil der står [scr:TOOLS] øverst på skærmen."
-        - turn: >-
-            [knob:KNOB 4] (NEW) ét hak. Der står [scr:AGAIN: NEW] på skærmen. Drej **ét hak
-            mere** med det samme.
-      - p: Færdig! Fire tomme spor med startlydene, i 90 BPM.
+        - hold: "[btn:HOME]. Tangent [w:1] (OPEN), [w:3] (NEW) og [w:5] (SAVE) lyser op."
+        - press: >-
+            Mens du holder [btn:HOME] nede, tryk på [w:3]. Der står [scr:AGAIN FOR A NEW ONE] på skærmen.
+            Tryk på [w:3] **én gang til** inden for 3 sekunder.
+      - p: >-
+          Færdig! Fem tomme spor med startlydene, i **92 BPM**. (Du kan også klikke to gange på
+          [btn:SAVE] på [scr:TRACKS] for at åbne [scr:PROJECT 3/3] og dreje [knob:KNOB 2] NEW to gange.)
   - cards:
+    - title: Bare et tomt mønster?
+      body: "Hold [btn:SAVE] nede, og klik på en tom tangent (fx [w:5]). Dine andre mønstre er i sikkerhed!"
     - title: Kun ét spor?
       body: Hold [btn:REC] nede i 2 sekunder. Kun det spor, du har valgt, bliver ryddet.
-    - title: Kun én tromme?
-      body: "Stoppet: hold [btn:EDIT] nede, og tryk på trommens tangent. Væk fra hele beatet."
     - title: Ups, den forkerte!
-      body: "[btn:EDIT] + [btn:OCT-] fortryder det. Gør det med det samme."
+      body: "[btn:EDIT] + [btn:OCT-] fortryder op til 3 skridt. Gør det med det samme."
   - oops:
-      title: PAS PÅ
+      title: PAS PÅ MED NEW!
       body: >-
-        Før du starter forfra, så gem alt, hvad du elsker, i en sektion. NEW beholder kun det, der ligger i
-        A, B, C og D.
+        Når du starter et **NEW**-projekt, slettes **alle 8 mønstre** og din sang! Hvis du elsker dit nummer,
+        så bed en voksen om at lave en backup på computeren først (se siden Til de voksne).
 
 - kicker: SIDSTE MISSION
   title: Lav et helt nummer
@@ -183,19 +195,19 @@ pages:
   - plan:
     - "Nummerets navn:"
     - ["Stil:", "Tempo:"]
-    - "Trommesæt:"
-    - "Baslyd (1):"
-    - "Akkordlyd (2):"
-    - "Melodilyd (3):"
-  - h3: Sangens rækkefølge (skriv en sektion og antal takter i hver boks)
+    - "Bas (1):"
+    - "Akkorder (2):"
+    - "Melodi (3):"
+    - ["Ekstra synth (4):", "Trommesæt (5):"]
+  - h3: Sangens rækkefølge (skriv et mønster 1–8 og antal takter i hver boks)
   - slots: {count: 8, label: takter}
   - mission:
       title: Den store
       items:
-      - Byg DROP-loopet, og gem det som C.
-      - Lav A, B og D ved at tage ting væk.
-      - Sæt sangen i rækkefølge, og gem den.
-      - Spil den i sang-tilstand fra start til slut.
+      - Byg DROP-loopet, og gem det som mønster 3.
+      - Lav mønster 1, 2 og 4 ved at tage ting væk.
+      - Sæt sangen i rækkefølge, og gem projektet.
+      - Spil den i SONG-tilstand fra start til slut.
       - Spil den for din familie. Buk og tak.
   - cert:
       title: ★ CERTIFICERET PRODUCER ★

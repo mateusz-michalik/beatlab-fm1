@@ -3,9 +3,9 @@ pages:
 - layout: cover
   title: BEAT LAB
   tagline: Vytvářej beaty, dropy i celé skladby na svém **FM-1**
-  screen: tracks-26
+  screen: tracks-3
   owner: 'Tahle beatová dílna patří:'
-  footer: Pro M-VAVE FM-1 s firmwarem SLOOP 2.8.5
+  footer: Pro M-VAVE FM-1 s firmwarem SLOOP 3.4.5
 - title: Jak se v návodu vyznat
   lead: Tahle příručka je jako návod k LEGO stavebnici, jen pro hudbu. Na obrázcích FM-1 jsou **očíslované
     tečky**. Postupuj podle čísel a uslyšíš, co vznikne.

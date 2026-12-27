@@ -9,11 +9,11 @@ pages:
   - Record a beat by playing it
   - Build beats on the **beat grid**, step by step
   - Make techno, dubstep, drum & bass and an amen break
-  - Fix mistakes and start again
+  - Add ratchets, chance and sound locks to single steps
 
 - title: The 16 drum sounds
   lead: >-
-    On track 4, every white key is a drum. Learn where the big ones are: **kick**, **snare** and **hat**.
+    On track 5, every white key is a drum. Learn where the big ones are: **kick**, **snare** and **hat**.
   blocks:
   - panel: {view: keys, lit: drums, key_numbers: true}
   - drumtable: true
@@ -44,16 +44,16 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-26
+          screen: rec-ready-3
           marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] to track **4** (drums)."
+        - turn: "[knob:ALGORITHM] to track **5** (drums)."
         - turn: "[knob:SELECT] sets the tempo. Try **100** to start. It's easier slow."
         - tap: "[btn:REC]. The screen says [scr:REC READY] and the REC light blinks."
         - turn: "[knob:KNOB 1] to [scr:TEMPO]. <small>(Only shows on a brand-new empty loop.)</small>"
-        - turn: "[knob:KNOB 2] to **1** bar."
-        - turn: "[knob:KNOB 3] to [scr:COUNT]."
+        - turn: "[knob:KNOB 2] (LENGTH) to **1 BAR**. <small>(You can pick up to 8 bars!)</small>"
+        - turn: "[knob:KNOB 3] (START) to [scr:COUNT]."
         - tap: "[btn:PLAY]. You hear 4 clicks: **4, 3, 2, 1**… then GO! Play your beat."
         - tap: "[btn:REC] when you're done. Your beat keeps looping. [btn:PLAY] stops it."
   - cols:
@@ -65,12 +65,14 @@ pages:
           BOOTS = kick [w:1]. CATS = snare [w:3]. Then add hats [w:5] on every "and".
       right:
       - tip:
-          title: KEEP THE CLICK ON
+          title: KEEP THE CLICK ON (AND FREE TAKE!)
           body: |
             Want to hear the click **while** you record? Tap [btn:GLO] to open the GLOBAL page and
             turn [knob:KNOB 3] (CLICK) to [scr:REC].
 
-            The FM-1 moves your hits onto the beat for you, so they don't have to be perfect.
+            [knob:KNOB 4] (QUANT) on [scr:REC READY] snaps your hits onto the beat ([scr:ON]) or
+            keeps them raw ([scr:OFF]). On an empty loop, leave MODE on [scr:FREE] to just play and
+            hit [btn:REC] on the 1 — the FM-1 figures out the tempo for you!
 
 - title: Add more on top
   lead: >-
@@ -94,7 +96,7 @@ pages:
       - note: Do steps 5 and 6 while recording and the roll gets recorded too.
       right:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
       - tip:
           title: SOFT AND HARD HITS
@@ -118,7 +120,7 @@ pages:
         Hold [btn:EDIT], press [btn:OCT-]. The last thing you did is gone.<br>Changed your mind?
         Hold [btn:EDIT], press [btn:OCT+] to **redo**.
 
-        *Undo only goes back **one** step, so undo straight away.*
+        *Undo goes back **3** steps, so you can fix a few mistakes in a row.*
     - title: ERASE ONE DRUM SOUND
       panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
       body: |
@@ -139,8 +141,7 @@ pages:
       - oops:
           title: START EVERYTHING AGAIN
           body: >-
-            Want a totally fresh, empty loop? That's on the **Start fresh** page in Part 5.
-            It keeps any songs you saved.
+            Want a totally fresh, empty loop or project? That's on the **Start fresh** page in Part 5.
 
 - title: The beat grid
   lead: >-
@@ -150,20 +151,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: drums-grid, width: 62mm, caption: "The DRUMS grid. Each row is a drum sound, each column is a step."}
+      - screen: {img: drums-3, width: 62mm, caption: "The DRUMS grid. Each row is a drum sound, each column is a step."}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] to track **4**."
-        - tap: "[btn:SEQ]. The beat grid opens. (See pads instead of a grid? Tap [btn:SEQ] until you see the grid.)"
+        - turn: "[knob:ALGORITHM] to track **5**."
+        - tap: "[btn:SEQ]. The beat grid opens. (See pads instead of a grid? Tap [btn:SEQ] until you see [scr:DRUMS].)"
         - press: >-
             A **black key** picks which drum you're working on. [b:1] = kick.
-            The [scr:SOUND] dial shows its name.
+            The top right and [scr:SOUND] dial show its name.
         - press: >-
             Now each **white key** is a step. Press [w:1] to put a kick on step 1. Press it again
             to remove it. Lit keys = steps that play.
         - tap: "[btn:PLAY] to hear it. You can keep adding steps while it plays."
   - panel:
-      screen: drums-grid
+      screen: drums-3
       width: 86%
       marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
       lit: {W1: orange, W5: orange, W9: orange, W13: orange}
@@ -295,14 +296,14 @@ pages:
           - turn: "[knob:KNOB 4] (LEVEL) to [scr:SOFT] or [scr:GHOST]."
           - say: Do the same for steps 10 and 16.
       right:
-      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: drums-amen-3}
       - tip:
           title: MAKE IT TWO BARS
           body: >-
             Hold [btn:EDIT] and turn [knob:KNOB 2] right one click: the beat doubles to 32 steps
-            (a copy of itself). On the grid, tap [btn:OCT+] to see steps 17–32. On that page pick
-            KICK ([b:1]) and press [w:12] to take it off. Then pick SNARE ([b:2]): press [w:13]
-            (off) and [w:15] (on). Now it doesn't repeat so much.
+            (a copy of itself). On the grid, tap [btn:OCT+] (quick tap!) to see steps 17–32. On
+            that page pick KICK ([b:1]) and press [w:12] to take it off. Then pick SNARE ([b:2]):
+            press [w:13] (off) and [w:15] (on). Now it doesn't repeat so much.
 
 - class: rec
   kicker: MORE RECIPES
@@ -355,25 +356,67 @@ pages:
         It sounds like a totally new beat!
     - title: Fills
       body: >-
-        Hold [btn:GLO] + hold [w:9]: the drums play a **fill** while you hold.
-        [btn:GLO] + [w:10]: the whole next bar is a fill.
+        Hold [btn:GLO] + hold [w:11]: the drums play a **fill** while you hold.
+        [btn:GLO] + [w:12]: the whole next bar is a fill.
     - title: Double it
       body: >-
-        Hold [btn:EDIT] and turn [knob:KNOB 2] right: the beat gets twice as long (copied).
-        Left: half as long.
+        Hold [btn:EDIT] and turn [knob:KNOB 2] right: the beat gets twice as long (copied, up to
+        128 steps!). Left: half as long.
     - title: Sound tweaks
       body: >-
         On the grid, tap [btn:SEQ] until the [scr:SOUND] page. Press a key to pick a drum, then
-        [knob:KNOB 2] TUNE makes it higher or lower, [knob:KNOB 3] DECAY makes it shorter or longer.
+        [knob:KNOB 2] TUNE (higher/lower), [knob:KNOB 3] DEC (shorter/longer), and [knob:KNOB 4]
+        LEVEL (louder/quieter).
   - tip:
       title: A FILL THAT ONLY PLAYS SOMETIMES
       body: >-
         Want a snare roll that only plays when you ask for it? Hold [btn:SEQ], hold the step, and
-        tap [btn:OCT+] until it shows a little [scr:F]. That step is now **FILL ONLY**. It plays
-        only when you hold [btn:GLO] + [w:9]. Pro move!
+        tap [btn:OCT+] until it says [scr:FILL]. That step plays only when you hold
+        [btn:GLO] + [w:11]. Bonus: hold [btn:EDIT] + any black key on drums to mute individual
+        drums live with the white keys!
   - mission:
       title: Groove
       items:
       - Make a beat at 90 BPM with lots of swing.
       - Use EDIT + KNOB 1 to shift a beat, and decide if it sounds better.
       - Tune the kick down until it sounds HUGE.
+
+- title: "Step magic: rolls, chance & locks"
+  lead: >-
+    Every single step on the FM-1 can hold its own secret trick: a machine-gun roll, a dice roll
+    for whether it plays, or a custom sound change!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: step-hold-3, width: 60mm, caption: "Holding SEQ + a step key: change RATCH, LEVEL, NUDGE, condition and sound locks."}
+      right:
+      - steps:
+          small: true
+          items:
+          - hold: "[btn:SEQ], then **hold a lit step key** (like [w:9]). The [scr:STEP] screen opens."
+          - turn: "[knob:KNOB 3] (RATCH) to [scr:X2], [scr:X3] or [scr:X4]. Instant rapid-fire drum roll on that one step!"
+          - tap: >-
+              [btn:OCT+] while still holding to pick a **condition**: [scr:FILL] (only in fills),
+              [scr:1 OF 2] (every other loop), or [scr:50 %] (coin flip!).
+          - turn: "[knob:KNOB 4] (NUDGE) pushes just that hit slightly early or late for real-drummer feel."
+  - cols:
+      left:
+      - tip:
+          title: PARAMETER LOCKS (PRO MOVE!)
+          body: >-
+            Still holding [btn:SEQ] + a step? Turn [knob:ALGORITHM] to pick a setting (like
+            [scr:REV], [scr:DLY] or [scr:CUT]), then turn [knob:PRESETS] to lock a value for
+            **just that one step**! Put huge reverb on a single snare hit or squelch one acid note.
+      right:
+      - oops:
+          title: RESET A STEP
+          body: >-
+            Changed your mind? Hold [btn:SEQ] + that step and tap [btn:OCT-] to wipe its ratchet,
+            condition and locks back to normal. (Works on synth steps too!)
+  - mission:
+      title: Step wizard
+      items:
+      - Add a 3× ratchet roll ([scr:X3]) to a snare or hi-hat step.
+      - Set a crash or extra snare to [scr:1 OF 2] or [scr:50 %] so your loop stays fresh.
+      - Lock extra [scr:REV] or [scr:DLY] onto just one snare hit.

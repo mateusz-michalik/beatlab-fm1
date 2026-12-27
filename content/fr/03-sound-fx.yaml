@@ -18,7 +18,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: punch-26, width: 60mm, caption: "En maintenant FX : les touches blanches sont les grandes cases, les touches noires sont au-dessus."}
+      - screen: {img: punch-3, width: 60mm, caption: "En maintenant FX : les touches blanches sont les grandes cases, les touches noires sont au-dessus."}
       right:
       - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
       - steps:
@@ -42,7 +42,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: punch-26
+          screen: punch-3
           marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
       right:
       - steps:
@@ -74,10 +74,10 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
+      - panel: {view: top, screen: fx-3, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] : choisis une piste de synthé (1, 2 ou 3)."
+        - turn: "[knob:ALGORITHM] : choisis une piste de synthé (1, 2, 3 ou 4)."
         - tap: "[btn:FX]. La page FX s'ouvre."
         - turn: "[knob:KNOB 3] **DLY** : plus d'écho."
         - turn: "[knob:KNOB 4] **REV** : plus de réverb."
@@ -91,8 +91,9 @@ pages:
   - oops:
       title: LA BATTERIE, C'EST DIFFÉRENT
       body: >-
-        La réverb de la batterie se trouve sur la grille rythmique : tape [btn:SEQ] sur la piste 4 jusqu'à arriver à la page du
-        **kit**. [knob:KNOB 3] règle la réverb de la batterie.
+        La réverb de la batterie se trouve sur la grille rythmique : tape [btn:SEQ] sur la piste 5 jusqu'à arriver à la page
+        **KIT**. [knob:KNOB 3] règle la réverb de la batterie (ou maintiens [btn:GLO] avec la piste 5 choisie et
+        tourne [knob:KNOB 4]).
 
 - title: Le mixeur & le DROP
   lead: >-
@@ -102,19 +103,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: mix-layer, width: 60mm, caption: "La couche MIX : la ligne du haut coupe (mute), la deuxième ligne met en solo."}
+      - screen: {img: mix-3, width: 60mm, caption: "La couche MIX (maintiens GLO) : les pistes 1–5 en haut (couper / mute), S1–S5 en dessous (solo)."}
       right:
       - table:
           style: mini big
           rows:
-          - ["[btn:GLO] + [w:1]–[w:4]", "**Couper** la piste 1–4"]
-          - ["[btn:GLO] + [w:5]–[w:8]", "**Solo** de la piste 1–4 (elle seule joue)"]
-          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Volume** de la piste 1–4"]
-          - ["[btn:GLO] + [w:9]", "**Fill** de batterie"]
+          - ["[btn:GLO] + [w:1]–[w:5]", "**Couper** la piste 1–5"]
+          - ["[btn:GLO] + [w:6]–[w:10]", "**Solo** de la piste 1–5 (elle seule joue)"]
+          - ["[btn:GLO] + [knob:ALGORITHM]", "Choisir quelle piste contrôlent les 4 molettes"]
+          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**LVL**, **PAN**, **DLY**, **REV** de cette piste"]
+          - ["[btn:GLO] + [w:11] / [w:12]", "**Fill** de batterie (maintenir) / **fill d'1 mesure**"]
           - ["[btn:GLO] + [w:16]", "**Tap** tempo"]
   - h3: Comment faire un DROP
   - steps:
-    - hold: "[btn:GLO] et coupe la batterie ([w:4]) et la basse ([w:1]). Seuls les accords ou la mélodie continuent."
+    - hold: "[btn:GLO] et coupe la batterie ([w:5]) et la basse ([w:1]). Seuls les accords ou la mélodie continuent."
     - hold: "[btn:FX] et tourne lentement [knob:KNOB 1] vers la droite pendant quelques mesures. Suspense…"
     - hold: "Sur le dernier temps : [btn:FX] + [btn:OCT-] pour un lancer de réverb."
     - press: "Pile sur le **1** : remets le filtre au milieu et remets la batterie et la basse. **DROP !**"

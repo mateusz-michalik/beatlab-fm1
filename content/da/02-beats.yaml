@@ -9,11 +9,11 @@ pages:
   - Optage et beat ved at spille det
   - Bygge beats i **beat-gitteret**, trin for trin
   - Lave techno, dubstep, drum & bass og et amen-break
-  - Rette fejl og starte forfra
+  - Tilføje ratchets, chance og lydlåse på enkelte trin
 
 - title: De 16 trommelyde
   lead: >-
-    På spor 4 er hver hvid tangent en tromme. Lær, hvor de vigtigste sidder: **kick**, **snare** og **hat**.
+    På spor 5 er hver hvid tangent en tromme. Lær, hvor de vigtigste sidder: **kick**, **snare** og **hat**.
   blocks:
   - panel: {view: keys, lit: drums, key_numbers: true}
   - drumtable: true
@@ -44,16 +44,16 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-26
+          screen: rec-ready-3
           marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] til spor **4** (trommer)."
+        - turn: "[knob:ALGORITHM] til spor **5** (trommer)."
         - turn: "[knob:SELECT] sætter tempoet. Prøv **100** til at starte med. Det er nemmere, når det går langsomt."
         - tap: "[btn:REC]. Der står [scr:REC READY] på skærmen, og REC-lyset blinker."
         - turn: "[knob:KNOB 1] til [scr:TEMPO]. <small>(Vises kun på et helt nyt, tomt loop.)</small>"
-        - turn: "[knob:KNOB 2] til **1** takt."
-        - turn: "[knob:KNOB 3] til [scr:COUNT]."
+        - turn: "[knob:KNOB 2] (LENGTH) til **1 BAR**. <small>(Du kan vælge op til 8 takter!)</small>"
+        - turn: "[knob:KNOB 3] (START) til [scr:COUNT]."
         - tap: "[btn:PLAY]. Du hører 4 bip: **4, 3, 2, 1**… og så GO! Spil dit beat."
         - tap: "[btn:REC], når du er færdig. Dit beat bliver ved med at køre i loop. [btn:PLAY] stopper det."
   - cols:
@@ -66,12 +66,14 @@ pages:
           BOOTS = kick [w:1]. CATS = snare [w:3]. Sæt så hi-hat [w:5] på hvert "and".
       right:
       - tip:
-          title: BEHOLD METRONOMEN
+          title: BEHOLD METRONOMEN (OG FRI OPTAGELSE!)
           body: |
             Vil du høre metronomen, **mens** du optager? Klik på [btn:GLO] for at åbne GLOBAL-siden, og
             drej [knob:KNOB 3] (CLICK) til [scr:REC].
 
-            FM-1'eren flytter selv dine slag hen på takten, så de behøver ikke være perfekte.
+            [knob:KNOB 4] (QUANT) på [scr:REC READY] flytter dine slag hen på takten ([scr:ON]) eller
+            holder dem rå ([scr:OFF]). På et tomt loop kan du lade MODE stå på [scr:FREE] for bare at
+            spille og trykke [btn:REC] på 1-slaget — FM-1'eren finder selv ud af tempoet for dig!
 
 - title: Læg mere ovenpå
   lead: >-
@@ -95,7 +97,7 @@ pages:
       - note: Gør trin 5 og 6, mens du optager, så bliver hvirvlen også optaget.
       right:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
       - tip:
           title: BLØDE OG HÅRDE SLAG
@@ -120,7 +122,7 @@ pages:
         Hold [btn:EDIT] nede, tryk på [btn:OCT-]. Det sidste, du gjorde, er væk.<br>Fortrudt?
         Hold [btn:EDIT] nede, tryk på [btn:OCT+] for at **gendanne**.
 
-        *Fortryd går kun **ét** skridt tilbage, så fortryd med det samme.*
+        *Fortryd går **3** skridt tilbage, så du kan rette flere fejl i træk.*
     - title: SLET ÉN TROMMELYD
       panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
       body: |
@@ -141,8 +143,7 @@ pages:
       - oops:
           title: START HELT FORFRA
           body: >-
-            Vil du have et helt nyt, tomt loop? Det står på siden **Start forfra** i del 5.
-            Den beholder de sange, du har gemt.
+            Vil du have et helt nyt, tomt loop eller projekt? Det står på siden **Start forfra** i del 5.
 
 - title: Beat-gitteret
   lead: >-
@@ -152,20 +153,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: drums-grid, width: 62mm, caption: "DRUMS-gitteret. Hver række er en trommelyd, hver kolonne er et trin."}
+      - screen: {img: drums-3, width: 62mm, caption: "DRUMS-gitteret. Hver række er en trommelyd, hver kolonne er et trin."}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM] til spor **4**."
-        - tap: "[btn:SEQ]. Beat-gitteret åbner. (Ser du pads i stedet for et gitter? Klik på [btn:SEQ], indtil du ser gitteret.)"
+        - turn: "[knob:ALGORITHM] til spor **5**."
+        - tap: "[btn:SEQ]. Beat-gitteret åbner. (Ser du pads i stedet for et gitter? Klik på [btn:SEQ], indtil du ser [scr:DRUMS].)"
         - press: >-
             En **sort tangent** vælger, hvilken tromme du arbejder med. [b:1] = kick.
-            [scr:SOUND]-skiven viser dens navn.
+            Øverst til højre og på [scr:SOUND]-skiven kan du se dens navn.
         - press: >-
             Nu er hver **hvid tangent** et trin. Tryk på [w:1] for at sætte en kick på trin 1. Tryk igen
             for at fjerne den. Tangenter, der lyser = trin, der spiller.
         - tap: "[btn:PLAY] for at høre det. Du kan blive ved med at tilføje trin, mens det spiller."
   - panel:
-      screen: drums-grid
+      screen: drums-3
       width: 86%
       marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
       lit: {W1: orange, W5: orange, W9: orange, W13: orange}
@@ -297,12 +298,12 @@ pages:
           - turn: "[knob:KNOB 4] (LEVEL) til [scr:SOFT] eller [scr:GHOST]."
           - say: Gør det samme for trin 10 og 16.
       right:
-      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: drums-amen-3}
       - tip:
           title: GØR DET TO TAKTER LANGT
           body: >-
             Hold [btn:EDIT] nede, og drej [knob:KNOB 2] ét hak til højre: beatet bliver dobbelt så langt,
-            32 trin (en kopi af sig selv). Klik på [btn:OCT+] i gitteret for at se trin 17–32. På den side
+            32 trin (en kopi af sig selv). Klik på [btn:OCT+] (hurtigt klik!) i gitteret for at se trin 17–32. På den side
             vælger du KICK ([b:1]) og trykker på [w:12] for at fjerne den. Vælg så SNARE ([b:2]): tryk på [w:13]
             (fra) og [w:15] (til). Nu gentager det sig ikke så meget.
 
@@ -357,25 +358,67 @@ pages:
         Det lyder som et helt nyt beat!
     - title: Fills
       body: >-
-        Hold [btn:GLO] + hold [w:9]: trommerne spiller et **fill**, mens du holder.
-        [btn:GLO] + [w:10]: hele den næste takt er et fill.
+        Hold [btn:GLO] + hold [w:11]: trommerne spiller et **fill**, mens du holder.
+        [btn:GLO] + [w:12]: hele den næste takt er et fill.
     - title: Fordobl det
       body: >-
-        Hold [btn:EDIT] nede, og drej [knob:KNOB 2] til højre: beatet bliver dobbelt så langt (kopieret).
-        Til venstre: halvt så langt.
+        Hold [btn:EDIT] nede, og drej [knob:KNOB 2] til højre: beatet bliver dobbelt så langt (kopieret,
+        op til 128 trin!). Til venstre: halvt så langt.
     - title: Finjustér lyden
       body: >-
         I gitteret klikker du på [btn:SEQ], indtil du når [scr:SOUND]-siden. Tryk på en tangent for at
-        vælge en tromme. Så gør [knob:KNOB 2] TUNE den lysere eller dybere, og [knob:KNOB 3] DECAY gør den kortere eller længere.
+        vælge en tromme, og brug [knob:KNOB 2] TUNE (lysere/dybere), [knob:KNOB 3] DEC (kortere/længere)
+        og [knob:KNOB 4] LEVEL (højere/lavere).
   - tip:
       title: ET FILL, DER KUN SPILLER NOGLE GANGE
       body: >-
         Vil du have en snare-hvirvel, der kun spiller, når du beder om det? Hold [btn:SEQ] nede, hold
-        trinnet nede, og klik på [btn:OCT+], indtil der står et lille [scr:F]. Nu er det trin **KUN FILL**.
-        Det spiller kun, når du holder [btn:GLO] + [w:9]. Proftrick!
+        trinnet nede, og klik på [btn:OCT+], indtil der står [scr:FILL]. Det trin spiller kun, når du
+        holder [btn:GLO] + [w:11]. Bonus: hold [btn:EDIT] + en hvilken som helst sort tangent på
+        trommer for at mute enkelte trommer live med de hvide tangenter!
   - mission:
       title: Groove
       items:
       - Lav et beat i 90 BPM med masser af swing.
       - Brug EDIT + KNOB 1 til at flytte et beat, og find ud af, om det lyder bedre.
       - Stem kicken ned, indtil den lyder KÆMPESTOR.
+
+- title: "Trin-magi: hvirvler, chance & låse"
+  lead: >-
+    Hvert eneste trin på FM-1'eren kan gemme på sit eget hemmelige trick: en maskingevær-hvirvel,
+    et terningekast om hvorvidt det spiller, eller en særlig lydændring!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: step-hold-3, width: 60mm, caption: "Når du holder SEQ + en trintangent: ændr RATCH, LEVEL, NUDGE, betingelse og lydlåse."}
+      right:
+      - steps:
+          small: true
+          items:
+          - hold: "[btn:SEQ], og **hold en tændt trintangent nede** (fx [w:9]). [scr:STEP]-skærmen åbner."
+          - turn: "[knob:KNOB 3] (RATCH) til [scr:X2], [scr:X3] eller [scr:X4]. Øjeblikkelig hurtigskydende trommehvirvel på det ene trin!"
+          - tap: >-
+              [btn:OCT+], mens du stadig holder, for at vælge en **betingelse**: [scr:FILL] (kun i fills),
+              [scr:1 OF 2] (hvert andet loop) eller [scr:50 %] (plat eller krone!).
+          - turn: "[knob:KNOB 4] (NUDGE) skubber lige det slag en anelse tidligere eller senere for ægte trommeslager-feel."
+  - cols:
+      left:
+      - tip:
+          title: PARAMETER LOCKS (PROFTRICK!)
+          body: >-
+            Holder du stadig [btn:SEQ] + et trin? Drej [knob:ALGORITHM] for at vælge en indstilling
+            (som [scr:REV], [scr:DLY] eller [scr:CUT]), og drej så [knob:PRESETS] for at låse en værdi
+            for **netop det ene trin**! Sæt kæmpe rumklang på ét snare-slag, eller få én acid-tone til at squelche.
+      right:
+      - oops:
+          title: NULSTIL ET TRIN
+          body: >-
+            Fortrudt? Hold [btn:SEQ] + det trin nede, og klik på [btn:OCT-] for at fjerne ratchet,
+            betingelse og låse, så det er normalt igen. (Virker også på synth-trin!)
+  - mission:
+      title: Trin-troldmand
+      items:
+      - Tilføj en 3× ratchet-hvirvel ([scr:X3]) på et snare- eller hi-hat-trin.
+      - Sæt et crash eller en ekstra snare til [scr:1 OF 2] eller [scr:50 %], så dit loop bliver ved med at overraske.
+      - Lås ekstra [scr:REV] eller [scr:DLY] på ét enkelt snare-slag.

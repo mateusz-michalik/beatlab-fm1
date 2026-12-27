@@ -27,6 +27,6 @@ tempo: TEMPO
 kit: KIT
 # {kit} and {bpm} are filled in for each recipe
 howto: >-
-  **Preparación:** [knob:ALGORITHM] → pista 4 · [knob:PRESETS] → [scr:{kit}] · en la pantalla [scr:TRACKS],
+  **Preparación:** [knob:ALGORITHM] → pista 5 · [knob:PRESETS] → [scr:{kit}] · en la pantalla [scr:TRACKS],
   gira [knob:SELECT] hasta **{bpm}** · toca [btn:SEQ] para abrir la cuadrícula · en cada fila:
   tecla negra y después teclas blancas · ¡[btn:PLAY]!

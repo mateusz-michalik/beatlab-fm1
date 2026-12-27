@@ -7,14 +7,14 @@ pages:
   learn:
   - Pick bass, chord and lead sounds
   - Use the magic keys so every note fits
-  - Record a bassline
-  - Play big chords with one finger
-  - Make a wobble bass
+  - Record basslines, chords and melodies
+  - Edit notes on the **NOTES piano roll**
+  - Make a wobble bass and chop a break with **SLICE**
 
 - title: Synth sounds
   lead: >-
-    Tracks 1, 2 and 3 are synths. Here's a good way to use them: **1 = bass**, **2 = chords**,
-    **3 = melody**.
+    Tracks 1, 2, 3 and 4 are synths. Here's a good way to use them: **1 = bass**, **2 = chords**,
+    **3 = melody**, and **4 = extra layer** (a pad, second lead, or sliced break!).
   blocks:
   - soundtab:
       head: [1 · BASS, 2 · CHORDS, 3 · MELODY]
@@ -29,16 +29,16 @@ pages:
       - steps:
         - turn: "[knob:ALGORITHM] to the track."
         - turn: >-
-            [knob:PRESETS] until you see the sound name. Sounds are sorted by type: basses, keys,
-            organs, pads, leads, plucks & bells, stabs, FX.
+            [knob:PRESETS] to open the [scr:SOUNDS] grid (or tap [btn:EDIT] until [scr:SOUNDS] so
+            white keys pick & play each tile!). Sounds are grouped by category: BASS, KEYS, ORGAN,
+            PAD, LEAD, PLUCK, STAB, VOICE, FX.
         - tap: "[btn:OCT-] / [btn:OCT+] if it's too low or too high."
       right:
       - tip:
           title: FAVOURITES
           body: >-
-            Found a sound you love? Make it a **favourite** so it comes first in the list: tap
-            [btn:GLO], tap [btn:SAVE], turn [knob:SELECT] until the screen says [scr:PRESETS], then
-            turn [knob:KNOB 4] right. [scr:FAV ADDED]!
+            Found a sound you love? On the [scr:SOUNDS] screen, turn [knob:KNOB 4] (FAV) right to
+            add it to [scr:FAVS] (the very first category — 16 favourite slots!). Turn left to remove it.
   - oops:
       title: STABS ALREADY PLAY CHORDS
       body: >-
@@ -53,7 +53,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: sel-layer, width: 58mm, caption: "The KEY layer (hold SEL). On SLOOP 2.8, C lights up on white keys 5 and 12."}
+      - screen: {img: sel-3, width: 58mm, caption: "The KEY layer (hold SEL). C lights up on white keys 5 and 12."}
       right:
       - steps:
         - hold: "[btn:SEL] (the second button, next to FX)."
@@ -64,7 +64,7 @@ pages:
         - turn: "Still holding, turn [knob:KNOB 3] (KEYS) to [scr:WHITE]."
   - panel:
       width: 80%
-      screen: sel-layer
+      screen: sel-3
       marks: ["1 SEL hold", "2 W5 press", "3 K2 turn", "4 K3 turn"]
       lit: {W5: green}
   - cols:
@@ -77,7 +77,7 @@ pages:
       right:
       - oops:
           title: DO IT FOR EACH TRACK
-          body: Do step 4 again for tracks 1, 2 and 3. Pick the track with [knob:ALGORITHM] first.
+          body: Do step 4 again for tracks 1, 2, 3 and 4. Pick the track with [knob:ALGORITHM] first.
 
 - title: Record a bassline
   lead: Your beat plays, you play bass over it. Just like a real band.
@@ -86,7 +86,7 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks: ["1 ALGORITHM turn", "2 PLAY tap", "3 REC tap @829,371", "4 W5 press", "5 REC tap"]
       right:
       - steps:
@@ -107,8 +107,14 @@ pages:
       items:
       - press: Play the note you want once, for example [w:5].
       - hold: "[btn:SEQ]. Now the white keys are steps again, like the drum grid."
-      - press: Press the steps where that note should play. Let go of SEQ.
+      - press: Press the steps where that note should play (press a lit step to clear it). Let go of SEQ.
       - say: Play a different note, then hold SEQ again and add its steps. Repeat!
+  - tip:
+      title: THE PIANO ROLL (NOTES)
+      body: >-
+        Want to **see** your bassline or melody? Tap [btn:SEQ] on any synth track to open
+        [scr:NOTES] — a full piano roll! Press keys to enter notes step by step, turn [knob:KNOB 3]
+        (LEN) to stretch a note, or tap [btn:EDIT] to delete it.
 
 - title: Bassline recipes
   lead: >-
@@ -178,7 +184,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: lfo2-page
+          screen: lfo2-3
           marks: ["1 ALGORITHM turn", "2 LFO tap @698,371", "3 K1 turn @528,226", "4 LFO tap @748,371", "5 K1 turn @578,226"]
       right:
       - steps:
@@ -216,7 +222,7 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {screen: sel-layer, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
+      - panel: {screen: sel-3, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
       right:
       - steps:
         - turn: "[knob:ALGORITHM] to track **2** (green). Pick a pad or keys sound."
@@ -259,7 +265,7 @@ pages:
         - press: "Press [w:9]. Hold [btn:SEQ], press steps [w:13] [w:14] [w:15] [w:16]."
         - tap: "[btn:PLAY]. Big moody chords under your beat!"
       right:
-      - screen: {img: seq-layer, width: 58mm, caption: "Holding SEQ on a synth track: lit tiles are steps with notes."}
+      - screen: {img: seq-3, width: 58mm, caption: "Holding SEQ on a synth track: lit tiles are steps with notes."}
       - tip:
           title: SMOOTH IT
           body: >-
@@ -322,6 +328,44 @@ pages:
         Use a few notes, not loads. Repeat ideas. End on [w:5] or [w:12] (the home notes) and it
         sounds finished. And copy the rhythm of the drums sometimes. It locks together.
 
+- title: The piano roll (NOTES)
+  lead: >-
+    Tap [btn:SEQ] on any synth track (1–4) to see your bassline, chords or melody drawn as bars on
+    a full-screen **piano roll**.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: notes-3, width: 62mm, caption: "The NOTES piano roll: taller = higher pitch, wider = longer note."}
+      right:
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:SEQ] on a synth track. [scr:NOTES] opens."
+          - press: "Press a key (or a chord!). It writes onto the highlighted step and jumps to the next step."
+          - turn: "[knob:KNOB 1] (STEP) moves along your pattern. [knob:KNOB 2] (NOTE) shifts the pitch."
+          - turn: "[knob:KNOB 3] (LEN) stretches a note across multiple steps! [knob:KNOB 4] (FORCE) sets [scr:GHOST], [scr:SOFT], [scr:NORM], [scr:HARD] or [scr:ACC]."
+          - tap: "[btn:EDIT] deletes the selected note. Turn [knob:PRESETS] to zoom (8, 16, 32 or 64 steps)."
+  - panel:
+      view: top
+      screen: notes-3
+      marks: ["1 SEQ tap", "3 K1 turn", "4 K3 turn", "5 EDIT tap", "5 PRESETS turn"]
+  - cols:
+      left:
+      - tip:
+          title: "THE NOTE SHEET (SLIDE, COPY, MOVE)"
+          body: >-
+            Hold [btn:OCT+] on [scr:NOTES] to open a note's [scr:SHEET]: turn [knob:KNOB 1] to pick
+            [scr:SLIDE] (glides into the next note!), [scr:NUDGE], [scr:FILL], [scr:MOVE],
+            [scr:COPY] or [scr:DELETE]. Tap [btn:OCT+] to do it, [btn:OCT-] to close.
+      right:
+      - mission:
+          title: Piano roll
+          items:
+          - Open [scr:NOTES] on your melody and stretch one note to 3 steps long.
+          - Set one note's FORCE to [scr:ACC] (accent) and one to [scr:GHOST].
+          - Zoom out to 32 steps with [knob:PRESETS].
+
 - title: Sound lab
   lead: >-
     Every sound can be twisted into a new one. On a synth track, try these pages. Turn knobs while
@@ -346,13 +390,53 @@ pages:
         Turned too many knobs and it sounds awful? Just turn [knob:PRESETS] one click and back
         again. The sound reloads fresh.
   - tip:
-      title: THE SLICER
+      title: THE SLICER & SLICE ENGINE
       body: >-
-        Tap [btn:FX] until you reach **SLICER**. Set [knob:KNOB 1] to [scr:GATE]. Now a long pad
-        gets chopped into a rhythm: trance gate! [knob:KNOB 2] picks one of 16 patterns.
+        Tap [btn:FX] until [scr:SLICER] and set [knob:KNOB 1] to [scr:GATE] to chop a pad into a
+        rhythm ([knob:KNOB 2] picks 16 patterns). Also try [scr:BREAK 16] or [scr:CHOP 8] in the
+        [scr:FX] sound category: the **SLICE** engine cuts a drum break across the keys!
   - mission:
       title: Sound designer
       items:
       - Turn a piano into something that doesn't sound like a piano.
       - Make a sound with a very slow attack.
       - Chop a pad with the SLICER.
+
+- title: Chop a break (SLICE)
+  lead: >-
+    Track **4** (pink) is your spare synth track — perfect for SLOOP 3's **SLICE** engine, which
+    cuts a real drum break across the keys like a classic sampler!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: slice-3, width: 60mm, caption: "The SLICE engine on Track 4 (pink): BREAK 16 splits a drum break into 16 slices."}
+      right:
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:ALGORITHM] to track **4** (pink)."
+          - turn: "[knob:PRESETS] (or [btn:EDIT] → [scr:SOUNDS]), go to [scr:FX] and pick [scr:BREAK 16]."
+          - turn: "Set tempo to **120** on [scr:TRACKS]."
+          - press: "Play the keys from left to right: every key (white AND black!) plays a different slice of the break."
+          - tap: "[btn:EDIT] to tweak [scr:DIV] (4, 8, 16, 32, AUTO) and [scr:PTCH] (pitch/speed). Tap [btn:EDIT] again for [scr:REV] (backwards!) and [scr:MODE] ([scr:ONE] / [scr:GATE] / [scr:LOOP])."
+  - cols:
+      left:
+      - tip:
+          title: REMIX THE BREAK
+          body: >-
+            Use the grid method ([btn:SEQ] held + step keys, or [scr:NOTES]) to trigger slices in
+            any order you want — repeat a snare slice, jump back to the kick, or flip [scr:REV] ON
+            for instant jungle & hip-hop chops!
+      right:
+      - tip:
+          title: SLICE YOUR OWN SOUNDS
+          body: >-
+            With a grown-up, open the SLOOP 3 web editor (**Samples → as a BREAK**) to drop in any
+            audio file or mic recording, cut it into slices, and send it straight to your FM-1!
+  - mission:
+      title: Break chopper
+      items:
+      - Play slices of [scr:BREAK 16] live over a bassline.
+      - Try [scr:CHOP 8] and [scr:REVERSE] in the [scr:FX] category.
+      - Pitch the break up (+4) with [knob:KNOB 4] on [scr:CUT] for classic jungle speed!

@@ -7,9 +7,9 @@ ACTIONS = {
 }
 
 PART_COLOURS = {0: '#1f2126', 1: '#2F7BFF', 2: '#FF6A1A', 3: '#B84DFF', 4: '#19B36B', 5: '#E0A800', 6: '#FF3D6E'}
-TRACK_COLOURS = {1: '#2F7BFF', 2: '#19B36B', 3: '#E0A800', 4: '#FF6A1A'}
+TRACK_COLOURS = {1: '#2F7BFF', 2: '#19B36B', 3: '#E0A800', 4: '#F06EC8', 5: '#FF6A1A'}
 
-# Drum track: white key -> sound (SLOOP 2.8, track 4 played from the keys)
+# Drum track: white key -> sound (SLOOP 3, track 5 played from the keys)
 DRUMS = ['KICK', 'KICK 2', 'SNARE', 'CLAP', 'HAT', 'OPEN HAT', 'PEDAL HAT', 'RIM', 'SNARE 2',
          'LOW TOM', 'HI TOM', 'CRASH', 'RIDE', 'SHAKER', 'CONGA', 'COWBELL']
 DRUM_COLOURS = ['#FF6A1A', '#FF8A3D', '#2F7BFF', '#B84DFF', '#19B36B', '#0E9AA7', '#4CC38A', '#FF3D6E',

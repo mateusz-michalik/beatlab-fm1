@@ -7,14 +7,14 @@ pages:
   learn:
   - Escolher sons de baixo, de acorde e de lead
   - Usar as teclas mágicas para toda nota combinar
-  - Gravar uma linha de baixo
-  - Tocar acordes enormes com um dedo só
-  - Fazer um baixo wobble
+  - Gravar linhas de baixo, acordes e melodias
+  - Editar notas no **piano roll NOTES**
+  - Fazer um baixo wobble e picotar um break com **SLICE**
 
 - title: Sons de sintetizador
   lead: >-
-    Os tracks 1, 2 e 3 são sintetizadores. Um bom jeito de usar: **1 = baixo**, **2 = acordes**,
-    **3 = melodia**.
+    Os tracks 1, 2, 3 e 4 são sintetizadores. Um bom jeito de usar: **1 = baixo**, **2 = acordes**,
+    **3 = melodia**, e **4 = camada extra** (um pad, um segundo lead ou um break picotado!).
   blocks:
   - soundtab:
       head: [1 · BAIXO, 2 · ACORDES, 3 · MELODIA]
@@ -29,16 +29,17 @@ pages:
       - steps:
         - turn: "[knob:ALGORITHM] até o track."
         - turn: >-
-            [knob:PRESETS] até aparecer o nome do som. Os sons estão separados por tipo: baixos,
-            teclados, órgãos, pads, leads, plucks e sinos, stabs, efeitos.
+            [knob:PRESETS] para abrir a grade [scr:SOUNDS] (ou toque [btn:EDIT] até chegar em
+            [scr:SOUNDS] para as teclas brancas escolherem e tocarem cada quadradinho!). Os sons
+            ficam agrupados por categoria: BASS, KEYS, ORGAN, PAD, LEAD, PLUCK, STAB, VOICE, FX.
         - tap: "[btn:OCT-] / [btn:OCT+] se estiver grave ou agudo demais."
       right:
       - tip:
           title: FAVORITOS
           body: >-
-            Achou um som que você adorou? Marque como **favorito** para ele aparecer primeiro na
-            lista: toque [btn:GLO], toque [btn:SAVE], gire [knob:SELECT] até a tela mostrar
-            [scr:PRESETS] e então gire [knob:KNOB 4] para a direita. [scr:FAV ADDED]!
+            Achou um som que você adorou? Na tela [scr:SOUNDS], gire [knob:KNOB 4] (FAV) para a
+            direita para colocar em [scr:FAVS] (a primeira categoria — 16 espaços de favoritos!).
+            Gire para a esquerda para remover.
   - oops:
       title: OS STABS JÁ TOCAM ACORDES
       body: >-
@@ -53,7 +54,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: sel-layer, width: 58mm, caption: "A camada KEY (segurando SEL). No SLOOP 2.8, o Dó (C) acende nas teclas brancas 5 e 12."}
+      - screen: {img: sel-3, width: 58mm, caption: "A camada KEY (segurando SEL). O Dó (C) acende nas teclas brancas 5 e 12."}
       right:
       - steps:
         - hold: "[btn:SEL] (o segundo botão, ao lado do FX)."
@@ -64,7 +65,7 @@ pages:
         - turn: "Ainda segurando, gire [knob:KNOB 3] (KEYS) até [scr:WHITE]."
   - panel:
       width: 80%
-      screen: sel-layer
+      screen: sel-3
       marks: ["1 SEL hold", "2 W5 press", "3 K2 turn", "4 K3 turn"]
       lit: {W5: green}
   - cols:
@@ -77,7 +78,7 @@ pages:
       right:
       - oops:
           title: FAÇA ISSO EM CADA TRACK
-          body: Repita o passo 4 nos tracks 1, 2 e 3. Antes, escolha o track com [knob:ALGORITHM].
+          body: Repita o passo 4 nos tracks 1, 2, 3 e 4. Antes, escolha o track com [knob:ALGORITHM].
 
 - title: Grave uma linha de baixo
   lead: Seu beat toca e você toca o baixo por cima. Igual a uma banda de verdade.
@@ -86,7 +87,7 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks: ["1 ALGORITHM turn", "2 PLAY tap", "3 REC tap @829,371", "4 W5 press", "5 REC tap"]
       right:
       - steps:
@@ -107,8 +108,14 @@ pages:
       items:
       - press: Toque uma vez a nota que você quer, por exemplo [w:5].
       - hold: "[btn:SEQ]. Agora as teclas brancas voltam a ser passos, igual ao grid da bateria."
-      - press: Aperte os passos onde essa nota deve tocar. Solte o SEQ.
+      - press: Aperte os passos onde essa nota deve tocar (aperte um passo aceso para limpar). Solte o SEQ.
       - say: Toque outra nota, segure o SEQ de novo e ponha os passos dela. Repita!
+  - tip:
+      title: O PIANO ROLL (NOTES)
+      body: >-
+        Quer **ver** sua linha de baixo ou melodia? Toque [btn:SEQ] em qualquer track de
+        sintetizador para abrir [scr:NOTES] — um piano roll completo! Aperte teclas para pôr notas
+        passo a passo, gire [knob:KNOB 3] (LEN) para esticar uma nota ou toque [btn:EDIT] para apagar.
 
 - title: Receitas de linha de baixo
   lead: >-
@@ -178,7 +185,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: lfo2-page
+          screen: lfo2-3
           marks: ["1 ALGORITHM turn", "2 LFO tap @698,371", "3 K1 turn @528,226", "4 LFO tap @748,371", "5 K1 turn @578,226"]
       right:
       - steps:
@@ -216,7 +223,7 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {screen: sel-layer, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
+      - panel: {screen: sel-3, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
       right:
       - steps:
         - turn: "[knob:ALGORITHM] até o track **2** (verde). Escolha um som de pad ou de teclado."
@@ -259,7 +266,7 @@ pages:
         - press: "Aperte [w:9]. Segure [btn:SEQ] e aperte os passos [w:13] [w:14] [w:15] [w:16]."
         - tap: "[btn:PLAY]. Acordes enormes e sombrios embaixo do seu beat!"
       right:
-      - screen: {img: seq-layer, width: 58mm, caption: "Segurando SEQ num track de sintetizador: os quadrados acesos são passos com nota."}
+      - screen: {img: seq-3, width: 58mm, caption: "Segurando SEQ num track de sintetizador: os quadrados acesos são passos com nota."}
       - tip:
           title: DEIXE MAIS SUAVE
           body: >-
@@ -322,6 +329,45 @@ pages:
         Use poucas notas, não um monte. Repita ideias. Termine no [w:5] ou no [w:12] (as notas de
         casa) e a melodia soa terminada. E, às vezes, copie o ritmo da bateria. Tudo se encaixa.
 
+- title: O piano roll (NOTES)
+  lead: >-
+    Toque [btn:SEQ] em qualquer track de sintetizador (1–4) para ver sua linha de baixo, acordes ou
+    melodia desenhados como barras num **piano roll** em tela cheia.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: notes-3, width: 62mm, caption: "O piano roll NOTES: mais alto = nota mais aguda, mais largo = nota mais longa."}
+      right:
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:SEQ] num track de sintetizador. [scr:NOTES] abre."
+          - press: "Aperte uma tecla (ou um acorde!). Ela fica gravada no passo destacado e pula para o próximo passo."
+          - turn: "[knob:KNOB 1] (STEP) anda pelo seu padrão. [knob:KNOB 2] (NOTE) muda a altura da nota."
+          - turn: "[knob:KNOB 3] (LEN) estica a nota por vários passos! [knob:KNOB 4] (FORCE) escolhe [scr:GHOST], [scr:SOFT], [scr:NORM], [scr:HARD] ou [scr:ACC]."
+          - tap: "[btn:EDIT] apaga a nota selecionada. Gire [knob:PRESETS] para dar zoom (8, 16, 32 ou 64 passos)."
+  - panel:
+      view: top
+      screen: notes-3
+      marks: ["1 SEQ tap", "3 K1 turn", "4 K3 turn", "5 EDIT tap", "5 PRESETS turn"]
+  - cols:
+      left:
+      - tip:
+          title: "A FOLHA DA NOTA (SLIDE, COPY, MOVE)"
+          body: >-
+            Segure [btn:OCT+] na tela [scr:NOTES] para abrir a [scr:SHEET] de uma nota: gire
+            [knob:KNOB 1] para escolher [scr:SLIDE] (desliza até a próxima nota!), [scr:NUDGE],
+            [scr:FILL], [scr:MOVE], [scr:COPY] ou [scr:DELETE]. Toque [btn:OCT+] para confirmar,
+            [btn:OCT-] para fechar.
+      right:
+      - mission:
+          title: Piano roll
+          items:
+          - Abra [scr:NOTES] na sua melodia e estique uma nota para durar 3 passos.
+          - Mude a força (FORCE) de uma nota para [scr:ACC] (acento) e de outra para [scr:GHOST].
+          - Dê zoom para ver 32 passos com [knob:PRESETS].
+
 - title: Laboratório de som
   lead: >-
     Todo som pode ser torcido até virar outro. Num track de sintetizador, experimente estas páginas.
@@ -346,13 +392,54 @@ pages:
         Girou knob demais e agora está horrível? É só girar [knob:PRESETS] um clique e voltar.
         O som recarrega novinho.
   - tip:
-      title: O SLICER
+      title: O SLICER E O MOTOR SLICE
       body: >-
-        Toque [btn:FX] até chegar no **SLICER**. Ponha o [knob:KNOB 1] em [scr:GATE]. Agora um pad
-        longo é picado num ritmo: trance gate! O [knob:KNOB 2] escolhe um de 16 ritmos.
+        Toque [btn:FX] até [scr:SLICER] e ponha o [knob:KNOB 1] em [scr:GATE] para picotar um pad
+        num ritmo ([knob:KNOB 2] escolhe 16 padrões). Experimente também [scr:BREAK 16] ou
+        [scr:CHOP 8] na categoria de sons [scr:FX]: o motor **SLICE** corta um break de bateria
+        pelas teclas!
   - mission:
       title: Designer de som
       items:
       - Transforme um piano em algo que não parece piano.
       - Faça um som com um attack bem lento.
       - Pique um pad com o SLICER.
+
+- title: Picote um break (SLICE)
+  lead: >-
+    O track **4** (rosa) é o seu track extra de sintetizador — perfeito para o motor **SLICE** do
+    SLOOP 3, que fatia um break de bateria de verdade pelas teclas como um sampler clássico!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: slice-3, width: 60mm, caption: "O motor SLICE no track 4 (rosa): BREAK 16 divide um break de bateria em 16 fatias."}
+      right:
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:ALGORITHM] até o track **4** (rosa)."
+          - turn: "[knob:PRESETS] (ou [btn:EDIT] → [scr:SOUNDS]), vá em [scr:FX] e escolha [scr:BREAK 16]."
+          - turn: "Ajuste o andamento para **120** na tela [scr:TRACKS]."
+          - press: "Toque as teclas da esquerda para a direita: cada tecla (branca E preta!) toca uma fatia diferente do break."
+          - tap: "[btn:EDIT] para mexer em [scr:DIV] (4, 8, 16, 32, AUTO) e [scr:PTCH] (altura/velocidade). Toque [btn:EDIT] de novo para [scr:REV] (ao contrário!) e [scr:MODE] ([scr:ONE] / [scr:GATE] / [scr:LOOP])."
+  - cols:
+      left:
+      - tip:
+          title: REMIXE O BREAK
+          body: >-
+            Use o jeito do grid ([btn:SEQ] segurado + teclas de passo, ou [scr:NOTES]) para disparar
+            as fatias na ordem que quiser — repita uma fatia de caixa, volte para o bumbo ou ligue
+            [scr:REV] para criar picotes de jungle e hip hop na hora!
+      right:
+      - tip:
+          title: FATIE SEUS PRÓPRIOS SONS
+          body: >-
+            Com um adulto, abra o editor web do SLOOP 3 (**Samples → as a BREAK**) para jogar
+            qualquer áudio ou gravação do microfone, cortar em fatias e mandar direto para o seu FM-1!
+  - mission:
+      title: Picotador de breaks
+      items:
+      - Toque fatias de [scr:BREAK 16] ao vivo por cima de uma linha de baixo.
+      - Experimente [scr:CHOP 8] e [scr:REVERSE] na categoria [scr:FX].
+      - Deixe o break mais agudo (+4) com [knob:KNOB 4] em [scr:CUT] para a velocidade clássica do jungle!

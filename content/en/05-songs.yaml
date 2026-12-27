@@ -5,105 +5,110 @@ pages:
   title: Songs
   sub: A loop is cool. A SONG takes people on a journey.
   learn:
-  - "Understand sections: intro, build, drop, outro"
-  - Save loops into slots A, B, C and D
-  - Change and fix a saved loop
+  - "Understand parts: intro, build, drop, break"
+  - Save loops into **patterns 1 to 8**
+  - Change and fix a saved pattern
   - Play your song live or record the order
   - Start fresh
 
 - title: How songs work
   lead: >-
-    A song is a few loops played in order. The FM-1 has 4 slots for loops, called **sections**:
-    **A**, **B**, **C** and **D**.
+    A song is a few loops played in order. The FM-1 has **8 pattern slots** (1 to 8) for your
+    loops. Let's start by using four of them: **1**, **2**, **3** and **4**.
   blocks:
   - sections:
-    - {letter: A, name: INTRO, hint: just drums & chords}
-    - {letter: B, name: BUILD, hint: "add bass, filter up"}
-    - {letter: C, name: DROP, hint: everything!}
-    - {letter: D, name: BREAK, hint: "no drums, chill"}
+    - {letter: "1", name: INTRO, hint: just drums & chords}
+    - {letter: "2", name: BUILD, hint: "add bass, filter up"}
+    - {letter: "3", name: DROP, hint: everything!}
+    - {letter: "4", name: BREAK, hint: "no drums, chill"}
   - h3: "Then a song might go:"
-  - songline: [[A, 4 bars], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - songline: [["1", 4 bars], ["2", "4"], ["3", "8"], ["4", "4"], ["2", "4"], ["3", "8"]]
   - h3: "The trick: build the DROP first"
   - p: >-
-      Make your biggest, best loop first: beat, bass, chords, melody. Then make the other sections
-      by **taking things away**. Way easier than starting from nothing each time.
+      Make your biggest, best loop first: beat, bass, chords, melody. Then make the other patterns
+      by **taking things away**. Way easier than starting from nothing each time — and you still
+      have patterns **5 to 8** spare whenever you want more!
   - cols:
       left:
       - tip:
-          title: YOUR WORKING LOOP
+          title: HOW SAVING PATTERNS WORKS
           body: >-
-            What you're playing and editing right now is your **working loop**. Sections A–D are
-            like save slots in a game. You copy your loop into a slot, and you can load a slot back
-            into your loop.
+            You can tweak what's playing freely — the FM-1 remembers it automatically. Your saved
+            patterns **1–8** only change when you explicitly save into them, so reloading a pattern
+            always brings back your clean saved version (and its sounds!).
       right:
       - oops:
-          title: ONE SONG AT A TIME
+          title: ONE PROJECT AT A TIME
           body: >-
-            The FM-1 holds one song (four sections). Want to keep a finished song and start a new
-            one? Ask a grown-up to save a backup on the computer (see the back of this book).
+            The FM-1 holds one project (5 tracks × 8 patterns of up to 128 steps + your song). Want
+            to keep a finished song and start a new one? Ask a grown-up to back it up on the
+            computer (see the back of this book).
 
 - title: Save your loops
-  lead: Hold [btn:SAVE] and the top two rows of keys become your section buttons.
+  lead: Hold [btn:SAVE] and the first two rows of white keys (**1 to 8**) become your pattern slots.
   blocks:
   - cols:
       ratio: w45
       left:
-      - screen: {img: save-layer, width: 60mm, caption: "Holding SAVE: row 1 plays A–D, row 2 saves A–D."}
+      - screen: {img: save-3, width: 60mm, caption: "Holding SAVE: keys 1–8 are your 8 patterns. Tap to play, hold 1.5 s to save."}
       right:
       - table:
           style: mini big
           rows:
-          - ["[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]", "**Save** your loop into A, B, C, D"]
-          - ["[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]", "**Play** section A, B, C, D"]
-          - ["[btn:SAVE] + [w:13]", "Switch **loop** ↔ **song** mode"]
+          - ["[btn:SAVE] + **hold** [w:1]–[w:8]", "**Save** your loop into pattern 1–8 (1.5 s)"]
+          - ["[btn:SAVE] + **tap** [w:1]–[w:8]", "**Play / load** pattern 1–8"]
+          - ["[btn:SAVE] + [w:13]", "Switch **LOOP** ↔ **SONG** mode"]
           - ["[btn:SAVE] + [w:14]", "**Record** the song order"]
-          - ["[btn:SAVE] + [w:16]", "The **SONG** screen"]
-  - h3: Make sections from your drop
+          - ["[btn:SAVE] + [w:15]", "Switch **ALL** tracks ↔ **THIS TRACK** only"]
+          - ["[btn:SAVE] + [w:16]", "Open the **SONG** screen"]
+  - h3: Make patterns from your drop
   - steps:
-    - hold: "[btn:SAVE] + [w:7]: your full loop is saved as **C** (the drop). The screen says [scr:SAVED C]."
     - hold: >-
-        Make the **intro**: stop, pick track 4 and erase the kick ([btn:EDIT] + [w:1]) and clear
-        the bass (track 1, hold [btn:REC]). Then [btn:SAVE] + [w:5] to save it as **A**.
+        [btn:SAVE] and **hold** [w:3] for 1.5 seconds until the tile fills up: your full loop is
+        saved as pattern **3** (the drop). A big green [scr:SAVED] pops up!
     - hold: >-
-        [btn:SAVE] + [w:3] (while stopped) loads the drop back. Change it into a **build**.
-        Save with [btn:SAVE] + [w:6] as **B**.
-    - hold: "Load C again, clear the drums (track 4, hold [btn:REC]). Save with [btn:SAVE] + [w:8] as **D**."
+        Make the **intro**: stop, pick track **5** and erase the kick ([btn:EDIT] + [w:1]) and clear
+        the bass (track **1**, hold [btn:REC]). Then hold [btn:SAVE] + **hold** [w:1] to save as **1**.
+    - hold: >-
+        Hold [btn:SAVE] + **tap** [w:3] (while stopped) to load the drop back. Change it into a
+        **build**, then hold [btn:SAVE] + **hold** [w:2] to save as **2**.
+    - hold: "Load **3** again, clear the drums (track **5**, hold [btn:REC]). Save with [btn:SAVE] + **hold** [w:4] as **4**."
   - oops:
-      title: SAVING OVER A SECTION
+      title: SAVING OVER A PATTERN
       body: >-
-        If a slot already has something in it, the FM-1 asks you to be sure: press the same key
-        **again within 3 seconds** to save over it.
+        If a pattern already has something saved in it, the screen says [scr:AGAIN: SAVE INTO n].
+        Press that same key **again within 3 seconds** to save over it.
 
-- title: Change a saved loop
-  lead: Already saved section B, but want to fix it? Load it, change it, save it back.
+- title: Change a saved pattern
+  lead: Already saved pattern 2, but want to fix it? Load it, change it, save it back.
   blocks:
   - cols:
       ratio: w55
       left:
       - panel:
-          screen: save-layer
-          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 press", "4 SAVE hold @640,522", "4 W6 press"]
-          lit: {W2: green, W6: green}
+          screen: save-3
+          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 tap @170,782", "4 SAVE hold @640,522", "4 W2 hold @215,782"]
+          lit: {W2: green}
       right:
       - steps:
         - tap: "[btn:PLAY] to **stop**."
-        - hold: "[btn:SAVE] + [w:2]. Section B is now your working loop."
+        - hold: "[btn:SAVE] and **tap** [w:2]. Pattern **2** is now loaded."
         - press: "Change anything: drums, bass, sounds, effects, tempo."
-        - hold: "[btn:SAVE] + [w:6], then press [w:6] again within 3 seconds. B is updated!"
-  - h3: Switching loops live
+        - hold: "[btn:SAVE] and **hold** [w:2] for 1.5 seconds until [scr:SAVED] appears. Pattern 2 is updated!"
+  - h3: Switching patterns live
   - p: >-
-      While the music plays, [btn:SAVE] + [w:1]–[w:4] jumps to another section. It waits until the
-      end of the bar, so it's always in time. This is how you **perform** a song.
+      While the music plays, hold [btn:SAVE] + **tap** [w:1]–[w:8] to jump to another pattern. It
+      waits until the end of the bar, so it's always in time. This is how you **perform** a song.
   - tip:
       title: QUICK CHAIN
       body: >-
-        Keep [btn:SAVE] held and tap several section keys, like [w:1] [w:1] [w:2] [w:3]. Let go.
-        The FM-1 plays them in that order, round and round: A A B C A A B C…
+        Keep [btn:SAVE] held and tap several pattern keys, like [w:1] [w:1] [w:2] [w:3]. Let go.
+        The FM-1 plays each pattern whole in that order, round and round: 1 1 2 3 1 1 2 3…
   - oops:
-      title: CAN'T CHANGE IT?
+      title: ONE TRACK OR ALL TRACKS?
       body: >-
-        If the screen says [scr:STOP THE SONG FIRST], press [btn:PLAY] to stop. Some changes only
-        work when the music is stopped.
+        Normally [btn:SAVE] + [w:1]–[w:8] switches **ALL** 5 tracks together. Press [btn:SAVE] +
+        [w:15] to switch to **TRACK** mode if you want to swap just one track's pattern at a time!
 
 - title: Put your song in order
   lead: Two ways to set the order of your song. Use whichever you like.
@@ -118,9 +123,9 @@ pages:
               small: true
               items:
               - tap: "[btn:PLAY] your music."
-              - hold: "[btn:SAVE] + [w:14]. From the next bar, the FM-1 writes down everything you play."
-              - hold: "Switch sections with [btn:SAVE] + [w:1]–[w:4], whenever you want."
-              - tap: "[btn:PLAY] to stop. Your song is saved."
+              - hold: "[btn:SAVE] + [w:14]. From the next bar, the FM-1 writes down every pattern you play."
+              - hold: "Switch patterns with [btn:SAVE] + tap [w:1]–[w:8], whenever you want."
+              - tap: "[btn:PLAY] to stop. Your song is kept."
       right:
       - bigcard:
           title: "WAY 2: WRITE IT"
@@ -129,51 +134,58 @@ pages:
           - steps:
               small: true
               items:
-              - tap: "[btn:PLAY] to stop. Go to [scr:TRACKS] ([btn:HOME]), then tap [btn:SAVE]. The SONG screen opens."
-              - turn: "[knob:KNOB 4] sets how many parts your song has (up to 16)."
+              - tap: "[btn:PLAY] to stop. Go to [scr:TRACKS] ([btn:HOME]), then tap [btn:SAVE]. The [scr:SONG] screen opens."
+              - turn: "[knob:KNOB 4] (LINES) sets how many parts your song has (up to 96!)."
               - turn: >-
-                  [knob:KNOB 1] picks a part. [knob:KNOB 2] picks its section (A–D).
-                  [knob:KNOB 3] picks how many bars.
-              - tap: "[btn:SAVE] to save the song."
+                  [knob:KNOB 1] picks a LINE. [knob:KNOB 2] picks its pattern (P1–P8).
+                  [knob:KNOB 3] picks how many BARS.
+              - tap: "[btn:SAVE] again for [scr:PROJECT 3/3], then turn [knob:KNOB 1] (SAVE) right."
   - h3: Play your song
-  - panel:
-      width: 78%
-      tags: true
-      marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
-      lit: {W13: yellow}
-  - p: >-
-      Hold [btn:SAVE], press [w:13]: the screen switches to **song** mode. Press [btn:PLAY]: your
-      whole song plays from start to end! Do [btn:SAVE] + [w:13] again to go back to **loop** mode.
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: song-3, width: 56mm, caption: "The SONG 2/3 screen: each line picks a pattern (P1–P8) and how many bars it plays."}
+      right:
+      - panel:
+          width: 100%
+          tags: true
+          marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
+          lit: {W13: yellow}
+      - p: >-
+          Hold [btn:SAVE], press [w:13]: switches to **SONG** mode. Press [btn:PLAY]: your whole
+          song plays from start to end! Do [btn:SAVE] + [w:13] again to return to **LOOP** mode.
 
 - title: Start fresh
-  lead: Want a brand new, empty loop? Here's how. Your saved sections A–D are **kept safe**.
+  lead: >-
+    Want a clean slate? You can open an **empty pattern** inside your song, or start a
+    **brand-new project**.
   blocks:
   - cols:
       ratio: w55
       left:
-      - panel: {marks: ["1 PLAY tap", "2 GLO tap", "3 SAVE tap", "4 SELECT turn", "5 K4 turn"]}
+      - panel: {marks: ["1 PLAY tap", "2 HOME hold", "3 W3 press"], lit: {W3: yellow}}
       right:
       - steps:
         - tap: "[btn:PLAY] to stop the music."
-        - tap: "[btn:GLO] (any page will do; we just need to leave the TRACKS screen)."
-        - tap: "[btn:SAVE]. The SAVE pages open."
-        - turn: "[knob:SELECT] until the top of the screen says [scr:TOOLS]."
-        - turn: >-
-            [knob:KNOB 4] (NEW) one click. The screen says [scr:AGAIN: NEW]. Turn it **one more
-            click** straight away.
-      - p: Done! Four empty tracks with the starting sounds, at 90 BPM.
+        - hold: "[btn:HOME]. Keys [w:1] (OPEN), [w:3] (NEW) and [w:5] (SAVE) light up."
+        - press: >-
+            While holding [btn:HOME], press [w:3]. The screen says [scr:AGAIN FOR A NEW ONE]. Press
+            [w:3] **one more time** within 3 seconds.
+      - p: >-
+          Done! Five empty tracks with the starting sounds, at **92 BPM**. (You can also tap
+          [btn:SAVE] twice on [scr:TRACKS] to open [scr:PROJECT 3/3] and turn [knob:KNOB 2] NEW twice.)
   - cards:
+    - title: Just an empty pattern?
+      body: "Hold [btn:SAVE] and tap an empty key (like [w:5]). Your other patterns stay safe!"
     - title: Just one track?
       body: Hold [btn:REC] for 2 seconds. Only the track you picked is cleared.
-    - title: Just one drum?
-      body: "Stopped: hold [btn:EDIT] and press the drum's key. Gone from the whole beat."
     - title: Oops, wrong one!
-      body: "[btn:EDIT] + [btn:OCT-] undoes it. Do it straight away."
+      body: "[btn:EDIT] + [btn:OCT-] undoes up to 3 steps. Do it straight away."
   - oops:
-      title: BE CAREFUL
+      title: BE CAREFUL WITH NEW!
       body: >-
-        Before starting fresh, save anything you love into a section. NEW only keeps what's in
-        A, B, C and D.
+        Starting a **NEW** project clears **all 8 patterns** and your song! If you love your track,
+        ask a grown-up to back it up on the computer first (see the For Grown-Ups page).
 
 - kicker: FINAL MISSION
   title: Make a whole track
@@ -183,19 +195,19 @@ pages:
   - plan:
     - "Track name:"
     - ["Style:", "Tempo:"]
-    - "Drum kit:"
-    - "Bass sound (1):"
-    - "Chord sound (2):"
-    - "Melody sound (3):"
-  - h3: Song order (write a section and bars in each box)
+    - "Bass (1):"
+    - "Chords (2):"
+    - "Melody (3):"
+    - ["Extra synth (4):", "Drum kit (5):"]
+  - h3: Song order (write a pattern 1–8 and bars in each box)
   - slots: {count: 8, label: bars}
   - mission:
       title: The big one
       items:
-      - Build the DROP loop and save it as C.
-      - Make A, B and D by taking things away.
-      - Put the song in order and save it.
-      - Play it in song mode from start to finish.
+      - Build the DROP loop and save it as pattern 3.
+      - Make patterns 1, 2 and 4 by taking things away.
+      - Put the song in order and save the project.
+      - Play it in SONG mode from start to finish.
       - Play it for your family. Take a bow.
   - cert:
       title: ★ CERTIFIED PRODUCER ★

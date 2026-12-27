@@ -6,16 +6,16 @@ pages:
   sub: A tiny music studio that fits in your backpack.
   learn:
   - Turn it on and find every button
-  - Learn the four coloured tracks
+  - Learn the five coloured tracks
   - "Discover the big secret: TAP vs HOLD"
-  - Play drums and synths for the first time
+  - Play drums, synths, SOUNDS and visualisers
 
 - title: Meet the FM-1
   lead: Here's every control. Don't try to remember it all. You'll learn them one at a time.
   blocks:
   - panel:
       view: labels
-      screen: tracks-26
+      screen: tracks-3
       callouts:   # [control, label, label x, label y, text anchor]
       - [MASTER, Volume, 30, 262, end]
       - [SELECT, Tempo, 30, 310, end]
@@ -88,34 +88,38 @@ pages:
 
             No sound? Turn MASTER up. Headphones plugged in? The sound goes there instead of the speaker.
       right:
-      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo-3}
       - tip:
-          title: IT REMEMBERS
+          title: IT REMEMBERS (AND VISUALISES!)
           body: >-
             When you stop playing, the FM-1 saves your music by itself after a few seconds.
-            Switch off, switch on: everything is still there.
+            Check the **battery icon** in the top-right corner. On [scr:TRACKS], tap [btn:HOME]
+            for 6 live visualisers ([knob:SELECT] changes the style, [btn:HOME] goes back)!
 
-- title: The four tracks
-  lead: The FM-1 is like a band with **4 players**. Each one is called a **track** and has its own colour.
+- title: The five tracks
+  lead: The FM-1 is like a band with **5 players**. Each one is called a **track** and has its own colour.
   blocks:
   - tracks:
     - {name: BLUE, kind: a synth, hint: great for bass}
     - {name: GREEN, kind: a synth, hint: great for chords}
     - {name: YELLOW, kind: a synth, hint: great for melody}
+    - {name: PINK, kind: a synth, hint: extra layer or FX}
     - {name: ORANGE, kind: the drums!, hint: 16 drum sounds}
   - cols:
       ratio: w45
       left:
       - screen:
-          img: tracks-26
+          img: tracks-3
           width: 66mm
-          caption: "The TRACKS screen: four tracks, one per row. The highlighted one is the one you're playing."
+          caption: "The TRACKS screen: five tracks, one per row. The highlighted one is the one you're playing."
       right:
       - steps:
-        - turn: Turn [knob:ALGORITHM] to choose a track. The screen changes colour to match.
+        - turn: Turn [knob:ALGORITHM] to choose a track (1 to 5). The screen changes colour to match.
         - press: Play the keys. You hear **that** track's sound.
-        - turn: Turn [knob:PRESETS] to change the sound of the track. There are over 150!
-      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
+        - turn: >-
+            Turn [knob:PRESETS] to change the sound. A [scr:SOUNDS] grid pops up showing over 150
+            sounds and 46 drum kits!
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-3}
   - note: >-
       The screens in this book come from the people who made SLOOP. Yours might show a newer
       version number or look a tiny bit different. It's the same thing.
@@ -147,12 +151,12 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      - panel: {marks: ["1 GLO hold", "2 W5 press", "3 W5 press @290,782"], screen: mix-3}
       right:
       - steps:
-        - hold: "[btn:GLO]. The screen shows 16 tiles. One tile for each white key."
-        - press: "While holding, press [w:4]. The orange **MUTE 4** tile goes dark — the drums are muted!"
-        - press: "Press [w:4] again. It lights back up in orange — the drums are back."
+        - hold: "[btn:GLO]. The screen shows the [scr:MIX] layer: tracks 1–5 across the top."
+        - press: "While holding, press [w:5]. The orange tile **5** goes dark — the drums are muted!"
+        - press: "Press [w:5] again. It lights back up in orange — the drums are back."
         - say: Let go of [btn:GLO]. Normal again!
       - tip:
           title: LOCK A LAYER
@@ -168,18 +172,18 @@ pages:
       left:
       - h3: The drum track
       - steps:
-        - turn: "[knob:ALGORITHM] to track **4** (orange)."
+        - turn: "[knob:ALGORITHM] to track **5** (orange)."
         - press: Every white key is a different drum. [w:1] is a kick, [w:3] is a snare, [w:5] is a hi-hat.
         - turn: "[knob:PRESETS] picks a different **drum kit**. Try [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
       - h3: The synths
       - steps:
           start: 4
           items:
-          - turn: "[knob:ALGORITHM] to track **1**, **2** or **3**."
-          - turn: "[knob:PRESETS]: basses, pianos, pads, leads, bells, weird noises…"
+          - turn: "[knob:ALGORITHM] to track **1**, **2**, **3** or **4**."
+          - turn: "[knob:PRESETS]: basses, pianos, pads, leads, bells, sliced breaks, weird noises…"
           - tap: "[btn:OCT-] / [btn:OCT+] move the keys lower or higher. Tap both together to go back to the middle."
       right:
-      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-3}
       - tip:
           title: THE HOLD-A-KEY TRICK
           body: >-
@@ -190,4 +194,39 @@ pages:
       items:
       - "Find 3 drum kits you like. Write them here: ______________________"
       - Find a bass sound that makes the speaker wobble.
-      - "Find the weirdest sound in the FM-1. (Hint: look for SCRATCH, ROBOT or RISER.)"
+      - "Find the weirdest sound in the FM-1. (Hint: look for SCRATCH, ROBOT, RISER or BREAK 16.)"
+
+- title: SOUNDS & visualisers
+  lead: >-
+    SLOOP 3 makes finding sounds easy with a visual **SOUNDS** grid — and lets you turn the screen
+    into a live music visualiser!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: sounds-3, width: 60mm, caption: "The SOUNDS grid: 16 sounds per page, one on each white key. Yellow dot = favourite."}
+      right:
+      - h3: Browse sounds on the keys
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:PRESETS] to peek at [scr:SOUNDS] (closes after 4 seconds)."
+          - tap: "[btn:EDIT] while [scr:SOUNDS] is open (or tap [btn:EDIT] until [scr:SOUNDS]). Now **white keys pick and play** each tile!"
+          - turn: "[knob:KNOB 1] (CAT) switches category: [scr:FAVS], [scr:BASS], [scr:KEYS], [scr:PAD], [scr:LEAD], [scr:PLUCK], [scr:FX]…"
+          - turn: "[knob:KNOB 4] (FAV) right to star a favourite (left removes it). You get **16** favourites!"
+  - h3: Six live visualisers
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+          small: true
+          items:
+          - tap: "From the [scr:TRACKS] screen, tap [btn:HOME] once. Full-screen visualiser!"
+          - turn: "[knob:SELECT] cycles all 6: [scr:OSCILLOSCOPE], [scr:SLOOP], [scr:WIRES], [scr:VU METERS], [scr:SPECTRUM], [scr:LCD]."
+          - tap: "[btn:HOME] again to go back. Keys, [btn:PLAY] and FX keep working while it runs!"
+      right:
+      - cols:
+          left:
+          - screen: {img: vis-sloop-3, width: 32mm, caption: "SLOOP"}
+          right:
+          - screen: {img: vis-spec-3, width: 32mm, caption: "SPECTRUM"}

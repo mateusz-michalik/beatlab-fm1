@@ -7,14 +7,14 @@ pages:
   learn:
   - Vælge bas-, akkord- og lead-lyde
   - Bruge de magiske tangenter, så alle toner passer
-  - Optage en baslinje
-  - Spille store akkorder med én finger
-  - Lave en wobble-bas
+  - Optage baslinjer, akkorder og melodier
+  - Redigere toner i **NOTES piano roll**
+  - Lave en wobble-bas og klippe et break med **SLICE**
 
 - title: Synthlyde
   lead: >-
-    Spor 1, 2 og 3 er synths. Her er en god måde at bruge dem på: **1 = bas**, **2 = akkorder**,
-    **3 = melodi**.
+    Spor 1, 2, 3 og 4 er synths. Her er en god måde at bruge dem på: **1 = bas**, **2 = akkorder**,
+    **3 = melodi** og **4 = ekstra lag** (en pad, en ekstra lead eller et sliced break!).
   blocks:
   - soundtab:
       head: [1 · BAS, 2 · AKKORDER, 3 · MELODI]
@@ -29,16 +29,17 @@ pages:
       - steps:
         - turn: "[knob:ALGORITHM] til sporet."
         - turn: >-
-            [knob:PRESETS], indtil du ser lydens navn. Lydene er sorteret efter type: basser, keys,
-            orgler, pads, leads, plucks & klokker, stabs, FX.
+            [knob:PRESETS] for at åbne [scr:SOUNDS]-gitteret (eller klik på [btn:EDIT] indtil [scr:SOUNDS],
+            så de hvide tangenter vælger og spiller hvert felt!). Lydene er grupperet efter kategori:
+            BASS, KEYS, ORGAN, PAD, LEAD, PLUCK, STAB, VOICE, FX.
         - tap: "[btn:OCT-] / [btn:OCT+], hvis den er for dyb eller for lys."
       right:
       - tip:
           title: FAVORITTER
           body: >-
-            Har du fundet en lyd, du elsker? Gør den til en **favorit**, så den kommer først på listen:
-            klik på [btn:GLO], klik på [btn:SAVE], drej [knob:SELECT], indtil der står [scr:PRESETS] på skærmen,
-            og drej så [knob:KNOB 4] til højre. [scr:FAV ADDED]!
+            Har du fundet en lyd, du elsker? På [scr:SOUNDS]-skærmen drejer du [knob:KNOB 4] (FAV)
+            til højre for at tilføje den til [scr:FAVS] (den allerførste kategori — 16 favoritpladser!).
+            Drej til venstre for at fjerne den.
   - oops:
       title: STABS SPILLER ALLEREDE AKKORDER
       body: >-
@@ -53,7 +54,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: sel-layer, width: 58mm, caption: "KEY-laget (hold SEL). I SLOOP 2.8 lyser C på hvid tangent 5 og 12."}
+      - screen: {img: sel-3, width: 58mm, caption: "KEY-laget (hold SEL). C lyser på hvid tangent 5 og 12."}
       right:
       - steps:
         - hold: "[btn:SEL] (den anden knap, ved siden af FX)."
@@ -64,7 +65,7 @@ pages:
         - turn: "Bliv ved med at holde, og drej [knob:KNOB 3] (KEYS) til [scr:WHITE]."
   - panel:
       width: 80%
-      screen: sel-layer
+      screen: sel-3
       marks: ["1 SEL hold", "2 W5 press", "3 K2 turn", "4 K3 turn"]
       lit: {W5: green}
   - cols:
@@ -77,7 +78,7 @@ pages:
       right:
       - oops:
           title: GØR DET FOR HVERT SPOR
-          body: Gør trin 4 igen for spor 1, 2 og 3. Vælg først sporet med [knob:ALGORITHM].
+          body: Gør trin 4 igen for spor 1, 2, 3 og 4. Vælg først sporet med [knob:ALGORITHM].
 
 - title: Optag en baslinje
   lead: Dit beat spiller, og du spiller bas ovenpå. Ligesom i et rigtigt band.
@@ -86,7 +87,7 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks: ["1 ALGORITHM turn", "2 PLAY tap", "3 REC tap @829,371", "4 W5 press", "5 REC tap"]
       right:
       - steps:
@@ -107,8 +108,15 @@ pages:
       items:
       - press: Spil den tone, du vil have, én gang, for eksempel [w:5].
       - hold: "[btn:SEQ]. Nu er de hvide tangenter trin igen, ligesom i trommegitteret."
-      - press: Tryk på de trin, hvor tonen skal spille. Slip SEQ.
+      - press: Tryk på de trin, hvor tonen skal spille (tryk på et tændt trin for at slette det). Slip SEQ.
       - say: Spil en anden tone, hold så SEQ nede igen, og tilføj dens trin. Gentag!
+  - tip:
+      title: PIANO ROLL (NOTES)
+      body: >-
+        Vil du **se** din baslinje eller melodi? Klik på [btn:SEQ] på et hvilket som helst synthspor
+        for at åbne [scr:NOTES] — en fuld piano roll! Tryk på tangenterne for at skrive toner ind
+        trin for trin, drej [knob:KNOB 3] (LEN) for at gøre en tone længere, eller klik på [btn:EDIT]
+        for at slette den.
 
 - title: Baslinje-opskrifter
   lead: >-
@@ -178,7 +186,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: lfo2-page
+          screen: lfo2-3
           marks: ["1 ALGORITHM turn", "2 LFO tap @698,371", "3 K1 turn @528,226", "4 LFO tap @748,371", "5 K1 turn @578,226"]
       right:
       - steps:
@@ -216,7 +224,7 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {screen: sel-layer, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
+      - panel: {screen: sel-3, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
       right:
       - steps:
         - turn: "[knob:ALGORITHM] til spor **2** (grøn). Vælg en pad- eller keys-lyd."
@@ -259,7 +267,7 @@ pages:
         - press: "Tryk på [w:9]. Hold [btn:SEQ] nede, tryk på trin [w:13] [w:14] [w:15] [w:16]."
         - tap: "[btn:PLAY]. Store, dystre akkorder under dit beat!"
       right:
-      - screen: {img: seq-layer, width: 58mm, caption: "Når du holder SEQ på et synthspor: felter, der lyser, er trin med toner."}
+      - screen: {img: seq-3, width: 58mm, caption: "Når du holder SEQ på et synthspor: felter, der lyser, er trin med toner."}
       - tip:
           title: GØR DET BLØDT
           body: >-
@@ -322,6 +330,44 @@ pages:
         Brug få toner, ikke en masse. Gentag dine idéer. Slut på [w:5] eller [w:12] (hjemtonerne), så
         lyder det færdigt. Og kopiér trommernes rytme en gang imellem. Så hænger det sammen.
 
+- title: Piano roll (NOTES)
+  lead: >-
+    Klik på [btn:SEQ] på et synthspor (1–4) for at se din baslinje, dine akkorder eller din melodi
+    tegnet som bjælker på en **piano roll** i fuld skærm.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: notes-3, width: 62mm, caption: "NOTES piano roll: højere oppe = lysere tone, bredere = længere tone."}
+      right:
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:SEQ] på et synthspor. [scr:NOTES] åbner."
+          - press: "Tryk på en tangent (eller en akkord!). Den skrives ind på det fremhævede trin og hopper til næste trin."
+          - turn: "[knob:KNOB 1] (STEP) flytter hen langs dit mønster. [knob:KNOB 2] (NOTE) flytter tonehøjden."
+          - turn: "[knob:KNOB 3] (LEN) strækker en tone over flere trin! [knob:KNOB 4] (FORCE) vælger [scr:GHOST], [scr:SOFT], [scr:NORM], [scr:HARD] eller [scr:ACC]."
+          - tap: "[btn:EDIT] sletter den valgte tone. Drej [knob:PRESETS] for at zoome (8, 16, 32 eller 64 trin)."
+  - panel:
+      view: top
+      screen: notes-3
+      marks: ["1 SEQ tap", "3 K1 turn", "4 K3 turn", "5 EDIT tap", "5 PRESETS turn"]
+  - cols:
+      left:
+      - tip:
+          title: "NOTE-ARKET (SLIDE, COPY, MOVE)"
+          body: >-
+            Hold [btn:OCT+] nede i [scr:NOTES] for at åbne en tones [scr:SHEET]: drej [knob:KNOB 1]
+            for at vælge [scr:SLIDE] (glider over i næste tone!), [scr:NUDGE], [scr:FILL], [scr:MOVE],
+            [scr:COPY] eller [scr:DELETE]. Klik på [btn:OCT+] for at udføre, [btn:OCT-] for at lukke.
+      right:
+      - mission:
+          title: Piano roll
+          items:
+          - Åbn [scr:NOTES] på din melodi, og stræk én tone til at være 3 trin lang.
+          - Sæt én tones FORCE til [scr:ACC] (accent) og én til [scr:GHOST].
+          - Zoom ud til 32 trin med [knob:PRESETS].
+
 - title: Lyd-lab
   lead: >-
     Alle lyde kan drejes om til en ny. Prøv disse sider på et synthspor. Drej på knapperne, mens
@@ -346,13 +392,53 @@ pages:
         Har du drejet på for mange knapper, og nu lyder det forfærdeligt? Drej bare [knob:PRESETS] ét hak
         og tilbage igen. Så bliver lyden hentet frisk ind.
   - tip:
-      title: SLICEREN
+      title: SLICEREN & SLICE-MOTOREN
       body: >-
-        Klik på [btn:FX], indtil du når **SLICER**. Sæt [knob:KNOB 1] til [scr:GATE]. Nu bliver en lang
-        pad hakket op i en rytme: trance gate! [knob:KNOB 2] vælger et af 16 mønstre.
+        Klik på [btn:FX] indtil [scr:SLICER], og sæt [knob:KNOB 1] til [scr:GATE] for at hakke en
+        pad op i en rytme ([knob:KNOB 2] vælger 16 mønstre). Prøv også [scr:BREAK 16] eller
+        [scr:CHOP 8] i lydkategorien [scr:FX]: **SLICE**-motoren skærer et trommebreak op hen over tangenterne!
   - mission:
       title: Lyddesigner
       items:
       - Lav et klaver om til noget, der ikke lyder som et klaver.
       - Lav en lyd med en meget langsom attack.
       - Hak en pad op med SLICER.
+
+- title: Klip et break (SLICE)
+  lead: >-
+    Spor **4** (pink) er dit ekstra synthspor — perfekt til SLOOP 3's **SLICE**-motor, som skærer
+    et rigtigt trommebreak ud over tangenterne ligesom en klassisk sampler!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: slice-3, width: 60mm, caption: "SLICE-motoren på spor 4 (pink): BREAK 16 deler et trommebreak i 16 slices."}
+      right:
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:ALGORITHM] til spor **4** (pink)."
+          - turn: "[knob:PRESETS] (eller [btn:EDIT] → [scr:SOUNDS]), gå til [scr:FX], og vælg [scr:BREAK 16]."
+          - turn: "Sæt tempoet til **120** på [scr:TRACKS]."
+          - press: "Spil tangenterne fra venstre mod højre: hver tangent (hvid OG sort!) spiller sin egen bid (slice) af breaket."
+          - tap: "[btn:EDIT] for at justere [scr:DIV] (4, 8, 16, 32, AUTO) og [scr:PTCH] (tonehøjde/fart). Klik på [btn:EDIT] igen for [scr:REV] (baglæns!) og [scr:MODE] ([scr:ONE] / [scr:GATE] / [scr:LOOP])."
+  - cols:
+      left:
+      - tip:
+          title: REMIX BREAKET
+          body: >-
+            Brug gitter-metoden (hold [btn:SEQ] + trintangenter, eller [scr:NOTES]) til at afspille
+            slices i lige den rækkefølge, du vil — gentag en snare-slice, hop tilbage til kicken, eller
+            slå [scr:REV] til for jungle- og hiphop-chops på et øjeblik!
+      right:
+      - tip:
+          title: SLICE DINE EGNE LYDE
+          body: >-
+            Åbn SLOOP 3-webeditoren sammen med en voksen (**Samples → as a BREAK**) for at smide en
+            hvilken som helst lydfil eller mikrofonoptagelse ind, skære den i slices og sende den direkte til din FM-1!
+  - mission:
+      title: Break-klipper
+      items:
+      - Spil slices af [scr:BREAK 16] live hen over en baslinje.
+      - Prøv [scr:CHOP 8] og [scr:REVERSE] i kategorien [scr:FX].
+      - Pitch breaket op (+4) med [knob:KNOB 4] på [scr:CUT] for klassisk jungle-fart!

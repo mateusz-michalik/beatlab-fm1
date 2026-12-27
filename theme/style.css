@@ -118,7 +118,9 @@ figure.screen img { width: 100%; display: block; border-radius: 3mm; border: 2.2
 
 /* tracks */
 .tracks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-bottom: 5mm; }
+.tracks:has(> :nth-child(5)) { grid-template-columns: repeat(5, 1fr); gap: 2.2mm; }
 .tracks > div { border-radius: 4mm; background: var(--c); color: #fff; padding: 3mm; font-size: 10pt; line-height: 1.3; }
+.tracks:has(> :nth-child(5)) > div { padding: 2.5mm 2.2mm; font-size: 9.2pt; }
 .tracks b { font-family: Fredoka; font-size: 26pt; display: block; line-height: 1; }
 .tracks span { font-family: Fredoka; font-weight: 700; display: block; letter-spacing: .1em; font-size: 9pt; margin-bottom: 1mm; }
 .tracks small { color: #ffffffd9; }

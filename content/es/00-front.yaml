@@ -4,9 +4,9 @@ pages:
 - layout: cover
   title: BEAT LAB
   tagline: Haz ritmos, drops y canciones enteras con tu **FM-1**
-  screen: tracks-26
+  screen: tracks-3
   owner: "Este BEAT LAB pertenece a:"
-  footer: Para la M-VAVE FM-1 con el firmware SLOOP 2.8.5
+  footer: Para la M-VAVE FM-1 con el firmware SLOOP 3.4.5
 
 - title: Cómo funciona este libro
   lead: >-

@@ -5,105 +5,110 @@ pages:
   title: Morceaux
   sub: Une boucle, c'est cool. Un MORCEAU emmène les gens en voyage.
   learn:
-  - "Comprendre les sections : intro, montée, drop, outro"
-  - Sauvegarder des boucles dans les emplacements A, B, C et D
-  - Modifier et corriger une boucle sauvegardée
+  - "Comprendre les parties : intro, montée, drop, break"
+  - Sauvegarder des boucles dans les **patterns 1 à 8**
+  - Modifier et corriger un pattern sauvegardé
   - Jouer ton morceau en direct ou enregistrer l'ordre
   - Repartir de zéro
 
 - title: Comment marche un morceau
   lead: >-
-    Un morceau, c'est quelques boucles jouées dans l'ordre. Le FM-1 a 4 emplacements pour les boucles, appelés **sections** :
-    **A**, **B**, **C** et **D**.
+    Un morceau, c'est quelques boucles jouées dans l'ordre. Le FM-1 a **8 emplacements de patterns** (1 à 8) pour tes
+    boucles. Commençons par en utiliser quatre : **1**, **2**, **3** et **4**.
   blocks:
   - sections:
-    - {letter: A, name: INTRO, hint: juste batterie & accords}
-    - {letter: B, name: MONTÉE, hint: "ajoute la basse, ouvre le filtre"}
-    - {letter: C, name: DROP, hint: tout !}
-    - {letter: D, name: BREAK, hint: "pas de batterie, tranquille"}
+    - {letter: "1", name: INTRO, hint: juste batterie & accords}
+    - {letter: "2", name: MONTÉE, hint: "ajoute la basse, ouvre le filtre"}
+    - {letter: "3", name: DROP, hint: tout !}
+    - {letter: "4", name: BREAK, hint: "pas de batterie, tranquille"}
   - h3: "Ensuite, un morceau pourrait donner :"
-  - songline: [[A, 4 mesures], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - songline: [["1", 4 mesures], ["2", "4"], ["3", "8"], ["4", "4"], ["2", "4"], ["3", "8"]]
   - h3: "L'astuce : construis le DROP en premier"
   - p: >-
-      Fais d'abord ta boucle la plus grosse et la meilleure : beat, basse, accords, mélodie. Puis fais les autres sections
-      en **enlevant des choses**. C'est bien plus facile que de repartir de rien à chaque fois.
+      Fais d'abord ta boucle la plus grosse et la meilleure : beat, basse, accords, mélodie. Puis fais les autres patterns
+      en **enlevant des choses**. C'est bien plus facile que de repartir de rien à chaque fois — et il te reste
+      encore les patterns **5 à 8** en réserve dès que tu en veux plus !
   - cols:
       left:
       - tip:
-          title: TA BOUCLE DE TRAVAIL
+          title: COMMENT MARCHE LA SAUVEGARDE DES PATTERNS
           body: >-
-            Ce que tu joues et modifies en ce moment, c'est ta **boucle de travail**. Les sections A–D sont
-            comme des emplacements de sauvegarde dans un jeu vidéo. Tu copies ta boucle dans un emplacement, et tu peux recharger un emplacement
-            dans ta boucle.
+            Tu peux retoucher librement ce qui joue — le FM-1 s'en souvient automatiquement. Tes patterns
+            sauvegardés **1–8** ne changent que quand tu sauvegardes dedans, donc recharger un pattern
+            te ramène toujours ta version propre sauvegardée (et ses sons !).
       right:
       - oops:
-          title: UN MORCEAU À LA FOIS
+          title: UN PROJET À LA FOIS
           body: >-
-            Le FM-1 garde un seul morceau (quatre sections). Tu veux garder un morceau fini et en commencer un
-            nouveau ? Demande à un adulte de sauvegarder une copie sur l'ordinateur (voir la fin de ce livre).
+            Le FM-1 garde un seul projet (5 pistes × 8 patterns jusqu'à 128 pas + ton morceau). Tu veux
+            garder un morceau fini et en commencer un nouveau ? Demande à un adulte de le sauvegarder sur
+            l'ordinateur (voir la fin de ce livre).
 
 - title: Sauvegarde tes boucles
-  lead: Maintiens [btn:SAVE] et les deux premières rangées de touches deviennent tes boutons de section.
+  lead: Maintiens [btn:SAVE] et les deux premières rangées de touches blanches (**1 à 8**) deviennent tes emplacements de patterns.
   blocks:
   - cols:
       ratio: w45
       left:
-      - screen: {img: save-layer, width: 60mm, caption: "En maintenant SAVE : la rangée 1 joue A–D, la rangée 2 sauvegarde A–D."}
+      - screen: {img: save-3, width: 60mm, caption: "En maintenant SAVE : les touches 1–8 sont tes 8 patterns. Tape pour jouer, maintiens 1,5 s pour sauvegarder."}
       right:
       - table:
           style: mini big
           rows:
-          - ["[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]", "**Sauvegarder** ta boucle dans A, B, C, D"]
-          - ["[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]", "**Jouer** la section A, B, C, D"]
-          - ["[btn:SAVE] + [w:13]", "Passer du mode **boucle** ↔ **morceau**"]
+          - ["[btn:SAVE] + **maintiens** [w:1]–[w:8]", "**Sauvegarder** ta boucle dans le pattern 1–8 (1,5 s)"]
+          - ["[btn:SAVE] + **tape** [w:1]–[w:8]", "**Jouer / charger** le pattern 1–8"]
+          - ["[btn:SAVE] + [w:13]", "Passer du mode **LOOP** ↔ **SONG**"]
           - ["[btn:SAVE] + [w:14]", "**Enregistrer** l'ordre du morceau"]
-          - ["[btn:SAVE] + [w:16]", "L'écran **SONG**"]
-  - h3: Fais des sections à partir de ton drop
+          - ["[btn:SAVE] + [w:15]", "Passer de **TOUTES** les pistes ↔ **CETTE PISTE** seulement"]
+          - ["[btn:SAVE] + [w:16]", "Ouvrir l'écran **SONG**"]
+  - h3: Fais des patterns à partir de ton drop
   - steps:
-    - hold: "[btn:SAVE] + [w:7] : ta boucle complète est sauvegardée en **C** (le drop). L'écran affiche [scr:SAVED C]."
     - hold: >-
-        Fais l'**intro** : arrête, choisis la piste 4 et efface le kick ([btn:EDIT] + [w:1]), puis vide
-        la basse (piste 1, maintiens [btn:REC]). Ensuite [btn:SAVE] + [w:5] pour la sauvegarder en **A**.
+        [btn:SAVE] et **maintiens** [w:3] pendant 1,5 seconde jusqu'à ce que la case se remplisse : ta boucle complète est
+        sauvegardée en pattern **3** (le drop). Un grand [scr:SAVED] vert apparaît !
     - hold: >-
-        [btn:SAVE] + [w:3] (à l'arrêt) recharge le drop. Transforme-le en **montée**.
-        Sauvegarde avec [btn:SAVE] + [w:6] en **B**.
-    - hold: "Recharge C, vide la batterie (piste 4, maintiens [btn:REC]). Sauvegarde avec [btn:SAVE] + [w:8] en **D**."
+        Fais l'**intro** : arrête, choisis la piste **5** et efface le kick ([btn:EDIT] + [w:1]), puis vide
+        la basse (piste **1**, maintiens [btn:REC]). Ensuite maintiens [btn:SAVE] + **maintiens** [w:1] pour sauvegarder en **1**.
+    - hold: >-
+        Maintiens [btn:SAVE] + **tape** [w:3] (à l'arrêt) pour recharger le drop. Transforme-le en
+        **montée**, puis maintiens [btn:SAVE] + **maintiens** [w:2] pour sauvegarder en **2**.
+    - hold: "Recharge **3**, vide la batterie (piste **5**, maintiens [btn:REC]). Sauvegarde avec [btn:SAVE] + **maintiens** [w:4] en **4**."
   - oops:
-      title: SAUVEGARDER PAR-DESSUS UNE SECTION
+      title: SAUVEGARDER PAR-DESSUS UN PATTERN
       body: >-
-        Si un emplacement contient déjà quelque chose, le FM-1 te demande d'être sûr : appuie sur la même touche
-        **encore dans les 3 secondes** pour l'écraser.
+        Si un pattern contient déjà quelque chose, l'écran affiche [scr:AGAIN: SAVE INTO n].
+        Appuie sur cette même touche **encore dans les 3 secondes** pour sauvegarder par-dessus.
 
-- title: Modifie une boucle sauvegardée
-  lead: Tu as déjà sauvegardé la section B, mais tu veux la corriger ? Charge-la, modifie-la, sauvegarde-la à nouveau.
+- title: Modifie un pattern sauvegardé
+  lead: Tu as déjà sauvegardé le pattern 2, mais tu veux le corriger ? Charge-le, modifie-le, sauvegarde-le à nouveau.
   blocks:
   - cols:
       ratio: w55
       left:
       - panel:
-          screen: save-layer
-          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 press", "4 SAVE hold @640,522", "4 W6 press"]
-          lit: {W2: green, W6: green}
+          screen: save-3
+          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 tap @170,782", "4 SAVE hold @640,522", "4 W2 hold @215,782"]
+          lit: {W2: green}
       right:
       - steps:
         - tap: "[btn:PLAY] pour **arrêter**."
-        - hold: "[btn:SAVE] + [w:2]. La section B est maintenant ta boucle de travail."
+        - hold: "[btn:SAVE] et **tape** [w:2]. Le pattern **2** est maintenant chargé."
         - press: "Change ce que tu veux : batterie, basse, sons, effets, tempo."
-        - hold: "[btn:SAVE] + [w:6], puis appuie encore sur [w:6] dans les 3 secondes. B est mise à jour !"
-  - h3: Changer de boucle en direct
+        - hold: "[btn:SAVE] et **maintiens** [w:2] pendant 1,5 seconde jusqu'à ce que [scr:SAVED] apparaisse. Le pattern 2 est mis à jour !"
+  - h3: Changer de pattern en direct
   - p: >-
-      Pendant que la musique joue, [btn:SAVE] + [w:1]–[w:4] saute à une autre section. Le FM-1 attend la
-      fin de la mesure, donc c'est toujours en rythme. C'est comme ça que tu **joues** un morceau sur scène.
+      Pendant que la musique joue, maintiens [btn:SAVE] + **tape** [w:1]–[w:8] pour sauter à un autre pattern. Le FM-1
+      attend la fin de la mesure, donc c'est toujours en rythme. C'est comme ça que tu **joues** un morceau sur scène.
   - tip:
       title: ENCHAÎNEMENT RAPIDE
       body: >-
-        Garde [btn:SAVE] maintenu et tape plusieurs touches de section, comme [w:1] [w:1] [w:2] [w:3]. Lâche.
-        Le FM-1 les joue dans cet ordre, encore et encore : A A B C A A B C…
+        Garde [btn:SAVE] maintenu et tape plusieurs touches de pattern, comme [w:1] [w:1] [w:2] [w:3]. Lâche.
+        Le FM-1 joue chaque pattern entier dans cet ordre, encore et encore : 1 1 2 3 1 1 2 3…
   - oops:
-      title: IMPOSSIBLE DE LA MODIFIER ?
+      title: UNE PISTE OU TOUTES LES PISTES ?
       body: >-
-        Si l'écran affiche [scr:STOP THE SONG FIRST], appuie sur [btn:PLAY] pour arrêter. Certains changements ne
-        marchent que quand la musique est arrêtée.
+        Normalement, [btn:SAVE] + [w:1]–[w:8] change **TOUTES** les 5 pistes ensemble. Appuie sur [btn:SAVE] +
+        [w:15] pour passer en mode **TRACK** si tu veux changer le pattern d'une seule piste à la fois !
 
 - title: Mets ton morceau dans l'ordre
   lead: Deux façons de régler l'ordre de ton morceau. Utilise celle que tu préfères.
@@ -118,9 +123,9 @@ pages:
               small: true
               items:
               - tap: "[btn:PLAY] ta musique."
-              - hold: "[btn:SAVE] + [w:14]. À partir de la mesure suivante, le FM-1 note tout ce que tu joues."
-              - hold: "Change de section avec [btn:SAVE] + [w:1]–[w:4], quand tu veux."
-              - tap: "[btn:PLAY] pour arrêter. Ton morceau est sauvegardé."
+              - hold: "[btn:SAVE] + [w:14]. À partir de la mesure suivante, le FM-1 note chaque pattern que tu joues."
+              - hold: "Change de pattern avec [btn:SAVE] + tape [w:1]–[w:8], quand tu veux."
+              - tap: "[btn:PLAY] pour arrêter. Ton morceau est gardé."
       right:
       - bigcard:
           title: "MÉTHODE 2 : ÉCRIS-LE"
@@ -129,51 +134,58 @@ pages:
           - steps:
               small: true
               items:
-              - tap: "[btn:PLAY] pour arrêter. Va sur [scr:TRACKS] ([btn:HOME]), puis tape [btn:SAVE]. L'écran SONG s'ouvre."
-              - turn: "[knob:KNOB 4] règle le nombre de parties de ton morceau (jusqu'à 16)."
+              - tap: "[btn:PLAY] pour arrêter. Va sur [scr:TRACKS] ([btn:HOME]), puis tape [btn:SAVE]. L'écran [scr:SONG] s'ouvre."
+              - turn: "[knob:KNOB 4] (LINES) règle le nombre de parties de ton morceau (jusqu'à 96 !)."
               - turn: >-
-                  [knob:KNOB 1] choisit une partie. [knob:KNOB 2] choisit sa section (A–D).
-                  [knob:KNOB 3] choisit le nombre de mesures.
-              - tap: "[btn:SAVE] pour sauvegarder le morceau."
+                  [knob:KNOB 1] choisit une LINE. [knob:KNOB 2] choisit son pattern (P1–P8).
+                  [knob:KNOB 3] choisit le nombre de BARS (mesures).
+              - tap: "[btn:SAVE] encore pour [scr:PROJECT 3/3], puis tourne [knob:KNOB 1] (SAVE) vers la droite."
   - h3: Joue ton morceau
-  - panel:
-      width: 78%
-      tags: true
-      marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
-      lit: {W13: yellow}
-  - p: >-
-      Maintiens [btn:SAVE], appuie sur [w:13] : l'écran passe en mode **morceau**. Appuie sur [btn:PLAY] : tout ton
-      morceau joue du début à la fin ! Refais [btn:SAVE] + [w:13] pour revenir en mode **boucle**.
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: song-3, width: 56mm, caption: "L'écran SONG 2/3 : chaque ligne choisit un pattern (P1–P8) et pendant combien de mesures il joue."}
+      right:
+      - panel:
+          width: 100%
+          tags: true
+          marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
+          lit: {W13: yellow}
+      - p: >-
+          Maintiens [btn:SAVE], appuie sur [w:13] : passe en mode **SONG**. Appuie sur [btn:PLAY] : tout ton
+          morceau joue du début à la fin ! Refais [btn:SAVE] + [w:13] pour revenir en mode **LOOP**.
 
 - title: Repars de zéro
-  lead: Tu veux une boucle toute neuve et vide ? Voici comment faire. Tes sections A–D sauvegardées sont **gardées en sécurité**.
+  lead: >-
+    Tu veux repartir sur une page blanche ? Tu peux ouvrir un **pattern vide** dans ton morceau, ou démarrer un
+    **tout nouveau projet**.
   blocks:
   - cols:
       ratio: w55
       left:
-      - panel: {marks: ["1 PLAY tap", "2 GLO tap", "3 SAVE tap", "4 SELECT turn", "5 K4 turn"]}
+      - panel: {marks: ["1 PLAY tap", "2 HOME hold", "3 W3 press"], lit: {W3: yellow}}
       right:
       - steps:
         - tap: "[btn:PLAY] pour arrêter la musique."
-        - tap: "[btn:GLO] (n'importe quelle page fait l'affaire ; il faut juste quitter l'écran TRACKS)."
-        - tap: "[btn:SAVE]. Les pages SAVE s'ouvrent."
-        - turn: "[knob:SELECT] jusqu'à ce que le haut de l'écran affiche [scr:TOOLS]."
-        - turn: >-
-            [knob:KNOB 4] (NEW) d'un cran. L'écran affiche [scr:AGAIN: NEW]. Tourne-la **d'un cran
-            de plus** tout de suite.
-      - p: C'est fait ! Quatre pistes vides avec les sons de départ, à 90 BPM.
+        - hold: "[btn:HOME]. Les touches [w:1] (OPEN), [w:3] (NEW) et [w:5] (SAVE) s'allument."
+        - press: >-
+            Tout en maintenant [btn:HOME], appuie sur [w:3]. L'écran affiche [scr:AGAIN FOR A NEW ONE]. Appuie
+            sur [w:3] **une fois de plus** dans les 3 secondes.
+      - p: >-
+          C'est fait ! Cinq pistes vides avec les sons de départ, à **92 BPM**. (Tu peux aussi taper
+          deux fois [btn:SAVE] sur [scr:TRACKS] pour ouvrir [scr:PROJECT 3/3] et tourner [knob:KNOB 2] NEW deux fois.)
   - cards:
+    - title: Juste un pattern vide ?
+      body: "Maintiens [btn:SAVE] et tape une touche vide (comme [w:5]). Tes autres patterns restent en sécurité !"
     - title: Juste une piste ?
       body: Maintiens [btn:REC] pendant 2 secondes. Seule la piste choisie est vidée.
-    - title: Juste un son de batterie ?
-      body: "À l'arrêt : maintiens [btn:EDIT] et appuie sur la touche du son. Il disparaît de tout le beat."
     - title: Oups, pas celle-là !
-      body: "[btn:EDIT] + [btn:OCT-] annule. Fais-le tout de suite."
+      body: "[btn:EDIT] + [btn:OCT-] annule jusqu'à 3 étapes. Fais-le tout de suite."
   - oops:
-      title: ATTENTION
+      title: FAIS ATTENTION AVEC NEW !
       body: >-
-        Avant de repartir de zéro, sauvegarde ce que tu adores dans une section. NEW ne garde que ce qui est dans
-        A, B, C et D.
+        Démarrer un **NEW** projet efface **les 8 patterns** et ton morceau ! Si tu adores ton morceau,
+        demande d'abord à un adulte de le sauvegarder sur l'ordinateur (voir la page Pour les adultes).
 
 - kicker: MISSION FINALE
   title: Fais un morceau entier
@@ -183,19 +195,19 @@ pages:
   - plan:
     - "Nom du morceau :"
     - ["Style :", "Tempo :"]
-    - "Kit de batterie :"
-    - "Son de basse (1) :"
-    - "Son d'accords (2) :"
-    - "Son de mélodie (3) :"
-  - h3: Ordre du morceau (écris une section et un nombre de mesures dans chaque case)
+    - "Basse (1) :"
+    - "Accords (2) :"
+    - "Mélodie (3) :"
+    - ["Synthé en plus (4) :", "Kit de batterie (5) :"]
+  - h3: Ordre du morceau (écris un pattern 1–8 et un nombre de mesures dans chaque case)
   - slots: {count: 8, label: mesures}
   - mission:
       title: Le grand défi
       items:
-      - Construis la boucle du DROP et sauvegarde-la en C.
-      - Fais A, B et D en enlevant des choses.
-      - Mets le morceau dans l'ordre et sauvegarde-le.
-      - Joue-le en mode morceau du début à la fin.
+      - Construis la boucle du DROP et sauvegarde-la en pattern 3.
+      - Fais les patterns 1, 2 et 4 en enlevant des choses.
+      - Mets le morceau dans l'ordre et sauvegarde le projet.
+      - Joue-le en mode SONG du début à la fin.
       - Joue-le pour ta famille. Salue le public.
   - cert:
       title: ★ PRODUCTEUR CERTIFIÉ ★

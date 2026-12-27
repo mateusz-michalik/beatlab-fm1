@@ -27,6 +27,6 @@ tempo: TEMPO
 kit: KIT
 # {kit} and {bpm} are filled in for each recipe
 howto: >-
-  **Set up:** [knob:ALGORITHM] → track 4 · [knob:PRESETS] → [scr:{kit}] · on the [scr:TRACKS]
+  **Set up:** [knob:ALGORITHM] → track 5 · [knob:PRESETS] → [scr:{kit}] · on the [scr:TRACKS]
   screen turn [knob:SELECT] to **{bpm}** · tap [btn:SEQ] for the grid · then for each row:
   black key, then white keys · [btn:PLAY]!

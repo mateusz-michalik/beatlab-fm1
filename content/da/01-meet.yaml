@@ -6,16 +6,16 @@ pages:
   sub: Et lillebitte musikstudie, der kan være i din rygsæk.
   learn:
   - Tænde den og finde alle knapperne
-  - Lære de fire farvede spor at kende
+  - Lære de fem farvede spor at kende
   - "Opdage den store hemmelighed: KLIK eller HOLD"
-  - Spille trommer og synths for første gang
+  - Spille trommer, synths, SOUNDS og visualiseringer
 
 - title: Mød FM-1'eren
   lead: Her er alle knapperne. Du behøver ikke huske det hele. Du lærer dem én ad gangen.
   blocks:
   - panel:
       view: labels
-      screen: tracks-26
+      screen: tracks-3
       callouts:   # [control, label, label x, label y, text anchor]
       - [MASTER, Lydstyrke, 30, 262, end]
       - [SELECT, Tempo, 30, 310, end]
@@ -88,34 +88,38 @@ pages:
 
             Ingen lyd? Skru op for MASTER. Sidder der høretelefoner i? Så kommer lyden dér i stedet for i højttaleren.
       right:
-      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo-3}
       - tip:
-          title: DEN HUSKER
+          title: DEN HUSKER (OG VISUALISERER!)
           body: >-
             Når du holder op med at spille, gemmer FM-1'eren selv din musik efter et par sekunder.
-            Sluk, tænd: det hele er der stadig.
+            Tjek **batteriikonet** øverst til højre. På [scr:TRACKS] kan du klikke på [btn:HOME]
+            for 6 live-visualiseringer ([knob:SELECT] skifter stil, [btn:HOME] går tilbage)!
 
-- title: De fire spor
-  lead: FM-1'eren er som et band med **4 musikere**. Hver af dem kaldes et **spor** og har sin egen farve.
+- title: De fem spor
+  lead: FM-1'eren er som et band med **5 musikere**. Hver af dem kaldes et **spor** og har sin egen farve.
   blocks:
   - tracks:
     - {name: BLÅ, kind: en synth, hint: god til bas}
     - {name: GRØN, kind: en synth, hint: god til akkorder}
     - {name: GUL, kind: en synth, hint: god til melodi}
+    - {name: PINK, kind: en synth, hint: ekstra lag eller FX}
     - {name: ORANGE, kind: trommerne!, hint: 16 trommelyde}
   - cols:
       ratio: w45
       left:
       - screen:
-          img: tracks-26
+          img: tracks-3
           width: 66mm
-          caption: "TRACKS-skærmen: fire spor, ét i hver række. Det fremhævede er det, du spiller på."
+          caption: "TRACKS-skærmen: fem spor, ét i hver række. Det fremhævede er det, du spiller på."
       right:
       - steps:
-        - turn: Drej [knob:ALGORITHM] for at vælge et spor. Skærmen skifter farve, så den passer.
+        - turn: Drej [knob:ALGORITHM] for at vælge et spor (1 til 5). Skærmen skifter farve, så den passer.
         - press: Spil på tangenterne. Du hører lyden fra **det** spor.
-        - turn: Drej [knob:PRESETS] for at skifte sporets lyd. Der er over 150!
-      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
+        - turn: >-
+            Drej [knob:PRESETS] for at skifte lyd. Et [scr:SOUNDS]-gitter dukker op med over 150
+            lyde og 46 trommesæt!
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-3}
   - note: >-
       Skærmbillederne i bogen kommer fra dem, der har lavet SLOOP. Din skærm viser måske et nyere
       versionsnummer eller ser en lille smule anderledes ud. Det er det samme.
@@ -147,12 +151,12 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      - panel: {marks: ["1 GLO hold", "2 W5 press", "3 W5 press @290,782"], screen: mix-3}
       right:
       - steps:
-        - hold: "[btn:GLO]. Skærmen viser 16 felter. Ét felt for hver hvid tangent."
-        - press: "Tryk på [w:4], mens du holder. Det orange **MUTE 4**-felt bliver mørkt — der er slukket for trommerne!"
-        - press: "Tryk på [w:4] igen. Det lyser orange igen — trommerne er tilbage."
+        - hold: "[btn:GLO]. Skærmen viser [scr:MIX]-laget: spor 1–5 øverst."
+        - press: "Tryk på [w:5], mens du holder. Det orange felt **5** bliver mørkt — der er slukket for trommerne!"
+        - press: "Tryk på [w:5] igen. Det lyser orange igen — trommerne er tilbage."
         - say: Slip [btn:GLO]. Alt er normalt igen!
       - tip:
           title: LÅS ET LAG
@@ -168,18 +172,18 @@ pages:
       left:
       - h3: Trommesporet
       - steps:
-        - turn: "[knob:ALGORITHM] til spor **4** (orange)."
+        - turn: "[knob:ALGORITHM] til spor **5** (orange)."
         - press: Hver hvid tangent er en ny tromme. [w:1] er en kick (stortromme), [w:3] er en snare (lilletromme), [w:5] er en hi-hat.
         - turn: "[knob:PRESETS] vælger et andet **trommesæt** (kit). Prøv [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
       - h3: Synthene
       - steps:
           start: 4
           items:
-          - turn: "[knob:ALGORITHM] til spor **1**, **2** eller **3**."
-          - turn: "[knob:PRESETS]: basser, klaverer, pads, leads, klokker, mærkelige lyde…"
+          - turn: "[knob:ALGORITHM] til spor **1**, **2**, **3** eller **4**."
+          - turn: "[knob:PRESETS]: basser, klaverer, pads, leads, klokker, sliced breaks, mærkelige lyde…"
           - tap: "[btn:OCT-] / [btn:OCT+] flytter tangenterne længere ned eller op. Klik på begge samtidig for at komme tilbage til midten."
       right:
-      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-3}
       - tip:
           title: HOLD EN KNAP-TRICKET
           body: >-
@@ -190,4 +194,39 @@ pages:
       items:
       - "Find 3 trommesæt, du kan lide. Skriv dem her: ______________________"
       - Find en baslyd, der får højttaleren til at ryste.
-      - "Find den mærkeligste lyd i FM-1'eren. (Tip: kig efter SCRATCH, ROBOT eller RISER.)"
+      - "Find den mærkeligste lyd i FM-1'eren. (Tip: kig efter SCRATCH, ROBOT, RISER eller BREAK 16.)"
+
+- title: SOUNDS & visualiseringer
+  lead: >-
+    SLOOP 3 gør det nemt at finde lyde med et visuelt **SOUNDS**-gitter — og lader dig forvandle
+    skærmen til en live musikvisualisering!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: sounds-3, width: 60mm, caption: "SOUNDS-gitteret: 16 lyde per side, én på hver hvid tangent. Gul prik = favorit."}
+      right:
+      - h3: Find lyde med tangenterne
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:PRESETS] for at kigge på [scr:SOUNDS] (lukker efter 4 sekunder)."
+          - tap: "[btn:EDIT], mens [scr:SOUNDS] er åben (eller klik på [btn:EDIT] indtil [scr:SOUNDS]). Nu **vælger og spiller de hvide tangenter** hvert felt!"
+          - turn: "[knob:KNOB 1] (CAT) skifter kategori: [scr:FAVS], [scr:BASS], [scr:KEYS], [scr:PAD], [scr:LEAD], [scr:PLUCK], [scr:FX]…"
+          - turn: "[knob:KNOB 4] (FAV) til højre for at stjernemarkere en favorit (venstre fjerner den). Du får **16** favoritter!"
+  - h3: Seks live-visualiseringer
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+          small: true
+          items:
+          - tap: "Fra [scr:TRACKS]-skærmen: klik på [btn:HOME] én gang. Visualisering i fuld skærm!"
+          - turn: "[knob:SELECT] bladrer gennem alle 6: [scr:OSCILLOSCOPE], [scr:SLOOP], [scr:WIRES], [scr:VU METERS], [scr:SPECTRUM], [scr:LCD]."
+          - tap: "[btn:HOME] igen for at gå tilbage. Tangenter, [btn:PLAY] og FX virker stadig, mens den kører!"
+      right:
+      - cols:
+          left:
+          - screen: {img: vis-sloop-3, width: 32mm, caption: "SLOOP"}
+          right:
+          - screen: {img: vis-spec-3, width: 32mm, caption: "SPECTRUM"}

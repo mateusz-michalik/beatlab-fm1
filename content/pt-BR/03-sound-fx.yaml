@@ -18,7 +18,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: punch-26, width: 60mm, caption: "Segurando FX: teclas brancas nos quadrados largos, pretas em cima."}
+      - screen: {img: punch-3, width: 60mm, caption: "Segurando FX: teclas brancas nos quadrados largos, pretas em cima."}
       right:
       - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
       - steps:
@@ -42,7 +42,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: punch-26
+          screen: punch-3
           marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
       right:
       - steps:
@@ -74,10 +74,10 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
+      - panel: {view: top, screen: fx-3, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM]: escolha um track de sintetizador (1, 2 ou 3)."
+        - turn: "[knob:ALGORITHM]: escolha um track de sintetizador (1, 2, 3 ou 4)."
         - tap: "[btn:FX]. A página FX abre."
         - turn: "[knob:KNOB 3] **DLY**: mais eco."
         - turn: "[knob:KNOB 4] **REV**: mais reverb."
@@ -91,8 +91,9 @@ pages:
   - oops:
       title: NA BATERIA É DIFERENTE
       body: >-
-        O reverb da bateria fica no grid: no track 4, toque [btn:SEQ] até chegar na página do
-        **kit**. Lá, o [knob:KNOB 3] é o reverb da bateria.
+        O reverb da bateria fica no grid: no track 5, toque [btn:SEQ] até chegar na página **KIT**.
+        Lá, o [knob:KNOB 3] é o reverb da bateria (ou segure [btn:GLO] com o track 5 escolhido e
+        gire [knob:KNOB 4]).
 
 - title: O mixer e o DROP
   lead: >-
@@ -102,19 +103,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: mix-layer, width: 60mm, caption: "A camada MIX: a primeira linha muta, a segunda põe em solo."}
+      - screen: {img: mix-3, width: 60mm, caption: "A camada MIX (segure GLO): tracks 1–5 em cima (mutar), S1–S5 embaixo (solo)."}
       right:
       - table:
           style: mini big
           rows:
-          - ["[btn:GLO] + [w:1]–[w:4]", "**Muta** o track 1–4"]
-          - ["[btn:GLO] + [w:5]–[w:8]", "**Solo** no track 1–4 (só ele toca)"]
-          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Volume** do track 1–4"]
-          - ["[btn:GLO] + [w:9]", "**Virada** de bateria"]
+          - ["[btn:GLO] + [w:1]–[w:5]", "**Muta** o track 1–5"]
+          - ["[btn:GLO] + [w:6]–[w:10]", "**Solo** no track 1–5 (só ele toca)"]
+          - ["[btn:GLO] + [knob:ALGORITHM]", "Escolhe qual track os 4 knobs controlam"]
+          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**LVL**, **PAN**, **DLY**, **REV** desse track"]
+          - ["[btn:GLO] + [w:11] / [w:12]", "**Virada** de bateria (segure) / **virada de 1 compasso**"]
           - ["[btn:GLO] + [w:16]", "**Tap** tempo"]
   - h3: Como fazer um DROP
   - steps:
-    - hold: "[btn:GLO] e mute a bateria ([w:4]) e o baixo ([w:1]). Só os acordes ou a melodia continuam."
+    - hold: "[btn:GLO] e mute a bateria ([w:5]) e o baixo ([w:1]). Só os acordes ou a melodia continuam."
     - hold: "[btn:FX] e gire [knob:KNOB 1] devagar para a direita durante alguns compassos. Suspense…"
     - hold: "No último tempo: [btn:FX] + [btn:OCT-] para um banho de reverb."
     - press: "Bem no **1**: volte o filtro para o meio e desmute a bateria e o baixo. **DROP!**"

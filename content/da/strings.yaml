@@ -27,6 +27,6 @@ tempo: TEMPO
 kit: KIT
 # {kit} and {bpm} are filled in for each recipe
 howto: >-
-  **Gør klar:** [knob:ALGORITHM] → spor 4 · [knob:PRESETS] → [scr:{kit}] · på [scr:TRACKS]-skærmen
+  **Gør klar:** [knob:ALGORITHM] → spor 5 · [knob:PRESETS] → [scr:{kit}] · på [scr:TRACKS]-skærmen
   drejer du [knob:SELECT] til **{bpm}** · klik på [btn:SEQ] for gitteret · og så for hver række:
   sort tangent, derefter hvide tangenter · [btn:PLAY]!

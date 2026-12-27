@@ -8,61 +8,65 @@ pages:
       style: help
       rows:
       - ["Everything's confusing and I'm lost in some screen", "Tap [btn:HOME]. You're back on the TRACKS screen. Always works."]
-      - ["No sound at all", "Turn up [knob:MASTER]. Hold [btn:GLO] and check nothing is muted (a muted track's MUTE tile is dark grey — press its key so it lights up in colour). Headphones plugged in?"]
-      - ["The keys do strange things, a button is blinking", "A layer is locked. Tap [btn:HOME] to unlock it."]
+      - ["The screen turned into wavy lines or colourful bars", "You opened the **visualiser**! Tap [btn:HOME] to go back to TRACKS (or turn [knob:SELECT] to try all 6 styles!)."]
+      - ["No sound at all", "Turn up [knob:MASTER]. Hold [btn:GLO] and check nothing is muted (a muted track's tile 1–5 is dark — press its key so it lights up in colour). Headphones plugged in?"]
+      - ["The keys do strange things, a button is blinking", "A layer is locked (or the HOME menu is open). Tap [btn:HOME] to unlock or close it."]
       - ["The black keys make no sound", "Chords or magic keys are on. Hold [btn:SEL]: [knob:KNOB 1] to [scr:OFF] and [knob:KNOB 3] to [scr:OFF]. (Or that's how you set it. Then it's fine!)"]
       - ["One key plays a whole chord", "Chord mode is on: hold [btn:SEL], [knob:KNOB 1] to [scr:OFF]. Or it's a STAB sound."]
-      - ["I recorded something horrible", "[btn:EDIT] + [btn:OCT-] = undo. Or hold [btn:REC] 2 seconds to clear the track."]
+      - ["I recorded something horrible", "[btn:EDIT] + [btn:OCT-] = undo (up to 3 steps!). Or hold [btn:REC] 2 seconds to clear the track."]
       - ["It's recording and I don't want it to", "The REC light is on. Tap [btn:REC] to stop recording."]
-      - ["My notes moved a tiny bit after recording", "That's normal. The FM-1 snaps them onto the beat so they sound tight."]
+      - ["My notes moved a tiny bit after recording", "That's QUANT ON — it snaps hits onto the beat. Turn [knob:KNOB 4] (QUANT) to [scr:OFF] on [scr:REC READY] to keep your exact timing."]
       - ["A sound I tweaked sounds awful now", "Turn [knob:PRESETS] one click away and back. It reloads."]
-      - ["The screen says [scr:STOP THE SONG FIRST]", "Press [btn:PLAY] to stop, then try again."]
-      - ["The screen says [scr:EMPTY SECTION: REC]", "That section has nothing saved in it. Save a loop there first ([btn:SAVE] + [w:5]–[w:8])."]
-      - ["The screen says [scr:AGAIN: ...]", "It wants you to be sure. Turn the knob one more click to do it, or leave it to cancel."]
-      - ["The FM-1 won't switch on", "Charge it with the USB-C cable."]
+      - ["The screen says [scr:NO SONG: REC]", "You switched to SONG mode with no song yet. Record one ([btn:SAVE] + [w:14]) or write lines on the SONG screen."]
+      - ["The screen says [scr:AGAIN: ...]", "It wants you to be sure. Press the key or turn the knob one more time to do it, or leave it to cancel."]
+      - ["The battery bar is blinking red / won't switch on", "Plug in a USB-C cable to charge the FM-1."]
       - ["Buttons or knobs do the wrong thing", "Get a grown-up and show them the next page."]
 
 - title: For grown-ups
   lead: >-
-    A few things a parent might need. The full reference is the SLOOP guide on GitHub
-    (isod89/sloop-fm1, GUIDE.md).
+    A few things a parent might need. The full reference is the SLOOP 3 guide on GitHub
+    (isod89/sloop3-fm1, docs/GUIDE.md). Note: SLOOP 3 is currently a public beta — keep backups!
   blocks:
   - cols:
       left:
       - h3: Backups and multiple songs
       - p: >-
-          The FM-1 holds one song (sections A–D). To keep more, open the web editor in Chrome or
-          Edge on a computer, plug the FM-1 in by USB-C (a data cable, no hub) and press **Connect**:
-      - url: isod89.github.io/sloop-fm1/webapp/editor/
+          The FM-1 holds one project (5 tracks × 8 patterns + song). To keep more, open the SLOOP 3
+          web editor in Chrome or Edge, plug the FM-1 in by USB-C (a data cable, no hub) and press
+          **Connect**:
+      - url: isod89.github.io/sloop3-fm1/editor.html
       - p: >-
-          **Song & sections** → Backup → **Save a backup** writes everything to one file.
-          **Restore from a file** puts a file back (stop playback first). Save a backup before any firmware update.
+          **Projects** → **BACK UP EVERYTHING** saves the whole project, user sounds and favourites
+          to a `.s3b` file (or export single `.s3p` projects). **RESTORE** puts a backup back.
+          Save a backup before any firmware update!
       - h3: Recording their tracks
       - p: >-
-          Over USB the FM-1 shows up as an audio input called **Felucca**. Record it in GarageBand,
-          Audacity or similar. Keep MASTER well up, or set HOME menu (hold HOME) → AUDIO → USB AUDIO to FULL.
+          Over USB the FM-1 shows up as an audio input called **FM-1 SLOOP 3** (44.1 or 48 kHz).
+          Record it in GarageBand, Audacity, or directly in the web editor's **LIVE** tab. Keep
+          MASTER up, or set HOME menu (hold HOME) → AUDIO → USB AUDIO to FULL.
       - h3: Version
-      - p: Hold HOME → SYSTEM → ABOUT. This book was written for SLOOP 2.8.5.
+      - p: Hold HOME (0.7 s) → turn SELECT to SYSTEM → KNOB 4 (VERSION). Written for SLOOP 3.4.5.
       right:
-      - h3: Rescue
+      - h3: Rescue & updates
       - table:
           rows:
           - ["Buttons/knobs misbehave", "Hold OCT− and OCT+ while switching on: hardware calibration. Or HOME menu → SYSTEM → HARDWARE CALIBRATION."]
-          - ["SLOOP won't start", "Hold OCT− while switching on (USB RESCUE), then reinstall from isod89.github.io/sloop-fm1"]
-          - ["Install stopped half-way", "Press INSTALL again on the installer page."]
-          - ["Accidental \"UPDATE MODE\"", "Holding OCT− and OCT+ for 5 s while stopped starts it. Let go during the countdown to cancel."]
-      - h3: Useful settings (hold HOME)
+          - ["Safe start / won't open", "Hold OCT− while switching on (RESCUE): press PLAY for a safe empty start (your saved project stays safe), or REC for USB download mode (M-Flasher)."]
+          - ["Reinstall or update", "Hold PLAY while switching on (m-bootloader) → choose MIDI MODE, then install from isod89.github.io/sloop3-fm1/"]
+          - ["Install stopped half-way", "m-bootloader opens its recovery menu automatically at next start — choose MIDI MODE and install again."]
+      - h3: Useful settings (hold HOME 0.7 s)
       - p: >-
-          **SCREEN → COLOR** changes the screen palette. **LIGHTS** sets the key lights.
-          **AUDIO → SPEAKER LOWCUT** stops the little speaker from distorting on big bass.
-      - h3: Back to stock firmware
+          **SCREEN → COLOR** changes the palette (custom themes in the web editor). **LIGHTS** sets
+          key lights. **AUDIO → SPEAKER LOWCUT** makes drums punchier on the small built-in speaker
+          (leave OFF on headphones/speakers). **SYSTEM → 2ND CORE** controls dual-core voice sharing.
+      - h3: Back to SLOOP 2.8 or stock firmware
       - p: >-
-          Use M-VAVE's M-UPGRADE tool with the official FM-1 firmware. Details are in the SLOOP
-          guide, section 25.
+          SLOOP 3 never overwrites SLOOP 2.8's data. Restore your full flash backup with M-Flasher
+          to return to SLOOP 2.8, or use M-VAVE's M-UPGRADE tool for stock firmware.
   - note: >-
-      SLOOP is free, open-source firmware by isod89, based on Felucca by Leo Kuroshita / Hügelton
-      Instruments. M-VAVE and FM-1 are trademarks of their owners. Screen images are from the
-      SLOOP project.
+      SLOOP 3 is free, open-source firmware by isod89 (rebuilt from scratch; sounds and workflow
+      from SLOOP 2.8.5, originally based on Felucca by Leo Kuroshita / Hügelton Instruments).
+      M-VAVE and FM-1 are trademarks of their owners. Screen images are from the SLOOP 3 project.
 
 - title: Cheat sheet
   blocks:
@@ -75,58 +79,56 @@ pages:
           - ["[btn:PLAY]", "start / stop"]
           - ["[btn:REC]", "record now / stop recording"]
           - ["hold [btn:REC] 2 s", "clear this track"]
-          - ["[btn:HOME]", "back to TRACKS"]
+          - ["[btn:HOME]", "back to TRACKS (on TRACKS: visualiser!)"]
+          - ["hold [btn:HOME] 0.7 s", "settings menu (SELECT = sections)"]
           - ["[btn:OCT-] [btn:OCT+]", "octave down / up (both: middle)"]
-          - ["[btn:SEQ] on drums", "the beat grid (again: kit, sound)"]
-          - ["[btn:SAVE] on TRACKS", "SONG screen"]
+          - ["[btn:SEQ] on drums", "beat grid (again: KIT, SOUND, PATTERN)"]
+          - ["[btn:SEQ] on synths", "NOTES piano roll (again: PATTERN)"]
+          - ["[btn:SAVE] on TRACKS", "SONG screen (again: PROJECT 3/3)"]
       - h3: Knobs
       - table:
           style: cs
           rows:
-          - ["[knob:ALGORITHM]", "pick track 1–4"]
-          - ["[knob:PRESETS]", "sound / drum kit"]
-          - ["[knob:SELECT]", "tempo (on TRACKS)"]
+          - ["[knob:ALGORITHM]", "pick track 1–5 (stops at ends)"]
+          - ["[knob:PRESETS]", "SOUNDS grid / drum kit"]
+          - ["[knob:SELECT]", "tempo (on TRACKS) / pages"]
           - ["[knob:MASTER]", "volume"]
-          - ["[knob:KNOB 1] on TRACKS", "swing"]
-          - ["[knob:KNOB 2] on TRACKS", "track volume"]
+          - ["[knob:KNOB 1]–[knob:KNOB 4] TRACKS", "SWING, LEVEL, STEPS, PAN"]
       - h3: Fix it
       - table:
           style: cs
           rows:
-          - ["[btn:EDIT] + [btn:OCT-]", "UNDO"]
+          - ["[btn:EDIT] + [btn:OCT-]", "UNDO (3 steps!)"]
           - ["[btn:EDIT] + [btn:OCT+]", "redo"]
           - ["[btn:EDIT] + key", "erase that drum / note"]
-          - ["SAVE pages → TOOLS → NEW", "fresh empty loop"]
+          - ["[btn:HOME] + [w:3] (×2)", "brand-new empty project"]
       right:
       - h3: Hold + …
       - table:
           style: cs
           rows:
-          - ["[btn:FX] + key", "punch-in effect"]
-          - ["[btn:FX] + [knob:KNOB 1]", "DJ filter"]
-          - ["[btn:FX] + [knob:KNOB 3]", "duck / pump"]
+          - ["[btn:FX] + key", "punch-in effect (27 total)"]
+          - ["[btn:FX] + [knob:KNOB 1] / [knob:KNOB 3]", "DJ filter / duck (pump)"]
           - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "reverb / echo throw"]
           - ["[btn:ARP] + key", "drum roll / note repeat"]
-          - ["[btn:SEQ] + key", "switch a step on / off"]
-          - ["[btn:SEQ] + [knob:KNOB 2]", "step speed (DIV)"]
-          - ["[btn:SEQ] + [knob:KNOB 4]", "how many steps"]
+          - ["[btn:SEQ] + key", "add / clear step (hold step to edit)"]
+          - ["[btn:SEQ] + [knob:KNOB 2] / [knob:KNOB 4]", "step speed (DIV) / step count"]
           - ["[btn:SEL] + key", "key of the song"]
-          - ["[btn:SEL] + [knob:KNOB 1]", "chords"]
-          - ["[btn:SEL] + [knob:KNOB 2]", "scale"]
-          - ["[btn:SEL] + [knob:KNOB 3]", "magic keys (WHITE)"]
-          - ["[btn:GLO] + [w:1]–[w:4]", "mute"]
-          - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
-          - ["[btn:GLO] + [w:9]", "fill"]
+          - ["[btn:SEL] + [knob:KNOB 1]–[knob:KNOB 3]", "CHORD / SCALE / magic keys (WHITE)"]
+          - ["[btn:GLO] + [w:1]–[w:5]", "mute track 1–5"]
+          - ["[btn:GLO] + [w:6]–[w:10]", "solo track 1–5"]
+          - ["[btn:GLO] + [w:11] / [w:12]", "drum fill (hold) / 1-bar fill"]
           - ["[btn:GLO] + [w:16]", "tap tempo"]
-          - ["[btn:SAVE] + [w:1]–[w:4]", "play section A–D"]
-          - ["[btn:SAVE] + [w:5]–[w:8]", "save section A–D"]
-          - ["[btn:SAVE] + [w:13]", "loop ↔ song mode"]
-          - ["[btn:SAVE] + [w:14]", "record song order"]
-          - ["any layer + [btn:HOME]", "lock it open"]
+          - ["[btn:SAVE] + tap [w:1]–[w:8]", "play / load pattern 1–8"]
+          - ["[btn:SAVE] + hold [w:1]–[w:8]", "save into pattern 1–8 (1.5 s)"]
+          - ["[btn:SAVE] + [w:13] / [w:14]", "LOOP ↔ SONG / record song"]
+          - ["[btn:SAVE] + [w:15]", "ALL tracks ↔ THIS TRACK"]
+          - ["[btn:HOME] + [w:1] / [w:3] / [w:5]", "OPEN / NEW / SAVE project"]
+          - ["any layer + [btn:HOME]", "lock layer open"]
 
 - title: "Cheat sheet: keys"
   blocks:
-  - h3: Drum sounds (track 4)
+  - h3: Drum sounds (track 5)
   - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
   - note: Labels above the black keys = which drum they pick on the beat grid.
   - h3: Punch-in effects (hold FX)

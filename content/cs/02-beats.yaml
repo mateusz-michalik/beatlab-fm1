@@ -8,9 +8,9 @@ pages:
   - Nahraješ beat hraním na klávesy
   - Poskládáš beat krok za krokem v **rytmické mřížce**
   - Zkusíš techno, dubstep, drum & bass a Amen break
-  - Opravíš chyby a naučíš se začít znovu
+  - Přidáš jednotlivým krokům víry, náhodu i zámky zvuků
 - title: 16 zvuků bicích
-  lead: 'Na stopě 4 hraje každá bílá klávesa jiný zvuk bicích. Najdi tři hlavní: **kopák**, **virbl** a **hi-hat**.'
+  lead: 'Na stopě 5 hraje každá bílá klávesa jiný zvuk bicích. Najdi tři hlavní: **kopák**, **virbl** a **hi-hat**.'
   blocks:
   - panel:
       view: keys
@@ -46,7 +46,7 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: tracks-26
+          screen: rec-ready-3
           marks:
           - 1 ALGORITHM turn
           - 2 SELECT turn
@@ -57,12 +57,12 @@ pages:
           - 7 PLAY tap
       right:
       - steps:
-        - turn: '[knob:ALGORITHM] nastav na stopu **4** (bicí).'
+        - turn: '[knob:ALGORITHM] nastav na stopu **5** (bicí).'
         - turn: '[knob:SELECT] nastaví tempo. Začni na **100**. Pomalu to jde snáz.'
         - tap: '[btn:REC]. Na displeji se objeví [scr:REC READY] a kontrolka REC bliká.'
         - turn: '[knob:KNOB 1] nastav na [scr:TEMPO]. <small>(Zobrazí se jen u nové, prázdné smyčky.)</small>'
-        - turn: '[knob:KNOB 2] nastav na **1** takt.'
-        - turn: '[knob:KNOB 3] nastav na [scr:COUNT].'
+        - turn: '[knob:KNOB 2] (LENGTH) nastav na **1 BAR**. <small>(Vybrat můžeš až 8 taktů!)</small>'
+        - turn: '[knob:KNOB 3] (START) nastav na [scr:COUNT].'
         - tap: '[btn:PLAY]. Uslyšíš čtyři cvaknutí: **4, 3, 2, 1**… a teď začni hrát!'
         - tap: Až dohraješ, stiskni [btn:REC]. Beat běží dál ve smyčce. [btn:PLAY] ho zastaví.
   - cols:
@@ -74,12 +74,14 @@ pages:
           BUM je kopák [w:1] a PRÁSK je virbl [w:3]. Na každé „a“ přidej hi-hat [w:5].'
       right:
       - tip:
-          title: NECH METRONOM CVAKAT
-          body: 'Chceš slyšet metronom i **během nahrávání**? Ťukni na [btn:GLO], otevři stránku GLOBAL a ovladačem
-            [knob:KNOB 3] nastav CLICK na [scr:REC].
+          title: NECH METRONOM CVAKAT (A VOLNÉ NAHRÁVÁNÍ!)
+          body: |
+            Chceš slyšet metronom i **během nahrávání**? Ťukni na [btn:GLO], otevři stránku GLOBAL a ovladačem
+            [knob:KNOB 3] (CLICK) nastav [scr:REC].
 
-
-            FM-1 údery zarovná do rytmu, takže se nemusíš trefit dokonale.'
+            [knob:KNOB 4] (QUANT) na obrazovce [scr:REC READY] zarovnává údery do rytmu ([scr:ON]), nebo je nechá
+            přesně tak, jak jsi je zahrál ([scr:OFF]). U prázdné smyčky nech MODE na [scr:FREE], prostě začni hrát
+            a na první dobu ťukni na [btn:REC] — FM-1 tempo spočítá za tebe!
 - title: Přihraj další zvuky
   lead: Stiskni [btn:REC], zatímco beat běží. Všechno, co zahraješ, se k němu **přidá**. Tomu se říká **overdub**.
   blocks:
@@ -100,7 +102,7 @@ pages:
       - note: Zopakuj kroky 5 a 6 při nahrávání a vír se nahraje také.
       right:
       - panel:
-          screen: tracks-rec
+          screen: tracks-rec-3
           marks:
           - 1 PLAY tap
           - 2 REC tap @829,371
@@ -132,7 +134,7 @@ pages:
         a stiskni [btn:OCT+], aby se změna **obnovila**.
 
 
-        *Vrátit jde jen **jeden** krok, takže to udělej hned.*'
+        *Vrátit jde až **3** kroky zpátky, takže napravíš i několik chyb za sebou.*'
     - title: SMAŽ JEDEN ZVUK BICÍCH
       panel:
         marks:
@@ -156,8 +158,7 @@ pages:
       right:
       - oops:
           title: ZAČNI ÚPLNĚ ZNOVU
-          body: Chceš úplně prázdnou smyčku? Najdeš ji na stránce **Začni od nuly** v části 5. Uložené skladby
-            zůstanou.
+          body: Chceš úplně prázdnou smyčku nebo nový projekt? Najdeš to na stránce **Začni od nuly** v části 5.
 - title: Rytmická mřížka
   lead: Nahrávání je zábava. V **rytmické mřížce** ale sestavíš beat přesně podle plánu. Jeden takt má **16
     kroků**, jeden pro každou bílou klávesu.
@@ -166,20 +167,20 @@ pages:
       ratio: w45
       left:
       - screen:
-          img: drums-grid
+          img: drums-3
           width: 62mm
           caption: V mřížce DRUMS představuje každý řádek jeden zvuk bicích a každý sloupec jeden krok.
       right:
       - steps:
-        - turn: '[knob:ALGORITHM] nastav na stopu **4**.'
-        - tap: '[btn:SEQ] otevře mřížku. Vidíš místo ní pady? Ťukej na [btn:SEQ], dokud se neobjeví mřížka.'
-        - press: '**Černou klávesou** vybereš zvuk. [b:1] vybere kopák. Jeho název ukazuje ovladač [scr:SOUND]
-            na displeji.'
+        - turn: '[knob:ALGORITHM] nastav na stopu **5**.'
+        - tap: '[btn:SEQ] otevře mřížku. Vidíš místo ní pady? Ťukej na [btn:SEQ], dokud se neobjeví [scr:DRUMS].'
+        - press: '**Černou klávesou** vybereš zvuk. [b:1] vybere kopák. Jeho název vidíš vpravo nahoře i u ovladače
+            [scr:SOUND].'
         - press: Každá **bílá klávesa** je teď jeden krok. Stiskni [w:1] a přidáš kopák na první krok. Dalším
             stisknutím ho odebereš. Svítící klávesy označují kroky, které hrají.
         - tap: Stiskni [btn:PLAY] a poslechni si beat. Kroky můžeš přidávat i během přehrávání.
   - panel:
-      screen: drums-grid
+      screen: drums-3
       width: 86%
       marks:
       - 1 ALGORITHM turn
@@ -412,11 +413,11 @@ pages:
           - 2 K2 turn
           - 3 K4 turn
           view: top
-          screen: live-grid
+          screen: drums-amen-3
       - tip:
           title: ROZTÁHNI BEAT NA DVA TAKTY
           body: Podrž [btn:EDIT] a otoč [knob:KNOB 2] o cvaknutí doprava. Beat se zkopíruje na 32 kroků. V
-            mřížce ťukni na [btn:OCT+] a zobrazíš kroky 17–32. Vyber KICK ([b:1]) a vypni ho klávesou [w:12].
+            mřížce rychle ťukni na [btn:OCT+] a zobrazíš kroky 17–32. Vyber KICK ([b:1]) a vypni ho klávesou [w:12].
             Pak vyber SNARE ([b:2]) a stiskni [w:13] (vypnout) a [w:15] (zapnout). Teď se beat neopakuje úplně
             stejně.
 - class: rec
@@ -519,22 +520,65 @@ pages:
       body: Podrž [btn:EDIT] a otoč [knob:KNOB 1]. Všechny údery se posunou o krok dopředu nebo dozadu. Najednou
         máš úplně jiný beat!
     - title: Přechody bicích
-      body: Podrž [btn:GLO] + [w:9] a bicí budou hrát **přechod**, dokud držíš. Kombinace [btn:GLO] + [w:10]
+      body: Podrž [btn:GLO] + [w:11] a bicí budou hrát **přechod**, dokud držíš. Kombinace [btn:GLO] + [w:12]
         spustí přechod na celý příští takt.
     - title: Zdvojnásob délku
-      body: Podrž [btn:EDIT] a otoč [knob:KNOB 2] doprava. Beat se zkopíruje a bude dvakrát delší. Otočením
-        doleva ho zkrátíš na polovinu.
+      body: Podrž [btn:EDIT] a otoč [knob:KNOB 2] doprava. Beat se zkopíruje a bude dvakrát delší (až 128 kroků!).
+        Otočením doleva ho zkrátíš na polovinu.
     - title: Doladění zvuku
       body: V mřížce ťukej na [btn:SEQ], dokud neuvidíš stránku [scr:SOUND]. Klávesou vyber zvuk bicích. [knob:KNOB
-        2] (TUNE) změní výšku a [knob:KNOB 3] (DECAY) délku doznívání.
+        2] (TUNE) mění výšku, [knob:KNOB 3] (DEC) délku doznívání a [knob:KNOB 4] (LEVEL) hlasitost.
   - tip:
       title: PŘECHOD, KTERÝ HRAJE JEN NA POVEL
-      body: Chceš vír virblu jen na požádání? Podrž [btn:SEQ] a klávesu kroku. Ťukej na [btn:OCT+], až uvidíš
-        malé [scr:F]. Krok je teď **FILL ONLY**. Zahraje se jen při podržení [btn:GLO] + [w:9]. Takhle to dělají
-        profíci!
+      body: >-
+        Chceš vír virblu jen na požádání? Podrž [btn:SEQ] a klávesu kroku. Ťukej na [btn:OCT+], až uvidíš
+        [scr:FILL]. Krok se pak zahraje jen při podržení [btn:GLO] + [w:11]. Bonus: na stopě bicích podrž [btn:EDIT]
+        + libovolnou černou klávesu a bílými klávesami ztlumuj jednotlivé bubny živě!
   - mission:
       title: Groove
       items:
       - Udělej beat při 90 BPM se spoustou swingu.
       - Pomocí EDIT + KNOB 1 posuň beat a poslechni si, jestli zní líp.
       - Podlaď kopák, až pořádně zaburácí.
+- title: 'Kouzla s kroky: víry, náhoda a zámky'
+  lead: >-
+    Každý jednotlivý krok v FM-1 může schovávat vlastní trik: kulometný vír, hod kostkou,
+    jestli vůbec zahraje, nebo speciální změnu zvuku!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: step-hold-3
+          width: 60mm
+          caption: 'Podržení SEQ + klávesy kroku: nastav RATCH, LEVEL, NUDGE, podmínku i zámky zvuku.'
+      right:
+      - steps:
+          small: true
+          items:
+          - hold: '[btn:SEQ] a pak **podrž svítící klávesu kroku** (třeba [w:9]). Otevře se obrazovka [scr:STEP].'
+          - turn: '[knob:KNOB 3] (RATCH) nastav na [scr:X2], [scr:X3] nebo [scr:X4]. Bleskový kulometný vír na jednom kroku!'
+          - tap: >-
+              Během držení ťukej na [btn:OCT+] a vyber **podmínku**: [scr:FILL] (jen při přechodu),
+              [scr:1 OF 2] (každou druhou smyčku) nebo [scr:50 %] (hod mincí!).
+          - turn: '[knob:KNOB 4] (NUDGE) posune tenhle jediný úder malinko dřív nebo později pro lidštější rytmus.'
+  - cols:
+      left:
+      - tip:
+          title: ZÁMKY PARAMETRŮ (PROFI TRIK!)
+          body: >-
+            Pořád držíš [btn:SEQ] + krok? Ovladačem [knob:ALGORITHM] vyber nastavení (třeba
+            [scr:REV], [scr:DLY] nebo [scr:CUT]) a ovladačem [knob:PRESETS] zamkni hodnotu jen pro
+            **tenhle jediný krok**! Dej obří dozvuk jedinému virblu nebo zabublej jedním tónem acidu.
+      right:
+      - oops:
+          title: VYMAŽ KOUZLA KROKU
+          body: >-
+            Rozmyslel sis to? Podrž [btn:SEQ] + daný krok a ťukni na [btn:OCT-]. Víry, podmínky
+            i zámky se vrátí do normálu. (Funguje to i na krocích syntezátorů!)
+  - mission:
+      title: Čaroděj kroků
+      items:
+      - Přidej trojitý ratchet vír ([scr:X3]) na krok virblu nebo hi-hatu.
+      - Nastav činel nebo druhý virbl na [scr:1 OF 2] nebo [scr:50 %], ať se smyčka neohraje.
+      - Zamkni pořádnou dávku [scr:REV] nebo [scr:DLY] jen na jeden úder virblu.

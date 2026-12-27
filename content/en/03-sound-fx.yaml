@@ -18,7 +18,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: punch-26, width: 60mm, caption: "Holding FX: white keys are the wide tiles, black keys sit above them."}
+      - screen: {img: punch-3, width: 60mm, caption: "Holding FX: white keys are the wide tiles, black keys sit above them."}
       right:
       - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
       - steps:
@@ -42,7 +42,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: punch-26
+          screen: punch-3
           marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
       right:
       - steps:
@@ -74,10 +74,10 @@ pages:
   - cols:
       ratio: w55
       left:
-      - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
+      - panel: {view: top, screen: fx-3, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM]: pick a synth track (1, 2 or 3)."
+        - turn: "[knob:ALGORITHM]: pick a synth track (1, 2, 3 or 4)."
         - tap: "[btn:FX]. The FX page opens."
         - turn: "[knob:KNOB 3] **DLY**: more echo."
         - turn: "[knob:KNOB 4] **REV**: more reverb."
@@ -91,8 +91,9 @@ pages:
   - oops:
       title: DRUMS ARE DIFFERENT
       body: >-
-        Drum reverb lives on the drum grid: tap [btn:SEQ] on track 4 until you reach the **kit**
-        page. [knob:KNOB 3] is reverb for the drums.
+        Drum reverb lives on the drum grid: tap [btn:SEQ] on track 5 until you reach the **KIT**
+        page. [knob:KNOB 3] is reverb for the drums (or hold [btn:GLO] with track 5 picked and
+        turn [knob:KNOB 4]).
 
 - title: The mixer & the DROP
   lead: >-
@@ -102,19 +103,20 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: mix-layer, width: 60mm, caption: "The MIX layer: top row mutes, second row solos."}
+      - screen: {img: mix-3, width: 60mm, caption: "The MIX layer (hold GLO): tracks 1–5 across the top (mute), S1–S5 below (solo)."}
       right:
       - table:
           style: mini big
           rows:
-          - ["[btn:GLO] + [w:1]–[w:4]", "**Mute** track 1–4"]
-          - ["[btn:GLO] + [w:5]–[w:8]", "**Solo** track 1–4 (only that one plays)"]
-          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Volume** of track 1–4"]
-          - ["[btn:GLO] + [w:9]", "Drum **fill**"]
+          - ["[btn:GLO] + [w:1]–[w:5]", "**Mute** track 1–5"]
+          - ["[btn:GLO] + [w:6]–[w:10]", "**Solo** track 1–5 (only that one plays)"]
+          - ["[btn:GLO] + [knob:ALGORITHM]", "Pick which track the 4 knobs control"]
+          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**LVL**, **PAN**, **DLY**, **REV** of that track"]
+          - ["[btn:GLO] + [w:11] / [w:12]", "Drum **fill** (hold) / **1-bar fill**"]
           - ["[btn:GLO] + [w:16]", "**Tap** tempo"]
   - h3: How to do a DROP
   - steps:
-    - hold: "[btn:GLO] and mute the drums ([w:4]) and the bass ([w:1]). Only the chords or melody keep playing."
+    - hold: "[btn:GLO] and mute the drums ([w:5]) and the bass ([w:1]). Only the chords or melody keep playing."
     - hold: "[btn:FX] and slowly turn [knob:KNOB 1] right for a few bars. Tension…"
     - hold: "On the last beat: [btn:FX] + [btn:OCT-] for a reverb throw."
     - press: "Right on the **1**: turn the filter back to the middle and unmute drums and bass. **DROP!**"

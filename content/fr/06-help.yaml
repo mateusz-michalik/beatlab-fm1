@@ -8,61 +8,65 @@ pages:
       style: help
       rows:
       - ["Tout est confus et je suis perdu dans un écran", "Tape [btn:HOME]. Te voilà de retour sur l'écran TRACKS. Ça marche à tous les coups."]
-      - ["Pas de son du tout", "Monte [knob:MASTER]. Maintiens [btn:GLO] et vérifie que rien n'est coupé (la case MUTE d'une piste coupée est gris foncé : appuie sur sa touche pour qu'elle se rallume en couleur). Un casque est branché ?"]
-      - ["Les touches font des choses bizarres, un bouton clignote", "Une couche est verrouillée. Tape [btn:HOME] pour la déverrouiller."]
+      - ["L'écran s'est transformé en lignes qui ondulent ou en barres colorées", "Tu as ouvert le **visualiseur** ! Tape [btn:HOME] pour revenir sur TRACKS (ou tourne [knob:SELECT] pour essayer les 6 styles !)."]
+      - ["Pas de son du tout", "Monte [knob:MASTER]. Maintiens [btn:GLO] et vérifie que rien n'est coupé (la case 1–5 d'une piste coupée est sombre : appuie sur sa touche pour qu'elle se rallume en couleur). Un casque est branché ?"]
+      - ["Les touches font des choses bizarres, un bouton clignote", "Une couche est verrouillée (ou le menu HOME est ouvert). Tape [btn:HOME] pour déverrouiller ou fermer."]
       - ["Les touches noires ne font aucun son", "Les accords ou les touches magiques sont activés. Maintiens [btn:SEL] : [knob:KNOB 1] sur [scr:OFF] et [knob:KNOB 3] sur [scr:OFF]. (Ou alors c'est toi qui l'as réglé comme ça. Dans ce cas, tout va bien !)"]
       - ["Une seule touche joue un accord entier", "Le mode accords est activé : maintiens [btn:SEL], [knob:KNOB 1] sur [scr:OFF]. Ou alors c'est un son STAB."]
-      - ["J'ai enregistré un truc horrible", "[btn:EDIT] + [btn:OCT-] = annuler. Ou maintiens [btn:REC] 2 secondes pour vider la piste."]
+      - ["J'ai enregistré un truc horrible", "[btn:EDIT] + [btn:OCT-] = annuler (jusqu'à 3 étapes !). Ou maintiens [btn:REC] 2 secondes pour vider la piste."]
       - ["Ça enregistre et je ne veux pas", "Le voyant REC est allumé. Tape [btn:REC] pour arrêter d'enregistrer."]
-      - ["Mes notes ont un tout petit peu bougé après l'enregistrement", "C'est normal. Le FM-1 les cale sur le temps pour qu'elles sonnent bien en place."]
+      - ["Mes notes ont un tout petit peu bougé après l'enregistrement", "C'est QUANT ON : il cale tes coups sur le temps. Tourne [knob:KNOB 4] (QUANT) sur [scr:OFF] dans [scr:REC READY] pour garder ton rythme exact."]
       - ["Un son que j'ai retouché sonne horrible maintenant", "Tourne [knob:PRESETS] d'un cran puis reviens. Il se recharge."]
-      - ["L'écran affiche [scr:STOP THE SONG FIRST]", "Appuie sur [btn:PLAY] pour arrêter, puis réessaie."]
-      - ["L'écran affiche [scr:EMPTY SECTION: REC]", "Rien n'est sauvegardé dans cette section. Sauvegarde d'abord une boucle dedans ([btn:SAVE] + [w:5]–[w:8])."]
-      - ["L'écran affiche [scr:AGAIN: ...]", "Il veut que tu sois sûr. Tourne la molette d'un cran de plus pour le faire, ou laisse tomber pour annuler."]
-      - ["Le FM-1 ne s'allume pas", "Recharge-le avec le câble USB-C."]
+      - ["L'écran affiche [scr:NO SONG: REC]", "Tu es passé en mode SONG sans avoir encore de morceau. Enregistre-en un ([btn:SAVE] + [w:14]) ou écris des lignes sur l'écran SONG."]
+      - ["L'écran affiche [scr:AGAIN: ...]", "Il veut que tu sois sûr. Appuie sur la touche ou tourne la molette une fois de plus pour le faire, ou laisse tomber pour annuler."]
+      - ["La barre de batterie clignote en rouge / ne s'allume pas", "Branche un câble USB-C pour recharger le FM-1."]
       - ["Les boutons ou les molettes ne font pas ce qu'il faut", "Va chercher un adulte et montre-lui la page suivante."]
 
 - title: Pour les adultes
   lead: >-
-    Quelques informations dont un parent pourrait avoir besoin. La référence complète est le guide SLOOP sur GitHub
-    (isod89/sloop-fm1, GUIDE.md, en anglais).
+    Quelques informations dont un parent pourrait avoir besoin. La référence complète est le guide SLOOP 3 sur GitHub
+    (isod89/sloop3-fm1, docs/GUIDE.md, en anglais). Remarque : SLOOP 3 est actuellement en bêta publique — gardez des sauvegardes !
   blocks:
   - cols:
       left:
       - h3: Sauvegardes et plusieurs morceaux
       - p: >-
-          Le FM-1 garde un seul morceau (sections A–D). Pour en conserver plus, ouvrez l'éditeur web dans Chrome ou
-          Edge sur un ordinateur, branchez le FM-1 en USB-C (un câble de données, sans hub) et cliquez sur **Connect** :
-      - url: isod89.github.io/sloop-fm1/webapp/editor/
+          Le FM-1 garde un seul projet (5 pistes × 8 patterns + le morceau). Pour en conserver plus, ouvrez l'éditeur web
+          SLOOP 3 dans Chrome ou Edge, branchez le FM-1 en USB-C (un câble de données, sans hub) et cliquez sur
+          **Connect** :
+      - url: isod89.github.io/sloop3-fm1/editor.html
       - p: >-
-          **Song & sections** → Backup → **Save a backup** enregistre tout dans un seul fichier.
-          **Restore from a file** recharge un fichier (arrêtez d'abord la lecture). Faites une sauvegarde avant toute mise à jour du firmware.
+          **Projects** → **BACK UP EVERYTHING** enregistre tout le projet, les sons utilisateur et les favoris
+          dans un fichier `.s3b` (ou exportez des projets individuels `.s3p`). **RESTORE** restaure une sauvegarde.
+          Faites une sauvegarde avant toute mise à jour du firmware !
       - h3: Enregistrer leurs morceaux
       - p: >-
-          En USB, le FM-1 apparaît comme une entrée audio nommée **Felucca**. Enregistrez-la dans GarageBand,
-          Audacity ou un logiciel similaire. Gardez MASTER assez haut, ou réglez menu HOME (maintenir HOME) → AUDIO → USB AUDIO sur FULL.
+          En USB, le FM-1 apparaît comme une entrée audio nommée **FM-1 SLOOP 3** (44,1 ou 48 kHz).
+          Enregistrez-la dans GarageBand, Audacity, ou directement dans l'onglet **LIVE** de l'éditeur web. Gardez
+          MASTER assez haut, ou réglez menu HOME (maintenir HOME) → AUDIO → USB AUDIO sur FULL.
       - h3: Version
-      - p: Maintenez HOME → SYSTEM → ABOUT. Ce livre a été écrit pour SLOOP 2.8.5.
+      - p: Maintenez HOME (0,7 s) → tournez SELECT jusqu'à SYSTEM → KNOB 4 (VERSION). Écrit pour SLOOP 3.4.5.
       right:
-      - h3: Dépannage
+      - h3: Dépannage & mises à jour
       - table:
           rows:
           - ["Boutons/molettes qui se comportent mal", "Maintenez OCT− et OCT+ en allumant : calibration matérielle. Ou menu HOME → SYSTEM → HARDWARE CALIBRATION."]
-          - ["SLOOP ne démarre pas", "Maintenez OCT− en allumant (USB RESCUE), puis réinstallez depuis isod89.github.io/sloop-fm1"]
-          - ["Installation interrompue en cours de route", "Cliquez à nouveau sur INSTALL sur la page de l'installateur."]
-          - ["« UPDATE MODE » lancé par accident", "Maintenir OCT− et OCT+ pendant 5 s à l'arrêt le déclenche. Relâchez pendant le compte à rebours pour annuler."]
-      - h3: Réglages utiles (maintenir HOME)
+          - ["Démarrage sans échec / ne s'ouvre pas", "Maintenez OCT− en allumant (RESCUE) : appuyez sur PLAY pour un démarrage vide sans risque (votre projet sauvegardé reste intact), ou REC pour le mode téléchargement USB (M-Flasher)."]
+          - ["Réinstaller ou mettre à jour", "Maintenez PLAY en allumant (m-bootloader) → choisissez MIDI MODE, puis installez depuis isod89.github.io/sloop3-fm1/"]
+          - ["Installation interrompue en cours de route", "m-bootloader ouvre automatiquement son menu de récupération au démarrage suivant — choisissez MIDI MODE et relancez l'installation."]
+      - h3: Réglages utiles (maintenir HOME 0,7 s)
       - p: >-
-          **SCREEN → COLOR** change la palette de l'écran. **LIGHTS** règle l'éclairage des touches.
-          **AUDIO → SPEAKER LOWCUT** évite que le petit haut-parleur sature sur les grosses basses.
-      - h3: Revenir au firmware d'origine
+          **SCREEN → COLOR** change la palette (thèmes personnalisés dans l'éditeur web). **LIGHTS** règle
+          l'éclairage des touches. **AUDIO → SPEAKER LOWCUT** rend la batterie plus percutante sur le petit haut-parleur intégré
+          (laissez OFF sur casque/enceintes). **SYSTEM → 2ND CORE** contrôle le partage des voix sur le double cœur.
+      - h3: Revenir à SLOOP 2.8 ou au firmware d'origine
       - p: >-
-          Utilisez l'outil M-UPGRADE de M-VAVE avec le firmware officiel du FM-1. Les détails sont dans le guide
-          SLOOP, section 25.
+          SLOOP 3 n'écrase jamais les données de SLOOP 2.8. Restaurez votre sauvegarde flash complète avec M-Flasher
+          pour revenir à SLOOP 2.8, ou utilisez l'outil M-UPGRADE de M-VAVE pour le firmware d'origine.
   - note: >-
-      SLOOP est un firmware libre et open source créé par isod89, basé sur Felucca de Leo Kuroshita / Hügelton
-      Instruments. M-VAVE et FM-1 sont des marques de leurs propriétaires. Les images d'écran proviennent du
-      projet SLOOP.
+      SLOOP 3 est un firmware libre et open source créé par isod89 (reconstruit de zéro ; sons et workflow issus
+      de SLOOP 2.8.5, basé à l'origine sur Felucca de Leo Kuroshita / Hügelton Instruments).
+      M-VAVE et FM-1 sont des marques de leurs propriétaires. Les images d'écran proviennent du projet SLOOP 3.
 
 - title: Antisèche
   blocks:
@@ -75,58 +79,56 @@ pages:
           - ["[btn:PLAY]", "lancer / arrêter"]
           - ["[btn:REC]", "enregistrer / arrêter d'enregistrer"]
           - ["maintenir [btn:REC] 2 s", "vider cette piste"]
-          - ["[btn:HOME]", "retour à TRACKS"]
+          - ["[btn:HOME]", "retour à TRACKS (sur TRACKS : visualiseur !)"]
+          - ["maintenir [btn:HOME] 0,7 s", "menu réglages (SELECT = sections)"]
           - ["[btn:OCT-] [btn:OCT+]", "octave en dessous / au-dessus (les deux : milieu)"]
-          - ["[btn:SEQ] sur la batterie", "la grille rythmique (encore : kit, son)"]
-          - ["[btn:SAVE] sur TRACKS", "écran SONG"]
+          - ["[btn:SEQ] sur la batterie", "grille rythmique (encore : KIT, SOUND, PATTERN)"]
+          - ["[btn:SEQ] sur les synthés", "piano roll NOTES (encore : PATTERN)"]
+          - ["[btn:SAVE] sur TRACKS", "écran SONG (encore : PROJECT 3/3)"]
       - h3: Les molettes
       - table:
           style: cs
           rows:
-          - ["[knob:ALGORITHM]", "choisir la piste 1–4"]
-          - ["[knob:PRESETS]", "son / kit de batterie"]
-          - ["[knob:SELECT]", "tempo (sur TRACKS)"]
+          - ["[knob:ALGORITHM]", "choisir la piste 1–5 (s'arrête aux bouts)"]
+          - ["[knob:PRESETS]", "grille SOUNDS / kit de batterie"]
+          - ["[knob:SELECT]", "tempo (sur TRACKS) / pages"]
           - ["[knob:MASTER]", "volume"]
-          - ["[knob:KNOB 1] sur TRACKS", "swing"]
-          - ["[knob:KNOB 2] sur TRACKS", "volume de la piste"]
+          - ["[knob:KNOB 1]–[knob:KNOB 4] TRACKS", "SWING, LEVEL, STEPS, PAN"]
       - h3: Réparer
       - table:
           style: cs
           rows:
-          - ["[btn:EDIT] + [btn:OCT-]", "ANNULER"]
+          - ["[btn:EDIT] + [btn:OCT-]", "ANNULER (3 étapes !)"]
           - ["[btn:EDIT] + [btn:OCT+]", "rétablir"]
           - ["[btn:EDIT] + touche", "effacer ce son / cette note"]
-          - ["pages SAVE → TOOLS → NEW", "boucle vide toute neuve"]
+          - ["[btn:HOME] + [w:3] (×2)", "tout nouveau projet vide"]
       right:
       - h3: Maintiens + …
       - table:
           style: cs
           rows:
-          - ["[btn:FX] + touche", "effet instantané"]
-          - ["[btn:FX] + [knob:KNOB 1]", "filtre DJ"]
-          - ["[btn:FX] + [knob:KNOB 3]", "duck / pompe"]
+          - ["[btn:FX] + touche", "effet instantané (27 en tout)"]
+          - ["[btn:FX] + [knob:KNOB 1] / [knob:KNOB 3]", "filtre DJ / duck (pompe)"]
           - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "lancer de réverb / d'écho"]
           - ["[btn:ARP] + touche", "roulement / note répétée"]
-          - ["[btn:SEQ] + touche", "allumer / éteindre un pas"]
-          - ["[btn:SEQ] + [knob:KNOB 2]", "vitesse des pas (DIV)"]
-          - ["[btn:SEQ] + [knob:KNOB 4]", "nombre de pas"]
+          - ["[btn:SEQ] + touche", "ajouter / effacer un pas (maintiens pour éditer)"]
+          - ["[btn:SEQ] + [knob:KNOB 2] / [knob:KNOB 4]", "vitesse des pas (DIV) / nombre de pas"]
           - ["[btn:SEL] + touche", "tonalité du morceau"]
-          - ["[btn:SEL] + [knob:KNOB 1]", "accords"]
-          - ["[btn:SEL] + [knob:KNOB 2]", "gamme"]
-          - ["[btn:SEL] + [knob:KNOB 3]", "touches magiques (WHITE)"]
-          - ["[btn:GLO] + [w:1]–[w:4]", "couper (mute)"]
-          - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
-          - ["[btn:GLO] + [w:9]", "fill"]
+          - ["[btn:SEL] + [knob:KNOB 1]–[knob:KNOB 3]", "CHORD / SCALE / touches magiques (WHITE)"]
+          - ["[btn:GLO] + [w:1]–[w:5]", "couper (mute) la piste 1–5"]
+          - ["[btn:GLO] + [w:6]–[w:10]", "solo de la piste 1–5"]
+          - ["[btn:GLO] + [w:11] / [w:12]", "fill de batterie (maintenir) / fill d'1 mesure"]
           - ["[btn:GLO] + [w:16]", "tap tempo"]
-          - ["[btn:SAVE] + [w:1]–[w:4]", "jouer la section A–D"]
-          - ["[btn:SAVE] + [w:5]–[w:8]", "sauvegarder la section A–D"]
-          - ["[btn:SAVE] + [w:13]", "mode boucle ↔ morceau"]
-          - ["[btn:SAVE] + [w:14]", "enregistrer l'ordre du morceau"]
-          - ["n'importe quelle couche + [btn:HOME]", "la verrouiller ouverte"]
+          - ["[btn:SAVE] + tape [w:1]–[w:8]", "jouer / charger le pattern 1–8"]
+          - ["[btn:SAVE] + maintiens [w:1]–[w:8]", "sauvegarder dans le pattern 1–8 (1,5 s)"]
+          - ["[btn:SAVE] + [w:13] / [w:14]", "LOOP ↔ SONG / enregistrer le morceau"]
+          - ["[btn:SAVE] + [w:15]", "TOUTES les pistes ↔ CETTE PISTE"]
+          - ["[btn:HOME] + [w:1] / [w:3] / [w:5]", "OPEN / NEW / SAVE projet"]
+          - ["n'importe quelle couche + [btn:HOME]", "verrouiller la couche ouverte"]
 
 - title: "Antisèche : les touches"
   blocks:
-  - h3: Sons de batterie (piste 4)
+  - h3: Sons de batterie (piste 5)
   - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
   - note: Les noms au-dessus des touches noires = le son de batterie qu'elles choisissent sur la grille rythmique.
   - h3: Effets instantanés (maintiens FX)
